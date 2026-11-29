@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "capturedAt": "2026-11-28T16:44:37+08:00",
+  "date": "2026-11-29",
+  "capturedAt": "2026-11-29T16:26:01+08:00",
   "sourceSite": "https://tophub.today",
   "lists": [
     {
@@ -9,301 +9,277 @@
       "nodeId": "223",
       "sourceName": "抖音",
       "listName": "热点榜",
-      "itemCount": 49,
+      "itemCount": 45,
       "items": [
         {
-          "rank": 1,
-          "title": "巴方官员同巴基斯坦航天员通话",
-          "metric": "1128.5万",
-          "url": "https://tophub.today/n/K7GdaMgdQy"
-        },
-        {
           "rank": 2,
-          "title": "歼35A首次近距离展示",
-          "metric": "1114.6万",
-          "url": "https://www.douyin.com/search/%E6%AD%BC35A%E9%A6%96%E6%AC%A1%E8%BF%91%E8%B7%9D%E7%A6%BB%E5%B1%95%E7%A4%BA"
+          "title": "火箭131:93大胜76人",
+          "metric": "1118.5万",
+          "url": "https://www.douyin.com/search/%E7%81%AB%E7%AE%AD131%3A93%E5%A4%A7%E8%83%9C76%E4%BA%BA"
         },
         {
           "rank": 3,
-          "title": "养老托育两头难有了国家级解法",
-          "metric": "1108.3万",
-          "url": "https://www.douyin.com/search/%E5%85%BB%E8%80%81%E6%89%98%E8%82%B2%E4%B8%A4%E5%A4%B4%E9%9A%BE%E6%9C%89%E4%BA%86%E5%9B%BD%E5%AE%B6%E7%BA%A7%E8%A7%A3%E6%B3%95"
+          "title": "高交会意向成交额超1750亿元",
+          "metric": "1115.8万",
+          "url": "https://www.douyin.com/search/%E9%AB%98%E4%BA%A4%E4%BC%9A%E6%84%8F%E5%90%91%E6%88%90%E4%BA%A4%E9%A2%9D%E8%B6%851750%E4%BA%BF%E5%85%83"
         },
         {
           "rank": 4,
-          "title": "76人大胜步行者晋级淘汰赛",
-          "metric": "1106.9万",
-          "url": "https://www.douyin.com/search/76%E4%BA%BA%E5%A4%A7%E8%83%9C%E6%AD%A5%E8%A1%8C%E8%80%85%E6%99%8B%E7%BA%A7%E6%B7%98%E6%B1%B0%E8%B5%9B"
+          "title": "曼联主场0:4不敌布伦特福德",
+          "metric": "1114.7万",
+          "url": "https://www.douyin.com/search/%E6%9B%BC%E8%81%94%E4%B8%BB%E5%9C%BA0%3A4%E4%B8%8D%E6%95%8C%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7"
         },
         {
           "rank": 5,
-          "title": "马刺逆转湖人",
-          "metric": "1049.4万",
-          "url": "https://www.douyin.com/search/%E9%A9%AC%E5%88%BA%E9%80%86%E8%BD%AC%E6%B9%96%E4%BA%BA"
+          "title": "2026成都混团世界杯今日开赛",
+          "metric": "1056.9万",
+          "url": "https://www.douyin.com/search/2026%E6%88%90%E9%83%BD%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B"
         },
         {
           "rank": 6,
-          "title": "淡人穿出时髦感的冬季穿搭",
-          "metric": "1042.9万",
-          "url": "https://www.douyin.com/search/%E6%B7%A1%E4%BA%BA%E7%A9%BF%E5%87%BA%E6%97%B6%E9%AB%A6%E6%84%9F%E7%9A%84%E5%86%AC%E5%AD%A3%E7%A9%BF%E6%90%AD"
+          "title": "国考公共科目笔试今天开考",
+          "metric": "1054.4万",
+          "url": "https://www.douyin.com/search/%E5%9B%BD%E8%80%83%E5%85%AC%E5%85%B1%E7%A7%91%E7%9B%AE%E7%AC%94%E8%AF%95%E4%BB%8A%E5%A4%A9%E5%BC%80%E8%80%83"
         },
         {
           "rank": 7,
-          "title": "坐火车的正确打开方式",
-          "metric": "932.6万",
-          "url": "https://www.douyin.com/search/%E5%9D%90%E7%81%AB%E8%BD%A6%E7%9A%84%E6%AD%A3%E7%A1%AE%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F"
+          "title": "比玩捏捏更过瘾的是自己做捏捏",
+          "metric": "941.5万",
+          "url": "https://www.douyin.com/search/%E6%AF%94%E7%8E%A9%E6%8D%8F%E6%8D%8F%E6%9B%B4%E8%BF%87%E7%98%BE%E7%9A%84%E6%98%AF%E8%87%AA%E5%B7%B1%E5%81%9A%E6%8D%8F%E6%8D%8F"
         },
         {
           "rank": 8,
-          "title": "U17国足将迎战塞尔维亚",
-          "metric": "930.5万",
-          "url": "https://www.douyin.com/search/U17%E5%9B%BD%E8%B6%B3%E5%B0%86%E8%BF%8E%E6%88%98%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A"
+          "title": "神舟二十三号返回在即救护队备勤",
+          "metric": "940.1万",
+          "url": "https://www.douyin.com/search/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%9C%A8%E5%8D%B3%E6%95%91%E6%8A%A4%E9%98%9F%E5%A4%87%E5%8B%A4"
         },
         {
           "rank": 9,
-          "title": "拿破仑夹克轻松拿捏秋冬混搭风",
-          "metric": "927.1万",
-          "url": "https://www.douyin.com/search/%E6%8B%BF%E7%A0%B4%E4%BB%91%E5%A4%B9%E5%85%8B%E8%BD%BB%E6%9D%BE%E6%8B%BF%E6%8D%8F%E7%A7%8B%E5%86%AC%E6%B7%B7%E6%90%AD%E9%A3%8E"
-        },
-        {
-          "rank": 10,
-          "title": "冬天来一口榴莲炒冰夯爆了",
-          "metric": "926.9万",
-          "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E6%9D%A5%E4%B8%80%E5%8F%A3%E6%A6%B4%E8%8E%B2%E7%82%92%E5%86%B0%E5%A4%AF%E7%88%86%E4%BA%86"
-        },
-        {
-          "rank": 11,
-          "title": "冬装和冷空气一起到货了",
-          "metric": "926.8万",
-          "url": "https://www.douyin.com/search/%E5%86%AC%E8%A3%85%E5%92%8C%E5%86%B7%E7%A9%BA%E6%B0%94%E4%B8%80%E8%B5%B7%E5%88%B0%E8%B4%A7%E4%BA%86"
+          "title": "大吉大利S9总冠军321战队",
+          "metric": "934.4万",
+          "url": "https://www.douyin.com/search/%E5%A4%A7%E5%90%89%E5%A4%A7%E5%88%A9S9%E6%80%BB%E5%86%A0%E5%86%9B321%E6%88%98%E9%98%9F"
         },
         {
           "rank": 12,
-          "title": "金银价格双双上涨",
-          "metric": "925.2万",
-          "url": "https://www.douyin.com/search/%E9%87%91%E9%93%B6%E4%BB%B7%E6%A0%BC%E5%8F%8C%E5%8F%8C%E4%B8%8A%E6%B6%A8"
+          "title": "王子异现身蔡徐坤香港演唱会",
+          "metric": "925.4万",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E5%AD%90%E5%BC%82%E7%8E%B0%E8%BA%AB%E8%94%A1%E5%BE%90%E5%9D%A4%E9%A6%99%E6%B8%AF%E6%BC%94%E5%94%B1%E4%BC%9A"
         },
         {
           "rank": 13,
-          "title": "一周谣言鉴别",
-          "metric": "920.5万",
-          "url": "https://www.douyin.com/search/%E4%B8%80%E5%91%A8%E8%B0%A3%E8%A8%80%E9%89%B4%E5%88%AB"
+          "title": "“氨糖”是治关节炎“神药”吗",
+          "metric": "925.2万",
+          "url": "https://www.douyin.com/search/%E2%80%9C%E6%B0%A8%E7%B3%96%E2%80%9D%E6%98%AF%E6%B2%BB%E5%85%B3%E8%8A%82%E7%82%8E%E2%80%9C%E7%A5%9E%E8%8D%AF%E2%80%9D%E5%90%97"
         },
         {
           "rank": 14,
-          "title": "梁靖崑将赴俄超打球",
-          "metric": "919.0万",
-          "url": "https://www.douyin.com/search/%E6%A2%81%E9%9D%96%E5%B4%91%E5%B0%86%E8%B5%B4%E4%BF%84%E8%B6%85%E6%89%93%E7%90%83"
+          "title": "多款航展参展机型陆续抵达珠海",
+          "metric": "922.4万",
+          "url": "https://www.douyin.com/search/%E5%A4%9A%E6%AC%BE%E8%88%AA%E5%B1%95%E5%8F%82%E5%B1%95%E6%9C%BA%E5%9E%8B%E9%99%86%E7%BB%AD%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7"
         },
         {
           "rank": 15,
-          "title": "文班亚马暴扣大帽统治攻防",
-          "metric": "918.0万",
-          "url": "https://www.douyin.com/search/%E6%96%87%E7%8F%AD%E4%BA%9A%E9%A9%AC%E6%9A%B4%E6%89%A3%E5%A4%A7%E5%B8%BD%E7%BB%9F%E6%B2%BB%E6%94%BB%E9%98%B2"
+          "title": "国乒收获混团开门红",
+          "metric": "918.7万",
+          "url": "https://www.douyin.com/search/%E5%9B%BD%E4%B9%92%E6%94%B6%E8%8E%B7%E6%B7%B7%E5%9B%A2%E5%BC%80%E9%97%A8%E7%BA%A2"
         },
         {
           "rank": 16,
-          "title": "网剧反诈对决开播",
-          "metric": "911.2万",
-          "url": "https://www.douyin.com/search/%E7%BD%91%E5%89%A7%E5%8F%8D%E8%AF%88%E5%AF%B9%E5%86%B3%E5%BC%80%E6%92%AD"
+          "title": "穆里尼奥称相信贝林厄姆说是点球",
+          "metric": "916.1万",
+          "url": "https://www.douyin.com/search/%E7%A9%86%E9%87%8C%E5%B0%BC%E5%A5%A5%E7%A7%B0%E7%9B%B8%E4%BF%A1%E8%B4%9D%E6%9E%97%E5%8E%84%E5%A7%86%E8%AF%B4%E6%98%AF%E7%82%B9%E7%90%83"
+        },
+        {
+          "rank": 17,
+          "title": "无声的回响大结局",
+          "metric": "909.2万",
+          "url": "https://www.douyin.com/search/%E6%97%A0%E5%A3%B0%E7%9A%84%E5%9B%9E%E5%93%8D%E5%A4%A7%E7%BB%93%E5%B1%80"
         },
         {
           "rank": 18,
-          "title": "字母哥生涯总得分破22000分",
-          "metric": "901.4万",
-          "url": "https://www.douyin.com/search/%E5%AD%97%E6%AF%8D%E5%93%A5%E7%94%9F%E6%B6%AF%E6%80%BB%E5%BE%97%E5%88%86%E7%A0%B422000%E5%88%86"
+          "title": "中国女足3:0战胜泰国",
+          "metric": "897.3万",
+          "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E5%A5%B3%E8%B6%B33%3A0%E6%88%98%E8%83%9C%E6%B3%B0%E5%9B%BD"
         },
         {
           "rank": 19,
-          "title": "coke赔小朋友自行车",
-          "metric": "894.9万",
-          "url": "https://www.douyin.com/search/coke%E8%B5%94%E5%B0%8F%E6%9C%8B%E5%8F%8B%E8%87%AA%E8%A1%8C%E8%BD%A6"
+          "title": "广东连无人机表演都是烧鹅",
+          "metric": "832.9万",
+          "url": "https://www.douyin.com/search/%E5%B9%BF%E4%B8%9C%E8%BF%9E%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%A1%A8%E6%BC%94%E9%83%BD%E6%98%AF%E7%83%A7%E9%B9%85"
         },
         {
           "rank": 20,
-          "title": "萌宠的星期六是灰色的",
-          "metric": "894.5万",
-          "url": "https://www.douyin.com/search/%E8%90%8C%E5%AE%A0%E7%9A%84%E6%98%9F%E6%9C%9F%E5%85%AD%E6%98%AF%E7%81%B0%E8%89%B2%E7%9A%84"
+          "title": "波切蒂诺称曼联输球人人有责",
+          "metric": "814.5万",
+          "url": "https://www.douyin.com/search/%E6%B3%A2%E5%88%87%E8%92%82%E8%AF%BA%E7%A7%B0%E6%9B%BC%E8%81%94%E8%BE%93%E7%90%83%E4%BA%BA%E4%BA%BA%E6%9C%89%E8%B4%A3"
         },
         {
           "rank": 21,
-          "title": "侯明昊北京演唱会",
-          "metric": "894.2万",
-          "url": "https://www.douyin.com/search/%E4%BE%AF%E6%98%8E%E6%98%8A%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A"
+          "title": "Baby Baby你知道吗",
+          "metric": "796.0万",
+          "url": "https://www.douyin.com/search/Baby+Baby%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97"
         },
         {
           "rank": 22,
-          "title": "东契奇回应赛后遭球迷推搡",
-          "metric": "886.3万",
-          "url": "https://www.douyin.com/search/%E4%B8%9C%E5%A5%91%E5%A5%87%E5%9B%9E%E5%BA%94%E8%B5%9B%E5%90%8E%E9%81%AD%E7%90%83%E8%BF%B7%E6%8E%A8%E6%90%A1"
+          "title": "3名航天员将携神秘礼物返回地球",
+          "metric": "785.1万",
+          "url": "https://www.douyin.com/search/3%E5%90%8D%E8%88%AA%E5%A4%A9%E5%91%98%E5%B0%86%E6%90%BA%E7%A5%9E%E7%A7%98%E7%A4%BC%E7%89%A9%E8%BF%94%E5%9B%9E%E5%9C%B0%E7%90%83"
         },
         {
           "rank": 23,
-          "title": "王一博时隔2年要在汽水发新歌了",
-          "metric": "883.2万",
-          "url": "https://www.douyin.com/search/%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%97%B6%E9%9A%942%E5%B9%B4%E8%A6%81%E5%9C%A8%E6%B1%BD%E6%B0%B4%E5%8F%91%E6%96%B0%E6%AD%8C%E4%BA%86"
+          "title": "种粮农民为啥感谢李少昆",
+          "metric": "783.5万",
+          "url": "https://www.douyin.com/search/%E7%A7%8D%E7%B2%AE%E5%86%9C%E6%B0%91%E4%B8%BA%E5%95%A5%E6%84%9F%E8%B0%A2%E6%9D%8E%E5%B0%91%E6%98%86"
         },
         {
           "rank": 24,
-          "title": "用小火人的方式打开甄嬛传",
-          "metric": "875.4万",
-          "url": "https://www.douyin.com/search/%E7%94%A8%E5%B0%8F%E7%81%AB%E4%BA%BA%E7%9A%84%E6%96%B9%E5%BC%8F%E6%89%93%E5%BC%80%E7%94%84%E5%AC%9B%E4%BC%A0"
+          "title": "长春海洋馆小企鹅在线征名",
+          "metric": "780.4万",
+          "url": "https://www.douyin.com/search/%E9%95%BF%E6%98%A5%E6%B5%B7%E6%B4%8B%E9%A6%86%E5%B0%8F%E4%BC%81%E9%B9%85%E5%9C%A8%E7%BA%BF%E5%BE%81%E5%90%8D"
         },
         {
           "rank": 25,
-          "title": "解析马天宇张萌矛盾缘由",
-          "metric": "853.7万",
-          "url": "https://www.douyin.com/search/%E8%A7%A3%E6%9E%90%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E7%9F%9B%E7%9B%BE%E7%BC%98%E7%94%B1"
+          "title": "三角洲S13春节活动爆料",
+          "metric": "779.0万",
+          "url": "https://www.douyin.com/search/%E4%B8%89%E8%A7%92%E6%B4%B2S13%E6%98%A5%E8%8A%82%E6%B4%BB%E5%8A%A8%E7%88%86%E6%96%99"
         },
         {
           "rank": 26,
-          "title": "秋冬通勤气质穿搭教程",
-          "metric": "831.1万",
-          "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E9%80%9A%E5%8B%A4%E6%B0%94%E8%B4%A8%E7%A9%BF%E6%90%AD%E6%95%99%E7%A8%8B"
+          "title": "谁不想接姜月初飞升事业运",
+          "metric": "778.8万",
+          "url": "https://www.douyin.com/search/%E8%B0%81%E4%B8%8D%E6%83%B3%E6%8E%A5%E5%A7%9C%E6%9C%88%E5%88%9D%E9%A3%9E%E5%8D%87%E4%BA%8B%E4%B8%9A%E8%BF%90"
         },
         {
           "rank": 27,
-          "title": "全校为美术生联考助威",
-          "metric": "816.1万",
-          "url": "https://www.douyin.com/search/%E5%85%A8%E6%A0%A1%E4%B8%BA%E7%BE%8E%E6%9C%AF%E7%94%9F%E8%81%94%E8%80%83%E5%8A%A9%E5%A8%81"
+          "title": "连风都在帮白鹿出片",
+          "metric": "778.0万",
+          "url": "https://www.douyin.com/search/%E8%BF%9E%E9%A3%8E%E9%83%BD%E5%9C%A8%E5%B8%AE%E7%99%BD%E9%B9%BF%E5%87%BA%E7%89%87"
         },
         {
           "rank": 28,
-          "title": "第五人格出版编辑精华PV公开",
-          "metric": "803.5万",
-          "url": "https://www.douyin.com/search/%E7%AC%AC%E4%BA%94%E4%BA%BA%E6%A0%BC%E5%87%BA%E7%89%88%E7%BC%96%E8%BE%91%E7%B2%BE%E5%8D%8EPV%E5%85%AC%E5%BC%80"
+          "title": "星期六是有田曦薇的颜色",
+          "metric": "777.5万",
+          "url": "https://www.douyin.com/search/%E6%98%9F%E6%9C%9F%E5%85%AD%E6%98%AF%E6%9C%89%E7%94%B0%E6%9B%A6%E8%96%87%E7%9A%84%E9%A2%9C%E8%89%B2"
         },
         {
           "rank": 29,
-          "title": "我担的KissMySoul甜到我心里了",
-          "metric": "801.3万",
-          "url": "https://www.douyin.com/search/%E6%88%91%E6%8B%85%E7%9A%84KissMySoul%E7%94%9C%E5%88%B0%E6%88%91%E5%BF%83%E9%87%8C%E4%BA%86"
+          "title": "第五人格出版编辑精华PV公开",
+          "metric": "776.6万",
+          "url": "https://www.douyin.com/search/%E7%AC%AC%E4%BA%94%E4%BA%BA%E6%A0%BC%E5%87%BA%E7%89%88%E7%BC%96%E8%BE%91%E7%B2%BE%E5%8D%8EPV%E5%85%AC%E5%BC%80"
         },
         {
           "rank": 30,
-          "title": "许飞演唱会有34首歌",
-          "metric": "796.0万",
-          "url": "https://www.douyin.com/search/%E8%AE%B8%E9%A3%9E%E6%BC%94%E5%94%B1%E4%BC%9A%E6%9C%8934%E9%A6%96%E6%AD%8C"
+          "title": "出发团都在看的黄景瑜神图",
+          "metric": "775.7万",
+          "url": "https://www.douyin.com/search/%E5%87%BA%E5%8F%91%E5%9B%A2%E9%83%BD%E5%9C%A8%E7%9C%8B%E7%9A%84%E9%BB%84%E6%99%AF%E7%91%9C%E7%A5%9E%E5%9B%BE"
         },
         {
           "rank": 31,
-          "title": "就这样线下查无此人",
-          "metric": "782.9万",
-          "url": "https://www.douyin.com/search/%E5%B0%B1%E8%BF%99%E6%A0%B7%E7%BA%BF%E4%B8%8B%E6%9F%A5%E6%97%A0%E6%AD%A4%E4%BA%BA"
+          "title": "张智霖深圳演唱会",
+          "metric": "775.3万",
+          "url": "https://www.douyin.com/search/%E5%BC%A0%E6%99%BA%E9%9C%96%E6%B7%B1%E5%9C%B3%E6%BC%94%E5%94%B1%E4%BC%9A"
         },
         {
           "rank": 32,
-          "title": "汽水音乐合伙人预约通道开启",
-          "metric": "781.7万",
-          "url": "https://www.douyin.com/search/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90%E5%90%88%E4%BC%99%E4%BA%BA%E9%A2%84%E7%BA%A6%E9%80%9A%E9%81%93%E5%BC%80%E5%90%AF"
+          "title": "跟着恩利逛吃沈阳找回童年记忆",
+          "metric": "775.1万",
+          "url": "https://www.douyin.com/search/%E8%B7%9F%E7%9D%80%E6%81%A9%E5%88%A9%E9%80%9B%E5%90%83%E6%B2%88%E9%98%B3%E6%89%BE%E5%9B%9E%E7%AB%A5%E5%B9%B4%E8%AE%B0%E5%BF%86"
         },
         {
           "rank": 33,
-          "title": "红发白敬亭帅到风扇摇头",
-          "metric": "780.2万",
-          "url": "https://www.douyin.com/search/%E7%BA%A2%E5%8F%91%E7%99%BD%E6%95%AC%E4%BA%AD%E5%B8%85%E5%88%B0%E9%A3%8E%E6%89%87%E6%91%87%E5%A4%B4"
+          "title": "边伯贤澳门见面会唱了女孩",
+          "metric": "774.0万",
+          "url": "https://www.douyin.com/search/%E8%BE%B9%E4%BC%AF%E8%B4%A4%E6%BE%B3%E9%97%A8%E8%A7%81%E9%9D%A2%E4%BC%9A%E5%94%B1%E4%BA%86%E5%A5%B3%E5%AD%A9"
         },
         {
           "rank": 34,
-          "title": "熊出没之探险日记开播9周年",
-          "metric": "779.7万",
-          "url": "https://www.douyin.com/search/%E7%86%8A%E5%87%BA%E6%B2%A1%E4%B9%8B%E6%8E%A2%E9%99%A9%E6%97%A5%E8%AE%B0%E5%BC%80%E6%92%AD9%E5%91%A8%E5%B9%B4"
-        },
-        {
-          "rank": 35,
-          "title": "绝区零塞西莉亚定位风系支援位",
-          "metric": "776.9万",
-          "url": "https://www.douyin.com/search/%E7%BB%9D%E5%8C%BA%E9%9B%B6%E5%A1%9E%E8%A5%BF%E8%8E%89%E4%BA%9A%E5%AE%9A%E4%BD%8D%E9%A3%8E%E7%B3%BB%E6%94%AF%E6%8F%B4%E4%BD%8D"
+          "title": "谁的宿舍还没两只鸵鸟了",
+          "metric": "773.6万",
+          "url": "https://www.douyin.com/search/%E8%B0%81%E7%9A%84%E5%AE%BF%E8%88%8D%E8%BF%98%E6%B2%A1%E4%B8%A4%E5%8F%AA%E9%B8%B5%E9%B8%9F%E4%BA%86"
         },
         {
           "rank": 36,
-          "title": "开口前这封音乐情书听得人动容",
-          "metric": "776.6万",
-          "url": "https://www.douyin.com/search/%E5%BC%80%E5%8F%A3%E5%89%8D%E8%BF%99%E5%B0%81%E9%9F%B3%E4%B9%90%E6%83%85%E4%B9%A6%E5%90%AC%E5%BE%97%E4%BA%BA%E5%8A%A8%E5%AE%B9"
+          "title": "余秀华现身许飞杭州演唱会",
+          "metric": "773.0万",
+          "url": "https://www.douyin.com/search/%E4%BD%99%E7%A7%80%E5%8D%8E%E7%8E%B0%E8%BA%AB%E8%AE%B8%E9%A3%9E%E6%9D%AD%E5%B7%9E%E6%BC%94%E5%94%B1%E4%BC%9A"
         },
         {
           "rank": 37,
-          "title": "你看世间朗朗有光照",
-          "metric": "776.4万",
-          "url": "https://www.douyin.com/search/%E4%BD%A0%E7%9C%8B%E4%B8%96%E9%97%B4%E6%9C%97%E6%9C%97%E6%9C%89%E5%85%89%E7%85%A7"
+          "title": "三角洲原来我们都可以是赛伊德",
+          "metric": "771.9万",
+          "url": "https://www.douyin.com/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E5%8E%9F%E6%9D%A5%E6%88%91%E4%BB%AC%E9%83%BD%E5%8F%AF%E4%BB%A5%E6%98%AF%E8%B5%9B%E4%BC%8A%E5%BE%B7"
         },
         {
           "rank": 38,
-          "title": "二档大姨模仿申请出战",
-          "metric": "775.9万",
-          "url": "https://www.douyin.com/search/%E4%BA%8C%E6%A1%A3%E5%A4%A7%E5%A7%A8%E6%A8%A1%E4%BB%BF%E7%94%B3%E8%AF%B7%E5%87%BA%E6%88%98"
+          "title": "出发团各家工作室都在卷神图",
+          "metric": "771.1万",
+          "url": "https://www.douyin.com/search/%E5%87%BA%E5%8F%91%E5%9B%A2%E5%90%84%E5%AE%B6%E5%B7%A5%E4%BD%9C%E5%AE%A4%E9%83%BD%E5%9C%A8%E5%8D%B7%E7%A5%9E%E5%9B%BE"
         },
         {
           "rank": 39,
-          "title": "严苛的训练迎来了专业选手",
-          "metric": "773.1万",
-          "url": "https://www.douyin.com/search/%E4%B8%A5%E8%8B%9B%E7%9A%84%E8%AE%AD%E7%BB%83%E8%BF%8E%E6%9D%A5%E4%BA%86%E4%B8%93%E4%B8%9A%E9%80%89%E6%89%8B"
+          "title": "我就这样暴力长开",
+          "metric": "770.4万",
+          "url": "https://www.douyin.com/search/%E6%88%91%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80"
         },
         {
           "rank": 40,
-          "title": "绝区零FES",
-          "metric": "772.5万",
-          "url": "https://www.douyin.com/search/%E7%BB%9D%E5%8C%BA%E9%9B%B6FES"
+          "title": "萌宠的星期六是灰色的",
+          "metric": "769.9万",
+          "url": "https://www.douyin.com/search/%E8%90%8C%E5%AE%A0%E7%9A%84%E6%98%9F%E6%9C%9F%E5%85%AD%E6%98%AF%E7%81%B0%E8%89%B2%E7%9A%84"
         },
         {
           "rank": 41,
-          "title": "看看前世的自己",
-          "metric": "771.7万",
-          "url": "https://www.douyin.com/search/%E7%9C%8B%E7%9C%8B%E5%89%8D%E4%B8%96%E7%9A%84%E8%87%AA%E5%B7%B1"
+          "title": "你看世间朗朗有光照",
+          "metric": "769.1万",
+          "url": "https://www.douyin.com/search/%E4%BD%A0%E7%9C%8B%E4%B8%96%E9%97%B4%E6%9C%97%E6%9C%97%E6%9C%89%E5%85%89%E7%85%A7"
         },
         {
           "rank": 42,
-          "title": "摊牌了 我真有点实力",
-          "metric": "770.7万",
-          "url": "https://www.douyin.com/search/%E6%91%8A%E7%89%8C%E4%BA%86+%E6%88%91%E7%9C%9F%E6%9C%89%E7%82%B9%E5%AE%9E%E5%8A%9B"
+          "title": "孙颖莎零封渡边劳拉",
+          "metric": "768.9万",
+          "url": "https://www.douyin.com/search/%E5%AD%99%E9%A2%96%E8%8E%8E%E9%9B%B6%E5%B0%81%E6%B8%A1%E8%BE%B9%E5%8A%B3%E6%8B%89"
         },
         {
           "rank": 43,
-          "title": "我爱上一张脸失去所有底线",
-          "metric": "770.2万",
-          "url": "https://www.douyin.com/search/%E6%88%91%E7%88%B1%E4%B8%8A%E4%B8%80%E5%BC%A0%E8%84%B8%E5%A4%B1%E5%8E%BB%E6%89%80%E6%9C%89%E5%BA%95%E7%BA%BF"
+          "title": "王一博LETGO新歌片段释出",
+          "metric": "768.6万",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E4%B8%80%E5%8D%9ALETGO%E6%96%B0%E6%AD%8C%E7%89%87%E6%AE%B5%E9%87%8A%E5%87%BA"
         },
         {
           "rank": 44,
-          "title": "此刻的生活光鲜背后好有戏",
-          "metric": "770.0万",
-          "url": "https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%85%89%E9%B2%9C%E8%83%8C%E5%90%8E%E5%A5%BD%E6%9C%89%E6%88%8F"
+          "title": "三角洲应援限定动作领取攻略",
+          "metric": "768.5万",
+          "url": "https://www.douyin.com/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E5%BA%94%E6%8F%B4%E9%99%90%E5%AE%9A%E5%8A%A8%E4%BD%9C%E9%A2%86%E5%8F%96%E6%94%BB%E7%95%A5"
         },
         {
           "rank": 45,
-          "title": "看海BO3挑战",
-          "metric": "769.8万",
-          "url": "https://www.douyin.com/search/%E7%9C%8B%E6%B5%B7BO3%E6%8C%91%E6%88%98"
+          "title": "蛋仔暖冬福利来袭",
+          "metric": "768.4万",
+          "url": "https://www.douyin.com/search/%E8%9B%8B%E4%BB%94%E6%9A%96%E5%86%AC%E7%A6%8F%E5%88%A9%E6%9D%A5%E8%A2%AD"
         },
         {
           "rank": 46,
-          "title": "明星工作室进入神图单发时代",
-          "metric": "769.7万",
-          "url": "https://www.douyin.com/search/%E6%98%8E%E6%98%9F%E5%B7%A5%E4%BD%9C%E5%AE%A4%E8%BF%9B%E5%85%A5%E7%A5%9E%E5%9B%BE%E5%8D%95%E5%8F%91%E6%97%B6%E4%BB%A3"
+          "title": "穿成蓝色妖姬去见蔡徐坤",
+          "metric": "766.7万",
+          "url": "https://www.douyin.com/search/%E7%A9%BF%E6%88%90%E8%93%9D%E8%89%B2%E5%A6%96%E5%A7%AC%E5%8E%BB%E8%A7%81%E8%94%A1%E5%BE%90%E5%9D%A4"
         },
         {
           "rank": 47,
-          "title": "万妖图录传之云州异客登陆影院",
-          "metric": "768.2万",
-          "url": "https://www.douyin.com/search/%E4%B8%87%E5%A6%96%E5%9B%BE%E5%BD%95%E4%BC%A0%E4%B9%8B%E4%BA%91%E5%B7%9E%E5%BC%82%E5%AE%A2%E7%99%BB%E9%99%86%E5%BD%B1%E9%99%A2"
+          "title": "邓超Angelababy空降阿可千猫王国",
+          "metric": "765.9万",
+          "url": "https://www.douyin.com/search/%E9%82%93%E8%B6%85Angelababy%E7%A9%BA%E9%99%8D%E9%98%BF%E5%8F%AF%E5%8D%83%E7%8C%AB%E7%8E%8B%E5%9B%BD"
         },
         {
           "rank": 48,
-          "title": "盘点那些第五人格神操作",
-          "metric": "768.0万",
-          "url": "https://www.douyin.com/search/%E7%9B%98%E7%82%B9%E9%82%A3%E4%BA%9B%E7%AC%AC%E4%BA%94%E4%BA%BA%E6%A0%BC%E7%A5%9E%E6%93%8D%E4%BD%9C"
-        },
-        {
-          "rank": 49,
-          "title": "草莓桶蛋糕已经进化成XXXL号了",
-          "metric": "767.9万",
-          "url": "https://www.douyin.com/search/%E8%8D%89%E8%8E%93%E6%A1%B6%E8%9B%8B%E7%B3%95%E5%B7%B2%E7%BB%8F%E8%BF%9B%E5%8C%96%E6%88%90XXXL%E5%8F%B7%E4%BA%86"
+          "title": "会跳舞的螃蟹机器人",
+          "metric": "765.7万",
+          "url": "https://www.douyin.com/search/%E4%BC%9A%E8%B7%B3%E8%88%9E%E7%9A%84%E8%9E%83%E8%9F%B9%E6%9C%BA%E5%99%A8%E4%BA%BA"
         },
         {
           "rank": 50,
-          "title": "在济南过一个冒热气的周末",
-          "metric": "767.7万",
-          "url": "https://www.douyin.com/search/%E5%9C%A8%E6%B5%8E%E5%8D%97%E8%BF%87%E4%B8%80%E4%B8%AA%E5%86%92%E7%83%AD%E6%B0%94%E7%9A%84%E5%91%A8%E6%9C%AB"
+          "title": "寰际杭州双职业赛",
+          "metric": "765.3万",
+          "url": "https://www.douyin.com/search/%E5%AF%B0%E9%99%85%E6%9D%AD%E5%B7%9E%E5%8F%8C%E8%81%8C%E4%B8%9A%E8%B5%9B"
         }
       ]
     },
@@ -317,285 +293,285 @@
       "items": [
         {
           "rank": 1,
-          "title": "于东来现身深圳迪厅舞姿火辣",
-          "metric": "112万",
+          "title": "国考多岗位无人报名",
+          "metric": "132万",
           "url": "https://tophub.today/n/KqndgxeLl9"
         },
         {
           "rank": 2,
-          "title": "NBA回应东契奇与球迷冲突",
-          "metric": "79万",
-          "url": "https://s.weibo.com/weibo?q=NBA%E5%9B%9E%E5%BA%94%E4%B8%9C%E5%A5%91%E5%A5%87%E4%B8%8E%E7%90%83%E8%BF%B7%E5%86%B2%E7%AA%81"
+          "title": "TEC 白小纯",
+          "metric": "85万",
+          "url": "https://s.weibo.com/weibo?q=TEC+%E7%99%BD%E5%B0%8F%E7%BA%AF"
+        },
+        {
+          "rank": 3,
+          "title": "来自天宫的礼物即将抵达地球",
+          "metric": "70万",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%A5%E8%87%AA%E5%A4%A9%E5%AE%AB%E7%9A%84%E7%A4%BC%E7%89%A9%E5%8D%B3%E5%B0%86%E6%8A%B5%E8%BE%BE%E5%9C%B0%E7%90%83"
         },
         {
           "rank": 4,
-          "title": "夜间买药上淘宝闪购",
-          "metric": "62万",
-          "url": "https://s.weibo.com/weibo?q=%E5%A4%9C%E9%97%B4%E4%B9%B0%E8%8D%AF%E4%B8%8A%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD"
+          "title": "老板让我和分酒器滚出去",
+          "metric": "53万",
+          "url": "https://s.weibo.com/weibo?q=%E8%80%81%E6%9D%BF%E8%AE%A9%E6%88%91%E5%92%8C%E5%88%86%E9%85%92%E5%99%A8%E6%BB%9A%E5%87%BA%E5%8E%BB"
         },
         {
           "rank": 5,
-          "title": "范丞丞你要毁了李晨吗",
-          "metric": "59万",
-          "url": "https://s.weibo.com/weibo?q=%E8%8C%83%E4%B8%9E%E4%B8%9E%E4%BD%A0%E8%A6%81%E6%AF%81%E4%BA%86%E6%9D%8E%E6%99%A8%E5%90%97"
+          "title": "曝iG给了ELK顶薪",
+          "metric": "31万",
+          "url": "https://s.weibo.com/weibo?q=%E6%9B%9DiG%E7%BB%99%E4%BA%86ELK%E9%A1%B6%E8%96%AA"
         },
         {
           "rank": 6,
-          "title": "178万卖房次日得知拆迁房主反悔",
-          "metric": "40万",
-          "url": "https://s.weibo.com/weibo?q=178%E4%B8%87%E5%8D%96%E6%88%BF%E6%AC%A1%E6%97%A5%E5%BE%97%E7%9F%A5%E6%8B%86%E8%BF%81%E6%88%BF%E4%B8%BB%E5%8F%8D%E6%82%94"
+          "title": "iPhoneDuo直播中爆屏",
+          "metric": "30万",
+          "url": "https://s.weibo.com/weibo?q=iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F"
         },
         {
           "rank": 7,
-          "title": "厉娜大哭 惊恐发作",
-          "metric": "39万",
-          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%A4%A7%E5%93%AD+%E6%83%8A%E6%81%90%E5%8F%91%E4%BD%9C"
+          "title": "超话年度创作",
+          "metric": "30万",
+          "url": "https://s.weibo.com/weibo?q=%E8%B6%85%E8%AF%9D%E5%B9%B4%E5%BA%A6%E5%88%9B%E4%BD%9C"
         },
         {
           "rank": 8,
-          "title": "微博国际文化交流之夜节目单",
-          "metric": "39万",
-          "url": "https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E5%9B%BD%E9%99%85%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E4%B9%8B%E5%A4%9C%E8%8A%82%E7%9B%AE%E5%8D%95"
+          "title": "乘风2027 文吉儿",
+          "metric": "29万",
+          "url": "https://s.weibo.com/weibo?q=%E4%B9%98%E9%A3%8E2027+%E6%96%87%E5%90%89%E5%84%BF"
         },
         {
           "rank": 9,
-          "title": "董明珠直播训员工引争议",
-          "metric": "39万",
-          "url": "https://s.weibo.com/weibo?q=%E8%91%A3%E6%98%8E%E7%8F%A0%E7%9B%B4%E6%92%AD%E8%AE%AD%E5%91%98%E5%B7%A5%E5%BC%95%E4%BA%89%E8%AE%AE"
+          "title": "国考难度",
+          "metric": "28万",
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E9%9A%BE%E5%BA%A6"
         },
         {
           "rank": 10,
-          "title": "澳门老人去珠海养老每月补5000元",
-          "metric": "38万",
-          "url": "https://s.weibo.com/weibo?q=%E6%BE%B3%E9%97%A8%E8%80%81%E4%BA%BA%E5%8E%BB%E7%8F%A0%E6%B5%B7%E5%85%BB%E8%80%81%E6%AF%8F%E6%9C%88%E8%A1%A55000%E5%85%83"
+          "title": "孙颖莎称团队要团结一心",
+          "metric": "26万",
+          "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E7%A7%B0%E5%9B%A2%E9%98%9F%E8%A6%81%E5%9B%A2%E7%BB%93%E4%B8%80%E5%BF%83"
         },
         {
           "rank": 11,
-          "title": "梁靖崑赴俄超打球原因",
-          "metric": "37万",
-          "url": "https://s.weibo.com/weibo?q=%E6%A2%81%E9%9D%96%E5%B4%91%E8%B5%B4%E4%BF%84%E8%B6%85%E6%89%93%E7%90%83%E5%8E%9F%E5%9B%A0"
+          "title": "最适合去后会友期戴的项链出现了",
+          "metric": "23万",
+          "url": "https://s.weibo.com/weibo?q=%E6%9C%80%E9%80%82%E5%90%88%E5%8E%BB%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%88%B4%E7%9A%84%E9%A1%B9%E9%93%BE%E5%87%BA%E7%8E%B0%E4%BA%86"
         },
         {
           "rank": 12,
-          "title": "微博国际文化交流之夜红毯",
-          "metric": "37万",
-          "url": "https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E5%9B%BD%E9%99%85%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E4%B9%8B%E5%A4%9C%E7%BA%A2%E6%AF%AF"
+          "title": "女生捡十四万戒指归还后酬谢纠纷",
+          "metric": "23万",
+          "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E7%94%9F%E6%8D%A1%E5%8D%81%E5%9B%9B%E4%B8%87%E6%88%92%E6%8C%87%E5%BD%92%E8%BF%98%E5%90%8E%E9%85%AC%E8%B0%A2%E7%BA%A0%E7%BA%B7"
         },
         {
-          "rank": 13,
-          "title": "杨兰兰悉尼酒驾案出庭",
-          "metric": "37万",
-          "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E5%85%B0%E5%85%B0%E6%82%89%E5%B0%BC%E9%85%92%E9%A9%BE%E6%A1%88%E5%87%BA%E5%BA%AD"
+          "rank": 14,
+          "title": "娜然拥有传说中可以嫁进豪门的发质",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=%E5%A8%9C%E7%84%B6%E6%8B%A5%E6%9C%89%E4%BC%A0%E8%AF%B4%E4%B8%AD%E5%8F%AF%E4%BB%A5%E5%AB%81%E8%BF%9B%E8%B1%AA%E9%97%A8%E7%9A%84%E5%8F%91%E8%B4%A8"
         },
         {
           "rank": 15,
-          "title": "网友扒出厉娜雪藏期间行程图",
-          "metric": "36万",
-          "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E5%8F%8B%E6%89%92%E5%87%BA%E5%8E%89%E5%A8%9C%E9%9B%AA%E8%97%8F%E6%9C%9F%E9%97%B4%E8%A1%8C%E7%A8%8B%E5%9B%BE"
+          "title": "曝许飞厉娜没和好",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E6%B2%A1%E5%92%8C%E5%A5%BD"
         },
         {
           "rank": 16,
-          "title": "曝辛巴赔蛋蛋3个多亿",
-          "metric": "36万",
-          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E8%BE%9B%E5%B7%B4%E8%B5%94%E8%9B%8B%E8%9B%8B3%E4%B8%AA%E5%A4%9A%E4%BA%BF"
+          "title": "何洁 李宇春",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=%E4%BD%95%E6%B4%81+%E6%9D%8E%E5%AE%87%E6%98%A5"
         },
         {
           "rank": 17,
-          "title": "后会友期给文吉儿美颜了",
-          "metric": "36万",
-          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E7%BB%99%E6%96%87%E5%90%89%E5%84%BF%E7%BE%8E%E9%A2%9C%E4%BA%86"
+          "title": "柳岩 假的",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=%E6%9F%B3%E5%B2%A9+%E5%81%87%E7%9A%84"
         },
         {
           "rank": 18,
-          "title": "董明珠让拿手机员工没动她急了",
-          "metric": "35万",
-          "url": "https://s.weibo.com/weibo?q=%E8%91%A3%E6%98%8E%E7%8F%A0%E8%AE%A9%E6%8B%BF%E6%89%8B%E6%9C%BA%E5%91%98%E5%B7%A5%E6%B2%A1%E5%8A%A8%E5%A5%B9%E6%80%A5%E4%BA%86"
+          "title": "国考图推 给刘义恒下战书",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E5%9B%BE%E6%8E%A8+%E7%BB%99%E5%88%98%E4%B9%89%E6%81%92%E4%B8%8B%E6%88%98%E4%B9%A6"
         },
         {
           "rank": 19,
-          "title": "徐嘉余王冰冰恋情传闻时间线",
-          "metric": "29万",
-          "url": "https://s.weibo.com/weibo?q=%E5%BE%90%E5%98%89%E4%BD%99%E7%8E%8B%E5%86%B0%E5%86%B0%E6%81%8B%E6%83%85%E4%BC%A0%E9%97%BB%E6%97%B6%E9%97%B4%E7%BA%BF"
+          "title": "冯骥长文被批精英主义",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=%E5%86%AF%E9%AA%A5%E9%95%BF%E6%96%87%E8%A2%AB%E6%89%B9%E7%B2%BE%E8%8B%B1%E4%B8%BB%E4%B9%89"
         },
         {
           "rank": 20,
-          "title": "吴磊 大哥摆拍被全国人民知道了",
-          "metric": "29万",
-          "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E7%A3%8A+%E5%A4%A7%E5%93%A5%E6%91%86%E6%8B%8D%E8%A2%AB%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E7%9F%A5%E9%81%93%E4%BA%86"
-        },
-        {
-          "rank": 21,
-          "title": "冯骥后AI时代最重要的问题",
-          "metric": "27万",
-          "url": "https://s.weibo.com/weibo?q=%E5%86%AF%E9%AA%A5%E5%90%8EAI%E6%97%B6%E4%BB%A3%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E9%97%AE%E9%A2%98"
+          "title": "厉娜粉丝知道厉娜接私活",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E7%B2%89%E4%B8%9D%E7%9F%A5%E9%81%93%E5%8E%89%E5%A8%9C%E6%8E%A5%E7%A7%81%E6%B4%BB"
         },
         {
           "rank": 22,
-          "title": "孟子义的红唇",
-          "metric": "26万",
-          "url": "https://s.weibo.com/weibo?q=%E5%AD%9F%E5%AD%90%E4%B9%89%E7%9A%84%E7%BA%A2%E5%94%87"
+          "title": "何洁曾不止一次公开吐槽李宇春",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=%E4%BD%95%E6%B4%81%E6%9B%BE%E4%B8%8D%E6%AD%A2%E4%B8%80%E6%AC%A1%E5%85%AC%E5%BC%80%E5%90%90%E6%A7%BD%E6%9D%8E%E5%AE%87%E6%98%A5"
+        },
+        {
+          "rank": 23,
+          "title": "成毅六福珠宝共耀香港盛典",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=%E6%88%90%E6%AF%85%E5%85%AD%E7%A6%8F%E7%8F%A0%E5%AE%9D%E5%85%B1%E8%80%80%E9%A6%99%E6%B8%AF%E7%9B%9B%E5%85%B8"
         },
         {
           "rank": 24,
-          "title": "马天宇说后会友期和某人起争执了",
-          "metric": "26万",
-          "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E8%AF%B4%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%92%8C%E6%9F%90%E4%BA%BA%E8%B5%B7%E4%BA%89%E6%89%A7%E4%BA%86"
+          "title": "被送养男子质问为什么穷还要生二胎",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=%E8%A2%AB%E9%80%81%E5%85%BB%E7%94%B7%E5%AD%90%E8%B4%A8%E9%97%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E7%A9%B7%E8%BF%98%E8%A6%81%E7%94%9F%E4%BA%8C%E8%83%8E"
         },
         {
           "rank": 25,
-          "title": "许飞 原来有些告别是没有告别的",
-          "metric": "25万",
-          "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E+%E5%8E%9F%E6%9D%A5%E6%9C%89%E4%BA%9B%E5%91%8A%E5%88%AB%E6%98%AF%E6%B2%A1%E6%9C%89%E5%91%8A%E5%88%AB%E7%9A%84"
+          "title": "那时候赵丽颖也才刚进入演艺圈啊",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=%E9%82%A3%E6%97%B6%E5%80%99%E8%B5%B5%E4%B8%BD%E9%A2%96%E4%B9%9F%E6%89%8D%E5%88%9A%E8%BF%9B%E5%85%A5%E6%BC%94%E8%89%BA%E5%9C%88%E5%95%8A"
         },
         {
           "rank": 26,
-          "title": "王星越说自己北京有四个家",
-          "metric": "24万",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%98%9F%E8%B6%8A%E8%AF%B4%E8%87%AA%E5%B7%B1%E5%8C%97%E4%BA%AC%E6%9C%89%E5%9B%9B%E4%B8%AA%E5%AE%B6"
+          "title": "肖战十日终焉全新预告",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E5%8D%81%E6%97%A5%E7%BB%88%E7%84%89%E5%85%A8%E6%96%B0%E9%A2%84%E5%91%8A"
         },
         {
           "rank": 27,
-          "title": "曝苹果器重iPhone20Pro系列",
+          "title": "美国网友开三蹦子接娃被围观",
           "metric": "22万",
-          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E8%8B%B9%E6%9E%9C%E5%99%A8%E9%87%8DiPhone20Pro%E7%B3%BB%E5%88%97"
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E7%BD%91%E5%8F%8B%E5%BC%80%E4%B8%89%E8%B9%A6%E5%AD%90%E6%8E%A5%E5%A8%83%E8%A2%AB%E5%9B%B4%E8%A7%82"
         },
         {
           "rank": 28,
-          "title": "韩维辰用嘴喂猫",
-          "metric": "21万",
-          "url": "https://s.weibo.com/weibo?q=%E9%9F%A9%E7%BB%B4%E8%BE%B0%E7%94%A8%E5%98%B4%E5%96%82%E7%8C%AB"
+          "title": "王楚钦说自己整个的心气在回来",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6%E8%AF%B4%E8%87%AA%E5%B7%B1%E6%95%B4%E4%B8%AA%E7%9A%84%E5%BF%83%E6%B0%94%E5%9C%A8%E5%9B%9E%E6%9D%A5"
         },
         {
           "rank": 29,
-          "title": "东契奇31投31分",
-          "metric": "21万",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%9C%E5%A5%91%E5%A5%8731%E6%8A%9531%E5%88%86"
+          "title": "50余人摘橘仅留10元果农拒绝和解",
+          "metric": "22万",
+          "url": "https://s.weibo.com/weibo?q=50%E4%BD%99%E4%BA%BA%E6%91%98%E6%A9%98%E4%BB%85%E7%95%9910%E5%85%83%E6%9E%9C%E5%86%9C%E6%8B%92%E7%BB%9D%E5%92%8C%E8%A7%A3"
         },
         {
           "rank": 30,
-          "title": "女子身高153难买衣服怒而自己做",
+          "title": "鸠山由纪夫为日本侵略历史道歉",
           "metric": "21万",
-          "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E8%BA%AB%E9%AB%98153%E9%9A%BE%E4%B9%B0%E8%A1%A3%E6%9C%8D%E6%80%92%E8%80%8C%E8%87%AA%E5%B7%B1%E5%81%9A"
+          "url": "https://s.weibo.com/weibo?q=%E9%B8%A0%E5%B1%B1%E7%94%B1%E7%BA%AA%E5%A4%AB%E4%B8%BA%E6%97%A5%E6%9C%AC%E4%BE%B5%E7%95%A5%E5%8E%86%E5%8F%B2%E9%81%93%E6%AD%89"
         },
         {
           "rank": 32,
-          "title": "泄露身份证后四位有多危险",
-          "metric": "20万",
-          "url": "https://s.weibo.com/weibo?q=%E6%B3%84%E9%9C%B2%E8%BA%AB%E4%BB%BD%E8%AF%81%E5%90%8E%E5%9B%9B%E4%BD%8D%E6%9C%89%E5%A4%9A%E5%8D%B1%E9%99%A9"
+          "title": "国考图推好难",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E5%9B%BE%E6%8E%A8%E5%A5%BD%E9%9A%BE"
         },
         {
           "rank": 33,
-          "title": "王一博新歌海报",
-          "metric": "20万",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C%E6%B5%B7%E6%8A%A5"
+          "title": "两京十五日太子回宫",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%A4%AA%E5%AD%90%E5%9B%9E%E5%AE%AB"
         },
         {
           "rank": 34,
-          "title": "沙丘3导演很失望复联5撞档",
-          "metric": "18万",
-          "url": "https://s.weibo.com/weibo?q=%E6%B2%99%E4%B8%983%E5%AF%BC%E6%BC%94%E5%BE%88%E5%A4%B1%E6%9C%9B%E5%A4%8D%E8%81%945%E6%92%9E%E6%A1%A3"
+          "title": "苏醒 网友是对的",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E8%8B%8F%E9%86%92+%E7%BD%91%E5%8F%8B%E6%98%AF%E5%AF%B9%E7%9A%84"
+        },
+        {
+          "rank": 35,
+          "title": "柳岩印小天感情时间线",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E6%9F%B3%E5%B2%A9%E5%8D%B0%E5%B0%8F%E5%A4%A9%E6%84%9F%E6%83%85%E6%97%B6%E9%97%B4%E7%BA%BF"
         },
         {
           "rank": 36,
-          "title": "微博国际文化交流之夜",
-          "metric": "18万",
-          "url": "https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E5%9B%BD%E9%99%85%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E4%B9%8B%E5%A4%9C"
+          "title": "曝BLG新AD二选一",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E6%9B%9DBLG%E6%96%B0AD%E4%BA%8C%E9%80%89%E4%B8%80"
         },
         {
           "rank": 37,
-          "title": "看后会友期吵架报警",
-          "metric": "18万",
-          "url": "https://s.weibo.com/weibo?q=%E7%9C%8B%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%90%B5%E6%9E%B6%E6%8A%A5%E8%AD%A6"
+          "title": "曝iG四等一",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E6%9B%9DiG%E5%9B%9B%E7%AD%89%E4%B8%80"
         },
         {
           "rank": 38,
-          "title": "王源 易烊千玺",
-          "metric": "18万",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%BA%90+%E6%98%93%E7%83%8A%E5%8D%83%E7%8E%BA"
+          "title": "郑晓龙新剧凑齐双金马影后",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E9%83%91%E6%99%93%E9%BE%99%E6%96%B0%E5%89%A7%E5%87%91%E9%BD%90%E5%8F%8C%E9%87%91%E9%A9%AC%E5%BD%B1%E5%90%8E"
         },
         {
           "rank": 39,
-          "title": "曝邓紫棋男友香港买婚房",
-          "metric": "17万",
-          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E9%82%93%E7%B4%AB%E6%A3%8B%E7%94%B7%E5%8F%8B%E9%A6%99%E6%B8%AF%E4%B9%B0%E5%A9%9A%E6%88%BF"
+          "title": "申论",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B3%E8%AE%BA"
         },
         {
           "rank": 40,
-          "title": "教育系统内鬼出卖3.5万学生信息",
-          "metric": "17万",
-          "url": "https://s.weibo.com/weibo?q=%E6%95%99%E8%82%B2%E7%B3%BB%E7%BB%9F%E5%86%85%E9%AC%BC%E5%87%BA%E5%8D%963.5%E4%B8%87%E5%AD%A6%E7%94%9F%E4%BF%A1%E6%81%AF"
+          "title": "刘耀文回复粉丝叫我干嘛",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E5%88%98%E8%80%80%E6%96%87%E5%9B%9E%E5%A4%8D%E7%B2%89%E4%B8%9D%E5%8F%AB%E6%88%91%E5%B9%B2%E5%98%9B"
         },
         {
           "rank": 41,
-          "title": "老实人吹牛是这样的",
-          "metric": "17万",
-          "url": "https://s.weibo.com/weibo?q=%E8%80%81%E5%AE%9E%E4%BA%BA%E5%90%B9%E7%89%9B%E6%98%AF%E8%BF%99%E6%A0%B7%E7%9A%84"
+          "title": "王者S46赛季版本爆料",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%80%85S46%E8%B5%9B%E5%AD%A3%E7%89%88%E6%9C%AC%E7%88%86%E6%96%99"
         },
         {
           "rank": 42,
-          "title": "我本来以为我是学不会英语的",
-          "metric": "17万",
-          "url": "https://s.weibo.com/weibo?q=%E6%88%91%E6%9C%AC%E6%9D%A5%E4%BB%A5%E4%B8%BA%E6%88%91%E6%98%AF%E5%AD%A6%E4%B8%8D%E4%BC%9A%E8%8B%B1%E8%AF%AD%E7%9A%84"
+          "title": "唐飞虎从月之暗面离职",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E5%94%90%E9%A3%9E%E8%99%8E%E4%BB%8E%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2%E7%A6%BB%E8%81%8C"
         },
         {
           "rank": 43,
-          "title": "易烊千玺伤口还没好就撕掉创可贴",
-          "metric": "17万",
-          "url": "https://s.weibo.com/weibo?q=%E6%98%93%E7%83%8A%E5%8D%83%E7%8E%BA%E4%BC%A4%E5%8F%A3%E8%BF%98%E6%B2%A1%E5%A5%BD%E5%B0%B1%E6%92%95%E6%8E%89%E5%88%9B%E5%8F%AF%E8%B4%B4"
+          "title": "成毅在故宫跑出残影",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E6%88%90%E6%AF%85%E5%9C%A8%E6%95%85%E5%AE%AB%E8%B7%91%E5%87%BA%E6%AE%8B%E5%BD%B1"
         },
         {
           "rank": 44,
-          "title": "金饰克价涨到1093元",
-          "metric": "17万",
-          "url": "https://s.weibo.com/weibo?q=%E9%87%91%E9%A5%B0%E5%85%8B%E4%BB%B7%E6%B6%A8%E5%88%B01093%E5%85%83"
+          "title": "方太初真的成庄国栋女儿了",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E6%96%B9%E5%A4%AA%E5%88%9D%E7%9C%9F%E7%9A%84%E6%88%90%E5%BA%84%E5%9B%BD%E6%A0%8B%E5%A5%B3%E5%84%BF%E4%BA%86"
         },
         {
           "rank": 45,
-          "title": "搭载华为乾崑车型集体上分",
-          "metric": "16万",
-          "url": "https://s.weibo.com/weibo?q=%E6%90%AD%E8%BD%BD%E5%8D%8E%E4%B8%BA%E4%B9%BE%E5%B4%91%E8%BD%A6%E5%9E%8B%E9%9B%86%E4%BD%93%E4%B8%8A%E5%88%86"
+          "title": "国考答案",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E7%AD%94%E6%A1%88"
         },
         {
           "rank": 46,
-          "title": "iPhone20Pro陶瓷限量版传闻",
-          "metric": "16万",
-          "url": "https://s.weibo.com/weibo?q=iPhone20Pro%E9%99%B6%E7%93%B7%E9%99%90%E9%87%8F%E7%89%88%E4%BC%A0%E9%97%BB"
+          "title": "曝Elk加入iG",
+          "metric": "21万",
+          "url": "https://s.weibo.com/weibo?q=%E6%9B%9DElk%E5%8A%A0%E5%85%A5iG"
         },
         {
           "rank": 47,
-          "title": "芒果拍竞男 变形计基因觉醒了",
-          "metric": "16万",
-          "url": "https://s.weibo.com/weibo?q=%E8%8A%92%E6%9E%9C%E6%8B%8D%E7%AB%9E%E7%94%B7+%E5%8F%98%E5%BD%A2%E8%AE%A1%E5%9F%BA%E5%9B%A0%E8%A7%89%E9%86%92%E4%BA%86"
+          "title": "贷款逾期罚息不再一刀切了",
+          "metric": "20万",
+          "url": "https://s.weibo.com/weibo?q=%E8%B4%B7%E6%AC%BE%E9%80%BE%E6%9C%9F%E7%BD%9A%E6%81%AF%E4%B8%8D%E5%86%8D%E4%B8%80%E5%88%80%E5%88%87%E4%BA%86"
         },
         {
           "rank": 48,
-          "title": "现在就出发",
-          "metric": "16万",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91"
-        },
-        {
-          "rank": 49,
-          "title": "宝珠谢砚终于圆房",
-          "metric": "16万",
-          "url": "https://s.weibo.com/weibo?q=%E5%AE%9D%E7%8F%A0%E8%B0%A2%E7%A0%9A%E7%BB%88%E4%BA%8E%E5%9C%86%E6%88%BF"
+          "title": "文章逛张氏帅府几度哽咽落泪",
+          "metric": "20万",
+          "url": "https://s.weibo.com/weibo?q=%E6%96%87%E7%AB%A0%E9%80%9B%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C%E5%87%A0%E5%BA%A6%E5%93%BD%E5%92%BD%E8%90%BD%E6%B3%AA"
         },
         {
           "rank": 50,
-          "title": "白敬亭翻译界来天才了",
-          "metric": "16万",
-          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E6%95%AC%E4%BA%AD%E7%BF%BB%E8%AF%91%E7%95%8C%E6%9D%A5%E5%A4%A9%E6%89%8D%E4%BA%86"
+          "title": "许飞 楚门的世界",
+          "metric": "20万",
+          "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E+%E6%A5%9A%E9%97%A8%E7%9A%84%E4%B8%96%E7%95%8C"
         },
         {
           "rank": 51,
-          "title": "董明珠直播数次训斥员工",
-          "metric": "16万",
-          "url": "https://s.weibo.com/weibo?q=%E8%91%A3%E6%98%8E%E7%8F%A0%E7%9B%B4%E6%92%AD%E6%95%B0%E6%AC%A1%E8%AE%AD%E6%96%A5%E5%91%98%E5%B7%A5"
-        },
-        {
-          "rank": 52,
-          "title": "网传人工智能倒查贪腐",
-          "metric": "16万",
-          "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E4%BC%A0%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%80%92%E6%9F%A5%E8%B4%AA%E8%85%90"
+          "title": "泰国遭非礼女歌手回应脚踢男子面部",
+          "metric": "20万",
+          "url": "https://s.weibo.com/weibo?q=%E6%B3%B0%E5%9B%BD%E9%81%AD%E9%9D%9E%E7%A4%BC%E5%A5%B3%E6%AD%8C%E6%89%8B%E5%9B%9E%E5%BA%94%E8%84%9A%E8%B8%A2%E7%94%B7%E5%AD%90%E9%9D%A2%E9%83%A8"
         }
       ]
     },
@@ -867,259 +843,271 @@
       "nodeId": "140",
       "sourceName": "夸克",
       "listName": "热搜榜",
-      "itemCount": 42,
+      "itemCount": 44,
       "items": [
         {
           "rank": 1,
-          "title": "高校将僵尸车改成共享自行车",
-          "metric": "300.2万",
+          "title": "一句“你好” 0.000528元",
+          "metric": "299.5万",
           "url": "https://tophub.today/n/n6YoVqDeZa"
         },
         {
           "rank": 2,
-          "title": "徐嘉余王冰冰被曝领证",
-          "metric": "283.2万",
-          "url": "https://so.m.sm.cn/s?q=%E5%BE%90%E5%98%89%E4%BD%99%E7%8E%8B%E5%86%B0%E5%86%B0%E8%A2%AB%E6%9B%9D%E9%A2%86%E8%AF%81"
+          "title": "国考多岗位无人报名",
+          "metric": "277.3万",
+          "url": "https://so.m.sm.cn/s?q=%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D"
+        },
+        {
+          "rank": 3,
+          "title": "摊主突然离世后 收款提示音响了一夜",
+          "metric": "272.3万",
+          "url": "https://so.m.sm.cn/s?q=%E6%91%8A%E4%B8%BB%E7%AA%81%E7%84%B6%E7%A6%BB%E4%B8%96%E5%90%8E+%E6%94%B6%E6%AC%BE%E6%8F%90%E7%A4%BA%E9%9F%B3%E5%93%8D%E4%BA%86%E4%B8%80%E5%A4%9C"
+        },
+        {
+          "rank": 4,
+          "title": "1050万元大奖至今无人认领 官方发公告",
+          "metric": "267.9万",
+          "url": "https://so.m.sm.cn/s?q=1050%E4%B8%87%E5%85%83%E5%A4%A7%E5%A5%96%E8%87%B3%E4%BB%8A%E6%97%A0%E4%BA%BA%E8%AE%A4%E9%A2%86+%E5%AE%98%E6%96%B9%E5%8F%91%E5%85%AC%E5%91%8A"
         },
         {
           "rank": 5,
-          "title": "178万卖房次日得知拆迁房主反悔",
-          "metric": "255.1万",
-          "url": "https://so.m.sm.cn/s?q=178%E4%B8%87%E5%8D%96%E6%88%BF%E6%AC%A1%E6%97%A5%E5%BE%97%E7%9F%A5%E6%8B%86%E8%BF%81%E6%88%BF%E4%B8%BB%E5%8F%8D%E6%82%94"
+          "title": "朋友结婚男子欲随礼2万 民警:绝交吧",
+          "metric": "258.5万",
+          "url": "https://so.m.sm.cn/s?q=%E6%9C%8B%E5%8F%8B%E7%BB%93%E5%A9%9A%E7%94%B7%E5%AD%90%E6%AC%B2%E9%9A%8F%E7%A4%BC2%E4%B8%87+%E6%B0%91%E8%AD%A6%3A%E7%BB%9D%E4%BA%A4%E5%90%A7"
         },
         {
           "rank": 6,
-          "title": "在职教师出卖3.5万余条学生信息",
-          "metric": "255.0万",
-          "url": "https://so.m.sm.cn/s?q=%E5%9C%A8%E8%81%8C%E6%95%99%E5%B8%88%E5%87%BA%E5%8D%963.5%E4%B8%87%E4%BD%99%E6%9D%A1%E5%AD%A6%E7%94%9F%E4%BF%A1%E6%81%AF"
+          "title": "被送养男子质问为什么穷还要生二胎",
+          "metric": "254.5万",
+          "url": "https://so.m.sm.cn/s?q=%E8%A2%AB%E9%80%81%E5%85%BB%E7%94%B7%E5%AD%90%E8%B4%A8%E9%97%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E7%A9%B7%E8%BF%98%E8%A6%81%E7%94%9F%E4%BA%8C%E8%83%8E"
         },
         {
           "rank": 7,
-          "title": "广州车展最豪轿车镶嵌137颗宝石",
-          "metric": "238.5万",
-          "url": "https://so.m.sm.cn/s?q=%E5%B9%BF%E5%B7%9E%E8%BD%A6%E5%B1%95%E6%9C%80%E8%B1%AA%E8%BD%BF%E8%BD%A6%E9%95%B6%E5%B5%8C137%E9%A2%97%E5%AE%9D%E7%9F%B3"
+          "title": "欧盟为何把中国汽车推向欧洲本地生产",
+          "metric": "245.7万",
+          "url": "https://so.m.sm.cn/s?q=%E6%AC%A7%E7%9B%9F%E4%B8%BA%E4%BD%95%E6%8A%8A%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E6%8E%A8%E5%90%91%E6%AC%A7%E6%B4%B2%E6%9C%AC%E5%9C%B0%E7%94%9F%E4%BA%A7"
+        },
+        {
+          "rank": 8,
+          "title": "印小天回应与柳岩结婚生子传闻",
+          "metric": "241.8万",
+          "url": "https://so.m.sm.cn/s?q=%E5%8D%B0%E5%B0%8F%E5%A4%A9%E5%9B%9E%E5%BA%94%E4%B8%8E%E6%9F%B3%E5%B2%A9%E7%BB%93%E5%A9%9A%E7%94%9F%E5%AD%90%E4%BC%A0%E9%97%BB"
         },
         {
           "rank": 9,
-          "title": "魏建军回应长城销量从第一掉到第九",
-          "metric": "232.0万",
-          "url": "https://so.m.sm.cn/s?q=%E9%AD%8F%E5%BB%BA%E5%86%9B%E5%9B%9E%E5%BA%94%E9%95%BF%E5%9F%8E%E9%94%80%E9%87%8F%E4%BB%8E%E7%AC%AC%E4%B8%80%E6%8E%89%E5%88%B0%E7%AC%AC%E4%B9%9D"
+          "title": "iPhone Duo直播中爆屏漏液",
+          "metric": "236.1万",
+          "url": "https://so.m.sm.cn/s?q=iPhone+Duo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F%E6%BC%8F%E6%B6%B2"
         },
         {
           "rank": 10,
-          "title": "小狗掉进臭水沟2人边yue边救",
-          "metric": "230.9万",
-          "url": "https://so.m.sm.cn/s?q=%E5%B0%8F%E7%8B%97%E6%8E%89%E8%BF%9B%E8%87%AD%E6%B0%B4%E6%B2%9F2%E4%BA%BA%E8%BE%B9yue%E8%BE%B9%E6%95%91"
+          "title": "男子失明36年种20亩地养21头猪",
+          "metric": "235.2万",
+          "url": "https://so.m.sm.cn/s?q=%E7%94%B7%E5%AD%90%E5%A4%B1%E6%98%8E36%E5%B9%B4%E7%A7%8D20%E4%BA%A9%E5%9C%B0%E5%85%BB21%E5%A4%B4%E7%8C%AA"
         },
         {
           "rank": 11,
-          "title": "澳门居民珠海养老 每人每月补助5千元",
-          "metric": "229.1万",
-          "url": "https://so.m.sm.cn/s?q=%E6%BE%B3%E9%97%A8%E5%B1%85%E6%B0%91%E7%8F%A0%E6%B5%B7%E5%85%BB%E8%80%81+%E6%AF%8F%E4%BA%BA%E6%AF%8F%E6%9C%88%E8%A1%A5%E5%8A%A95%E5%8D%83%E5%85%83"
+          "title": "袁记云饺赚的不是饺子钱",
+          "metric": "234.0万",
+          "url": "https://so.m.sm.cn/s?q=%E8%A2%81%E8%AE%B0%E4%BA%91%E9%A5%BA%E8%B5%9A%E7%9A%84%E4%B8%8D%E6%98%AF%E9%A5%BA%E5%AD%90%E9%92%B1"
         },
         {
-          "rank": 12,
-          "title": "NBA杯八强对阵出炉",
-          "metric": "228.1万",
-          "url": "https://so.m.sm.cn/s?q=NBA%E6%9D%AF%E5%85%AB%E5%BC%BA%E5%AF%B9%E9%98%B5%E5%87%BA%E7%82%89"
-        },
-        {
-          "rank": 15,
-          "title": "地面零距离实拍歼-35A",
-          "metric": "217.6万",
-          "url": "https://so.m.sm.cn/s?q=%E5%9C%B0%E9%9D%A2%E9%9B%B6%E8%B7%9D%E7%A6%BB%E5%AE%9E%E6%8B%8D%E6%AD%BC-35A"
-        },
-        {
-          "rank": 16,
-          "title": "牧民遇4只雪豹五方都愣住了",
-          "metric": "211.0万",
-          "url": "https://so.m.sm.cn/s?q=%E7%89%A7%E6%B0%91%E9%81%874%E5%8F%AA%E9%9B%AA%E8%B1%B9%E4%BA%94%E6%96%B9%E9%83%BD%E6%84%A3%E4%BD%8F%E4%BA%86"
+          "rank": 13,
+          "title": "50余人摘橘仅留10元 果农拒绝和解",
+          "metric": "228.5万",
+          "url": "https://so.m.sm.cn/s?q=50%E4%BD%99%E4%BA%BA%E6%91%98%E6%A9%98%E4%BB%85%E7%95%9910%E5%85%83+%E6%9E%9C%E5%86%9C%E6%8B%92%E7%BB%9D%E5%92%8C%E8%A7%A3"
         },
         {
           "rank": 17,
-          "title": "长崎将南京大屠杀篡改为南京事件",
-          "metric": "210.1万",
-          "url": "https://so.m.sm.cn/s?q=%E9%95%BF%E5%B4%8E%E5%B0%86%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E7%AF%A1%E6%94%B9%E4%B8%BA%E5%8D%97%E4%BA%AC%E4%BA%8B%E4%BB%B6"
+          "title": "从空间站舷窗看地球好有临场感",
+          "metric": "214.6万",
+          "url": "https://so.m.sm.cn/s?q=%E4%BB%8E%E7%A9%BA%E9%97%B4%E7%AB%99%E8%88%B7%E7%AA%97%E7%9C%8B%E5%9C%B0%E7%90%83%E5%A5%BD%E6%9C%89%E4%B8%B4%E5%9C%BA%E6%84%9F"
         },
         {
           "rank": 18,
-          "title": "刷来刷去怎么还是这几张脸",
-          "metric": "208.3万",
-          "url": "https://so.m.sm.cn/s?q=%E5%88%B7%E6%9D%A5%E5%88%B7%E5%8E%BB%E6%80%8E%E4%B9%88%E8%BF%98%E6%98%AF%E8%BF%99%E5%87%A0%E5%BC%A0%E8%84%B8"
+          "title": "新胖妞运-20B抵达珠海",
+          "metric": "211.6万",
+          "url": "https://so.m.sm.cn/s?q=%E6%96%B0%E8%83%96%E5%A6%9E%E8%BF%90-20B%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7"
         },
         {
           "rank": 19,
-          "title": "小学班主任1天没收3本纸质短剧",
-          "metric": "207.2万",
-          "url": "https://so.m.sm.cn/s?q=%E5%B0%8F%E5%AD%A6%E7%8F%AD%E4%B8%BB%E4%BB%BB1%E5%A4%A9%E6%B2%A1%E6%94%B63%E6%9C%AC%E7%BA%B8%E8%B4%A8%E7%9F%AD%E5%89%A7"
+          "title": "2万多金戒指“福”字没了露出填充物",
+          "metric": "211.6万",
+          "url": "https://so.m.sm.cn/s?q=2%E4%B8%87%E5%A4%9A%E9%87%91%E6%88%92%E6%8C%87%E2%80%9C%E7%A6%8F%E2%80%9D%E5%AD%97%E6%B2%A1%E4%BA%86%E9%9C%B2%E5%87%BA%E5%A1%AB%E5%85%85%E7%89%A9"
         },
         {
           "rank": 20,
-          "title": "男子与婚外情对象外出跳湖 妻子索赔",
-          "metric": "203.9万",
-          "url": "https://so.m.sm.cn/s?q=%E7%94%B7%E5%AD%90%E4%B8%8E%E5%A9%9A%E5%A4%96%E6%83%85%E5%AF%B9%E8%B1%A1%E5%A4%96%E5%87%BA%E8%B7%B3%E6%B9%96+%E5%A6%BB%E5%AD%90%E7%B4%A2%E8%B5%94"
+          "title": "国乒夺混团世界杯开门红",
+          "metric": "201.3万",
+          "url": "https://so.m.sm.cn/s?q=%E5%9B%BD%E4%B9%92%E5%A4%BA%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%BC%80%E9%97%A8%E7%BA%A2"
         },
         {
           "rank": 21,
-          "title": "媒体：跳槽不是“偷人”",
-          "metric": "203.2万",
-          "url": "https://so.m.sm.cn/s?q=%E5%AA%92%E4%BD%93%EF%BC%9A%E8%B7%B3%E6%A7%BD%E4%B8%8D%E6%98%AF%E2%80%9C%E5%81%B7%E4%BA%BA%E2%80%9D"
+          "title": "仍有电信用户电视开机不能全屏直播",
+          "metric": "198.9万",
+          "url": "https://so.m.sm.cn/s?q=%E4%BB%8D%E6%9C%89%E7%94%B5%E4%BF%A1%E7%94%A8%E6%88%B7%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E4%B8%8D%E8%83%BD%E5%85%A8%E5%B1%8F%E7%9B%B4%E6%92%AD"
         },
         {
           "rank": 22,
-          "title": "超40岁被拒入住酒店 一刀切合法吗",
-          "metric": "202.8万",
-          "url": "https://so.m.sm.cn/s?q=%E8%B6%8540%E5%B2%81%E8%A2%AB%E6%8B%92%E5%85%A5%E4%BD%8F%E9%85%92%E5%BA%97+%E4%B8%80%E5%88%80%E5%88%87%E5%90%88%E6%B3%95%E5%90%97"
+          "title": "六成岗位首轮面试竟是AI",
+          "metric": "196.3万",
+          "url": "https://so.m.sm.cn/s?q=%E5%85%AD%E6%88%90%E5%B2%97%E4%BD%8D%E9%A6%96%E8%BD%AE%E9%9D%A2%E8%AF%95%E7%AB%9F%E6%98%AFAI"
         },
         {
           "rank": 23,
-          "title": "女子身高153难买衣服怒而自己做",
-          "metric": "199.1万",
-          "url": "https://so.m.sm.cn/s?q=%E5%A5%B3%E5%AD%90%E8%BA%AB%E9%AB%98153%E9%9A%BE%E4%B9%B0%E8%A1%A3%E6%9C%8D%E6%80%92%E8%80%8C%E8%87%AA%E5%B7%B1%E5%81%9A"
+          "title": "司机送还遗失手机收100元乘客报警",
+          "metric": "196.2万",
+          "url": "https://so.m.sm.cn/s?q=%E5%8F%B8%E6%9C%BA%E9%80%81%E8%BF%98%E9%81%97%E5%A4%B1%E6%89%8B%E6%9C%BA%E6%94%B6100%E5%85%83%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6"
         },
         {
           "rank": 24,
-          "title": "受贿5.87亿!蓝天立被判死缓",
-          "metric": "198.1万",
-          "url": "https://so.m.sm.cn/s?q=%E5%8F%97%E8%B4%BF5.87%E4%BA%BF%21%E8%93%9D%E5%A4%A9%E7%AB%8B%E8%A2%AB%E5%88%A4%E6%AD%BB%E7%BC%93"
+          "title": "霍启山获铜紫荆霍震霆满脸骄傲",
+          "metric": "194.2万",
+          "url": "https://so.m.sm.cn/s?q=%E9%9C%8D%E5%90%AF%E5%B1%B1%E8%8E%B7%E9%93%9C%E7%B4%AB%E8%8D%86%E9%9C%8D%E9%9C%87%E9%9C%86%E6%BB%A1%E8%84%B8%E9%AA%84%E5%82%B2"
+        },
+        {
+          "rank": 25,
+          "title": "宇树机器人杀进美国达人秀总决赛",
+          "metric": "193.9万",
+          "url": "https://so.m.sm.cn/s?q=%E5%AE%87%E6%A0%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%80%E8%BF%9B%E7%BE%8E%E5%9B%BD%E8%BE%BE%E4%BA%BA%E7%A7%80%E6%80%BB%E5%86%B3%E8%B5%9B"
         },
         {
           "rank": 26,
-          "title": "工人爆料三只松鼠临时用工乱象",
-          "metric": "197.6万",
-          "url": "https://so.m.sm.cn/s?q=%E5%B7%A5%E4%BA%BA%E7%88%86%E6%96%99%E4%B8%89%E5%8F%AA%E6%9D%BE%E9%BC%A0%E4%B8%B4%E6%97%B6%E7%94%A8%E5%B7%A5%E4%B9%B1%E8%B1%A1"
+          "title": "女子从领证到结婚400多天减了160斤",
+          "metric": "193.8万",
+          "url": "https://so.m.sm.cn/s?q=%E5%A5%B3%E5%AD%90%E4%BB%8E%E9%A2%86%E8%AF%81%E5%88%B0%E7%BB%93%E5%A9%9A400%E5%A4%9A%E5%A4%A9%E5%87%8F%E4%BA%86160%E6%96%A4"
         },
         {
           "rank": 27,
-          "title": "董明珠当魏建军面数次训斥员工",
-          "metric": "197.3万",
-          "url": "https://so.m.sm.cn/s?q=%E8%91%A3%E6%98%8E%E7%8F%A0%E5%BD%93%E9%AD%8F%E5%BB%BA%E5%86%9B%E9%9D%A2%E6%95%B0%E6%AC%A1%E8%AE%AD%E6%96%A5%E5%91%98%E5%B7%A5"
+          "title": "丈夫遇害妻子仓促改嫁被怀疑15年",
+          "metric": "193.4万",
+          "url": "https://so.m.sm.cn/s?q=%E4%B8%88%E5%A4%AB%E9%81%87%E5%AE%B3%E5%A6%BB%E5%AD%90%E4%BB%93%E4%BF%83%E6%94%B9%E5%AB%81%E8%A2%AB%E6%80%80%E7%96%9115%E5%B9%B4"
         },
         {
           "rank": 28,
-          "title": "肉摊女老板获文学奖",
-          "metric": "197.2万",
-          "url": "https://so.m.sm.cn/s?q=%E8%82%89%E6%91%8A%E5%A5%B3%E8%80%81%E6%9D%BF%E8%8E%B7%E6%96%87%E5%AD%A6%E5%A5%96"
+          "title": "新人新婚夜被20个闹钟连环叫醒",
+          "metric": "189.5万",
+          "url": "https://so.m.sm.cn/s?q=%E6%96%B0%E4%BA%BA%E6%96%B0%E5%A9%9A%E5%A4%9C%E8%A2%AB20%E4%B8%AA%E9%97%B9%E9%92%9F%E8%BF%9E%E7%8E%AF%E5%8F%AB%E9%86%92"
         },
         {
           "rank": 29,
-          "title": "12月起这些新规将影响你我生活",
-          "metric": "196.8万",
-          "url": "https://so.m.sm.cn/s?q=12%E6%9C%88%E8%B5%B7%E8%BF%99%E4%BA%9B%E6%96%B0%E8%A7%84%E5%B0%86%E5%BD%B1%E5%93%8D%E4%BD%A0%E6%88%91%E7%94%9F%E6%B4%BB"
+          "title": "阿姨买120g金条藏鞋里寄网友被拦截",
+          "metric": "189.4万",
+          "url": "https://so.m.sm.cn/s?q=%E9%98%BF%E5%A7%A8%E4%B9%B0120g%E9%87%91%E6%9D%A1%E8%97%8F%E9%9E%8B%E9%87%8C%E5%AF%84%E7%BD%91%E5%8F%8B%E8%A2%AB%E6%8B%A6%E6%88%AA"
         },
         {
           "rank": 30,
-          "title": "中国航展陆军超燃视频来袭",
-          "metric": "196.4万",
-          "url": "https://so.m.sm.cn/s?q=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E9%99%86%E5%86%9B%E8%B6%85%E7%87%83%E8%A7%86%E9%A2%91%E6%9D%A5%E8%A2%AD"
+          "title": "订单飙涨80%!义乌又爆单了",
+          "metric": "189.1万",
+          "url": "https://so.m.sm.cn/s?q=%E8%AE%A2%E5%8D%95%E9%A3%99%E6%B6%A880%25%21%E4%B9%89%E4%B9%8C%E5%8F%88%E7%88%86%E5%8D%95%E4%BA%86"
         },
         {
           "rank": 31,
-          "title": "初中读一年 立刻开始高中课程",
-          "metric": "194.3万",
-          "url": "https://so.m.sm.cn/s?q=%E5%88%9D%E4%B8%AD%E8%AF%BB%E4%B8%80%E5%B9%B4+%E7%AB%8B%E5%88%BB%E5%BC%80%E5%A7%8B%E9%AB%98%E4%B8%AD%E8%AF%BE%E7%A8%8B"
+          "title": "歼-35A将首次真机静态展示",
+          "metric": "189.0万",
+          "url": "https://so.m.sm.cn/s?q=%E6%AD%BC-35A%E5%B0%86%E9%A6%96%E6%AC%A1%E7%9C%9F%E6%9C%BA%E9%9D%99%E6%80%81%E5%B1%95%E7%A4%BA"
         },
         {
           "rank": 32,
-          "title": "三星堆金面具正在变脆",
-          "metric": "192.8万",
-          "url": "https://so.m.sm.cn/s?q=%E4%B8%89%E6%98%9F%E5%A0%86%E9%87%91%E9%9D%A2%E5%85%B7%E6%AD%A3%E5%9C%A8%E5%8F%98%E8%84%86"
+          "title": "白岩松呼吁各地算清行人过街时间",
+          "metric": "184.3万",
+          "url": "https://so.m.sm.cn/s?q=%E7%99%BD%E5%B2%A9%E6%9D%BE%E5%91%BC%E5%90%81%E5%90%84%E5%9C%B0%E7%AE%97%E6%B8%85%E8%A1%8C%E4%BA%BA%E8%BF%87%E8%A1%97%E6%97%B6%E9%97%B4"
         },
         {
-          "rank": 33,
-          "title": "歼-35A飞抵珠海 将首次真机进馆展出",
-          "metric": "189.9万",
-          "url": "https://so.m.sm.cn/s?q=%E6%AD%BC-35A%E9%A3%9E%E6%8A%B5%E7%8F%A0%E6%B5%B7+%E5%B0%86%E9%A6%96%E6%AC%A1%E7%9C%9F%E6%9C%BA%E8%BF%9B%E9%A6%86%E5%B1%95%E5%87%BA"
+          "rank": 34,
+          "title": "太唯美!歼-35A丝滑落地全程",
+          "metric": "182.1万",
+          "url": "https://so.m.sm.cn/s?q=%E5%A4%AA%E5%94%AF%E7%BE%8E%21%E6%AD%BC-35A%E4%B8%9D%E6%BB%91%E8%90%BD%E5%9C%B0%E5%85%A8%E7%A8%8B"
         },
         {
           "rank": 35,
-          "title": "男子被自家猫咬后截掉一节拇指",
-          "metric": "184.8万",
-          "url": "https://so.m.sm.cn/s?q=%E7%94%B7%E5%AD%90%E8%A2%AB%E8%87%AA%E5%AE%B6%E7%8C%AB%E5%92%AC%E5%90%8E%E6%88%AA%E6%8E%89%E4%B8%80%E8%8A%82%E6%8B%87%E6%8C%87"
+          "title": "巴航天员见证中国空间站换班",
+          "metric": "179.5万",
+          "url": "https://so.m.sm.cn/s?q=%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E8%A7%81%E8%AF%81%E4%B8%AD%E5%9B%BD%E7%A9%BA%E9%97%B4%E7%AB%99%E6%8D%A2%E7%8F%AD"
         },
         {
           "rank": 36,
-          "title": "恒大汽车上市地位被取消",
-          "metric": "184.3万",
-          "url": "https://so.m.sm.cn/s?q=%E6%81%92%E5%A4%A7%E6%B1%BD%E8%BD%A6%E4%B8%8A%E5%B8%82%E5%9C%B0%E4%BD%8D%E8%A2%AB%E5%8F%96%E6%B6%88"
+          "title": "小米回应电视开机仍有广告",
+          "metric": "178.2万",
+          "url": "https://so.m.sm.cn/s?q=%E5%B0%8F%E7%B1%B3%E5%9B%9E%E5%BA%94%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E4%BB%8D%E6%9C%89%E5%B9%BF%E5%91%8A"
         },
         {
           "rank": 37,
-          "title": "于东来现身深圳分享蹦迪视频",
-          "metric": "183.7万",
-          "url": "https://so.m.sm.cn/s?q=%E4%BA%8E%E4%B8%9C%E6%9D%A5%E7%8E%B0%E8%BA%AB%E6%B7%B1%E5%9C%B3%E5%88%86%E4%BA%AB%E8%B9%A6%E8%BF%AA%E8%A7%86%E9%A2%91"
+          "title": "海南推139元高铁一日票 不限次数",
+          "metric": "178.1万",
+          "url": "https://so.m.sm.cn/s?q=%E6%B5%B7%E5%8D%97%E6%8E%A8139%E5%85%83%E9%AB%98%E9%93%81%E4%B8%80%E6%97%A5%E7%A5%A8+%E4%B8%8D%E9%99%90%E6%AC%A1%E6%95%B0"
         },
         {
           "rank": 38,
-          "title": "799元订到连通房 女子深夜被吵醒",
-          "metric": "182.8万",
-          "url": "https://so.m.sm.cn/s?q=799%E5%85%83%E8%AE%A2%E5%88%B0%E8%BF%9E%E9%80%9A%E6%88%BF+%E5%A5%B3%E5%AD%90%E6%B7%B1%E5%A4%9C%E8%A2%AB%E5%90%B5%E9%86%92"
+          "title": "黎曼猜想证明通过独立验证",
+          "metric": "177.9万",
+          "url": "https://so.m.sm.cn/s?q=%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E8%AF%81%E6%98%8E%E9%80%9A%E8%BF%87%E7%8B%AC%E7%AB%8B%E9%AA%8C%E8%AF%81"
         },
         {
           "rank": 39,
-          "title": "年轻人开始翻爸妈的衣柜",
-          "metric": "181.7万",
-          "url": "https://so.m.sm.cn/s?q=%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%BC%80%E5%A7%8B%E7%BF%BB%E7%88%B8%E5%A6%88%E7%9A%84%E8%A1%A3%E6%9F%9C"
+          "title": "马斯克再“画大饼”",
+          "metric": "177.5万",
+          "url": "https://so.m.sm.cn/s?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%86%8D%E2%80%9C%E7%94%BB%E5%A4%A7%E9%A5%BC%E2%80%9D"
         },
         {
           "rank": 40,
-          "title": "厉娜前经纪人发文",
-          "metric": "181.6万",
-          "url": "https://so.m.sm.cn/s?q=%E5%8E%89%E5%A8%9C%E5%89%8D%E7%BB%8F%E7%BA%AA%E4%BA%BA%E5%8F%91%E6%96%87"
+          "title": "女子把40万黄金饰品忘车顶开了一路",
+          "metric": "175.9万",
+          "url": "https://so.m.sm.cn/s?q=%E5%A5%B3%E5%AD%90%E6%8A%8A40%E4%B8%87%E9%BB%84%E9%87%91%E9%A5%B0%E5%93%81%E5%BF%98%E8%BD%A6%E9%A1%B6%E5%BC%80%E4%BA%86%E4%B8%80%E8%B7%AF"
         },
         {
           "rank": 41,
-          "title": "张颂文称不当演员了可以去干导游",
-          "metric": "178.7万",
-          "url": "https://so.m.sm.cn/s?q=%E5%BC%A0%E9%A2%82%E6%96%87%E7%A7%B0%E4%B8%8D%E5%BD%93%E6%BC%94%E5%91%98%E4%BA%86%E5%8F%AF%E4%BB%A5%E5%8E%BB%E5%B9%B2%E5%AF%BC%E6%B8%B8"
+          "title": "霍启山娜然宣布恋情",
+          "metric": "175.9万",
+          "url": "https://so.m.sm.cn/s?q=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85"
         },
         {
           "rank": 42,
-          "title": "国常会首提“国家队” 释放什么信号",
-          "metric": "177.8万",
-          "url": "https://so.m.sm.cn/s?q=%E5%9B%BD%E5%B8%B8%E4%BC%9A%E9%A6%96%E6%8F%90%E2%80%9C%E5%9B%BD%E5%AE%B6%E9%98%9F%E2%80%9D+%E9%87%8A%E6%94%BE%E4%BB%80%E4%B9%88%E4%BF%A1%E5%8F%B7"
-        },
-        {
-          "rank": 43,
-          "title": "曝76人有意交易得到杰伦·史密斯",
-          "metric": "177.5万",
-          "url": "https://so.m.sm.cn/s?q=%E6%9B%9D76%E4%BA%BA%E6%9C%89%E6%84%8F%E4%BA%A4%E6%98%93%E5%BE%97%E5%88%B0%E6%9D%B0%E4%BC%A6%C2%B7%E5%8F%B2%E5%AF%86%E6%96%AF"
+          "title": "烂牙根没拔竟拖成口腔癌",
+          "metric": "175.6万",
+          "url": "https://so.m.sm.cn/s?q=%E7%83%82%E7%89%99%E6%A0%B9%E6%B2%A1%E6%8B%94%E7%AB%9F%E6%8B%96%E6%88%90%E5%8F%A3%E8%85%94%E7%99%8C"
         },
         {
           "rank": 44,
-          "title": "孙女200斤男友上门被爷爷奶奶量血压",
+          "title": "地铁上2女子怀疑大爷偷拍拦下斥责",
           "metric": "174.3万",
-          "url": "https://so.m.sm.cn/s?q=%E5%AD%99%E5%A5%B3200%E6%96%A4%E7%94%B7%E5%8F%8B%E4%B8%8A%E9%97%A8%E8%A2%AB%E7%88%B7%E7%88%B7%E5%A5%B6%E5%A5%B6%E9%87%8F%E8%A1%80%E5%8E%8B"
+          "url": "https://so.m.sm.cn/s?q=%E5%9C%B0%E9%93%81%E4%B8%8A2%E5%A5%B3%E5%AD%90%E6%80%80%E7%96%91%E5%A4%A7%E7%88%B7%E5%81%B7%E6%8B%8D%E6%8B%A6%E4%B8%8B%E6%96%A5%E8%B4%A3"
         },
         {
           "rank": 45,
-          "title": "U17世界杯亚洲9队出战7队晋级",
-          "metric": "170.7万",
-          "url": "https://so.m.sm.cn/s?q=U17%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BA%9A%E6%B4%B29%E9%98%9F%E5%87%BA%E6%88%987%E9%98%9F%E6%99%8B%E7%BA%A7"
+          "title": "巴基斯坦将11月25日设为航天纪念日",
+          "metric": "174.2万",
+          "url": "https://so.m.sm.cn/s?q=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%B0%8611%E6%9C%8825%E6%97%A5%E8%AE%BE%E4%B8%BA%E8%88%AA%E5%A4%A9%E7%BA%AA%E5%BF%B5%E6%97%A5"
         },
         {
           "rank": 46,
-          "title": "国家队抄底力度已超“924”",
-          "metric": "170.1万",
-          "url": "https://so.m.sm.cn/s?q=%E5%9B%BD%E5%AE%B6%E9%98%9F%E6%8A%84%E5%BA%95%E5%8A%9B%E5%BA%A6%E5%B7%B2%E8%B6%85%E2%80%9C924%E2%80%9D"
+          "title": "餐厅回应传单贴5元现金拉客:已暂停",
+          "metric": "172.3万",
+          "url": "https://so.m.sm.cn/s?q=%E9%A4%90%E5%8E%85%E5%9B%9E%E5%BA%94%E4%BC%A0%E5%8D%95%E8%B4%B45%E5%85%83%E7%8E%B0%E9%87%91%E6%8B%89%E5%AE%A2%3A%E5%B7%B2%E6%9A%82%E5%81%9C"
         },
         {
           "rank": 47,
-          "title": "三只松鼠让员工住毛坯房是鼠目寸光",
-          "metric": "169.3万",
-          "url": "https://so.m.sm.cn/s?q=%E4%B8%89%E5%8F%AA%E6%9D%BE%E9%BC%A0%E8%AE%A9%E5%91%98%E5%B7%A5%E4%BD%8F%E6%AF%9B%E5%9D%AF%E6%88%BF%E6%98%AF%E9%BC%A0%E7%9B%AE%E5%AF%B8%E5%85%89"
+          "title": "青海发现南方猛犸象完整头骨化石",
+          "metric": "171.7万",
+          "url": "https://so.m.sm.cn/s?q=%E9%9D%92%E6%B5%B7%E5%8F%91%E7%8E%B0%E5%8D%97%E6%96%B9%E7%8C%9B%E7%8A%B8%E8%B1%A1%E5%AE%8C%E6%95%B4%E5%A4%B4%E9%AA%A8%E5%8C%96%E7%9F%B3"
         },
         {
           "rank": 48,
-          "title": "《黑神话》制作人发长文谈AI冲击",
-          "metric": "169.0万",
-          "url": "https://so.m.sm.cn/s?q=%E3%80%8A%E9%BB%91%E7%A5%9E%E8%AF%9D%E3%80%8B%E5%88%B6%E4%BD%9C%E4%BA%BA%E5%8F%91%E9%95%BF%E6%96%87%E8%B0%88AI%E5%86%B2%E5%87%BB"
+          "title": "可乐为啥不印生产日期了",
+          "metric": "171.6万",
+          "url": "https://so.m.sm.cn/s?q=%E5%8F%AF%E4%B9%90%E4%B8%BA%E5%95%A5%E4%B8%8D%E5%8D%B0%E7%94%9F%E4%BA%A7%E6%97%A5%E6%9C%9F%E4%BA%86"
+        },
+        {
+          "rank": 49,
+          "title": "大额存单10万元就能买了",
+          "metric": "171.2万",
+          "url": "https://so.m.sm.cn/s?q=%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%9510%E4%B8%87%E5%85%83%E5%B0%B1%E8%83%BD%E4%B9%B0%E4%BA%86"
         },
         {
           "rank": 50,
-          "title": "中使馆:中国公民暂勿前往斯威士兰",
-          "metric": "168.8万",
-          "url": "https://so.m.sm.cn/s?q=%E4%B8%AD%E4%BD%BF%E9%A6%86%3A%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E6%9A%82%E5%8B%BF%E5%89%8D%E5%BE%80%E6%96%AF%E5%A8%81%E5%A3%AB%E5%85%B0"
+          "title": "首位外籍航天员“天宫”初体验曝光",
+          "metric": "171.2万",
+          "url": "https://so.m.sm.cn/s?q=%E9%A6%96%E4%BD%8D%E5%A4%96%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%91%98%E2%80%9C%E5%A4%A9%E5%AE%AB%E2%80%9D%E5%88%9D%E4%BD%93%E9%AA%8C%E6%9B%9D%E5%85%89"
         }
       ]
     },
@@ -1442,304 +1430,304 @@
       "itemCount": 50,
       "items": [
         {
-          "rank": 1,
-          "title": "初中读1年立刻开始高中",
-          "metric": "1363070人在看",
-          "url": "https://tophub.today/n/KMZd7x6erO"
-        },
-        {
           "rank": 2,
-          "title": "董明珠直播训员工",
-          "metric": "1288681人在看",
-          "url": "https://www.so.com/s?q=%E8%91%A3%E6%98%8E%E7%8F%A0%E7%9B%B4%E6%92%AD%E8%AE%AD%E5%91%98%E5%B7%A5"
-        },
-        {
-          "rank": 3,
-          "title": "这4种症状小心暖气病",
-          "metric": "1216202人在看",
-          "url": "https://www.so.com/s?q=%E8%BF%994%E7%A7%8D%E7%97%87%E7%8A%B6%E5%B0%8F%E5%BF%83%E6%9A%96%E6%B0%94%E7%97%85"
+          "title": "新一轮雨雪大风来袭",
+          "metric": "1311855人在看",
+          "url": "https://www.so.com/s?q=%E6%96%B0%E4%B8%80%E8%BD%AE%E9%9B%A8%E9%9B%AA%E5%A4%A7%E9%A3%8E%E6%9D%A5%E8%A2%AD"
         },
         {
           "rank": 4,
-          "title": "超40岁被拒入住酒店",
-          "metric": "1185657人在看",
-          "url": "https://www.so.com/s?q=%E8%B6%8540%E5%B2%81%E8%A2%AB%E6%8B%92%E5%85%A5%E4%BD%8F%E9%85%92%E5%BA%97"
+          "title": "马斯克再画大饼",
+          "metric": "1187512人在看",
+          "url": "https://www.so.com/s?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%86%8D%E7%94%BB%E5%A4%A7%E9%A5%BC"
         },
         {
           "rank": 5,
-          "title": "魏建军回应“掉到第九”",
-          "metric": "1175499人在看",
-          "url": "https://www.so.com/s?q=%E9%AD%8F%E5%BB%BA%E5%86%9B%E5%9B%9E%E5%BA%94%E2%80%9C%E6%8E%89%E5%88%B0%E7%AC%AC%E4%B9%9D%E2%80%9D"
+          "title": "国考多岗位无人报名",
+          "metric": "1182407人在看",
+          "url": "https://www.so.com/s?q=%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D"
         },
         {
           "rank": 6,
-          "title": "新版教材多处错误 不实",
-          "metric": "1174246人在看",
-          "url": "https://www.so.com/s?q=%E6%96%B0%E7%89%88%E6%95%99%E6%9D%90%E5%A4%9A%E5%A4%84%E9%94%99%E8%AF%AF+%E4%B8%8D%E5%AE%9E"
-        },
-        {
-          "rank": 7,
-          "title": "做梦不是睡眠质量差",
-          "metric": "1163063人在看",
-          "url": "https://www.so.com/s?q=%E5%81%9A%E6%A2%A6%E4%B8%8D%E6%98%AF%E7%9D%A1%E7%9C%A0%E8%B4%A8%E9%87%8F%E5%B7%AE"
+          "title": "汽车改装新规将出台",
+          "metric": "1175325人在看",
+          "url": "https://www.so.com/s?q=%E6%B1%BD%E8%BD%A6%E6%94%B9%E8%A3%85%E6%96%B0%E8%A7%84%E5%B0%86%E5%87%BA%E5%8F%B0"
         },
         {
           "rank": 8,
-          "title": "狗掉臭水沟边yue边救",
-          "metric": "1159929人在看",
-          "url": "https://www.so.com/s?q=%E7%8B%97%E6%8E%89%E8%87%AD%E6%B0%B4%E6%B2%9F%E8%BE%B9yue%E8%BE%B9%E6%95%91"
+          "title": "烂牙根没拔拖成口腔癌",
+          "metric": "1158303人在看",
+          "url": "https://www.so.com/s?q=%E7%83%82%E7%89%99%E6%A0%B9%E6%B2%A1%E6%8B%94%E6%8B%96%E6%88%90%E5%8F%A3%E8%85%94%E7%99%8C"
         },
         {
           "rank": 9,
-          "title": "中国癌谱向生活型转变",
-          "metric": "1149325人在看",
-          "url": "https://www.so.com/s?q=%E4%B8%AD%E5%9B%BD%E7%99%8C%E8%B0%B1%E5%90%91%E7%94%9F%E6%B4%BB%E5%9E%8B%E8%BD%AC%E5%8F%98"
+          "title": "冯骥长文被批精英主义",
+          "metric": "1154982人在看",
+          "url": "https://www.so.com/s?q=%E5%86%AF%E9%AA%A5%E9%95%BF%E6%96%87%E8%A2%AB%E6%89%B9%E7%B2%BE%E8%8B%B1%E4%B8%BB%E4%B9%89"
         },
         {
           "rank": 10,
-          "title": "前10月物流业12.3万亿",
-          "metric": "1145725人在看",
-          "url": "https://www.so.com/s?q=%E5%89%8D10%E6%9C%88%E7%89%A9%E6%B5%81%E4%B8%9A12.3%E4%B8%87%E4%BA%BF"
+          "title": "揭露水房里的罪恶勾当",
+          "metric": "1142462人在看",
+          "url": "https://www.so.com/s?q=%E6%8F%AD%E9%9C%B2%E6%B0%B4%E6%88%BF%E9%87%8C%E7%9A%84%E7%BD%AA%E6%81%B6%E5%8B%BE%E5%BD%93"
         },
         {
           "rank": 11,
-          "title": "国常会首提“国家队”",
-          "metric": "1136020人在看",
-          "url": "https://www.so.com/s?q=%E5%9B%BD%E5%B8%B8%E4%BC%9A%E9%A6%96%E6%8F%90%E2%80%9C%E5%9B%BD%E5%AE%B6%E9%98%9F%E2%80%9D"
+          "title": "霍启山娜然宣布恋情",
+          "metric": "1136221人在看",
+          "url": "https://www.so.com/s?q=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85"
         },
         {
           "rank": 12,
           "title": "火箭发射后掉的什么",
-          "metric": "1132384人在看",
+          "metric": "1128922人在看",
           "url": "https://www.so.com/s?q=%E7%81%AB%E7%AE%AD%E5%8F%91%E5%B0%84%E5%90%8E%E6%8E%89%E7%9A%84%E4%BB%80%E4%B9%88"
         },
         {
-          "rank": 14,
-          "title": "赵丽颖陪好友领证",
-          "metric": "1117664人在看",
-          "url": "https://www.so.com/s?q=%E8%B5%B5%E4%B8%BD%E9%A2%96%E9%99%AA%E5%A5%BD%E5%8F%8B%E9%A2%86%E8%AF%81"
+          "rank": 13,
+          "title": "睡眠时仅一半大脑休息",
+          "metric": "1125451人在看",
+          "url": "https://www.so.com/s?q=%E7%9D%A1%E7%9C%A0%E6%97%B6%E4%BB%85%E4%B8%80%E5%8D%8A%E5%A4%A7%E8%84%91%E4%BC%91%E6%81%AF"
         },
         {
-          "rank": 15,
-          "title": "可乐为啥不印生产日期",
-          "metric": "1107353人在看",
-          "url": "https://www.so.com/s?q=%E5%8F%AF%E4%B9%90%E4%B8%BA%E5%95%A5%E4%B8%8D%E5%8D%B0%E7%94%9F%E4%BA%A7%E6%97%A5%E6%9C%9F"
+          "rank": 14,
+          "title": "13岁男孩杭州摆摊炒面",
+          "metric": "1116136人在看",
+          "url": "https://www.so.com/s?q=13%E5%B2%81%E7%94%B7%E5%AD%A9%E6%9D%AD%E5%B7%9E%E6%91%86%E6%91%8A%E7%82%92%E9%9D%A2"
         },
         {
           "rank": 16,
-          "title": "歼-35A丝滑落地全程",
-          "metric": "1099117人在看",
-          "url": "https://www.so.com/s?q=%E6%AD%BC-35A%E4%B8%9D%E6%BB%91%E8%90%BD%E5%9C%B0%E5%85%A8%E7%A8%8B"
+          "title": "歼35A首次落地珠海",
+          "metric": "1102207人在看",
+          "url": "https://www.so.com/s?q=%E6%AD%BC35A%E9%A6%96%E6%AC%A1%E8%90%BD%E5%9C%B0%E7%8F%A0%E6%B5%B7"
         },
         {
           "rank": 17,
-          "title": "曝徐嘉余王冰冰结婚",
-          "metric": "1092194人在看",
-          "url": "https://www.so.com/s?q=%E6%9B%9D%E5%BE%90%E5%98%89%E4%BD%99%E7%8E%8B%E5%86%B0%E5%86%B0%E7%BB%93%E5%A9%9A"
+          "title": "中国首位太空常住户",
+          "metric": "1098573人在看",
+          "url": "https://www.so.com/s?q=%E4%B8%AD%E5%9B%BD%E9%A6%96%E4%BD%8D%E5%A4%AA%E7%A9%BA%E5%B8%B8%E4%BD%8F%E6%88%B7"
         },
         {
           "rank": 18,
-          "title": "东契奇与场边球迷冲突",
-          "metric": "1084563人在看",
-          "url": "https://www.so.com/s?q=%E4%B8%9C%E5%A5%91%E5%A5%87%E4%B8%8E%E5%9C%BA%E8%BE%B9%E7%90%83%E8%BF%B7%E5%86%B2%E7%AA%81"
-        },
-        {
-          "rank": 19,
-          "title": "拍到巨轮悬浮在空中",
-          "metric": "1079005人在看",
-          "url": "https://www.so.com/s?q=%E6%8B%8D%E5%88%B0%E5%B7%A8%E8%BD%AE%E6%82%AC%E6%B5%AE%E5%9C%A8%E7%A9%BA%E4%B8%AD"
+          "title": "芒果要做浪妹了",
+          "metric": "1090172人在看",
+          "url": "https://www.so.com/s?q=%E8%8A%92%E6%9E%9C%E8%A6%81%E5%81%9A%E6%B5%AA%E5%A6%B9%E4%BA%86"
         },
         {
           "rank": 20,
-          "title": "赵今麦演女将军引争议",
-          "metric": "1075154人在看",
-          "url": "https://www.so.com/s?q=%E8%B5%B5%E4%BB%8A%E9%BA%A6%E6%BC%94%E5%A5%B3%E5%B0%86%E5%86%9B%E5%BC%95%E4%BA%89%E8%AE%AE"
+          "title": "檀健次 金狮大赏影帝",
+          "metric": "1075818人在看",
+          "url": "https://www.so.com/s?q=%E6%AA%80%E5%81%A5%E6%AC%A1+%E9%87%91%E7%8B%AE%E5%A4%A7%E8%B5%8F%E5%BD%B1%E5%B8%9D"
         },
         {
           "rank": 21,
-          "title": "刚卖房得知房子要拆迁",
-          "metric": "1075054人在看",
-          "url": "https://www.so.com/s?q=%E5%88%9A%E5%8D%96%E6%88%BF%E5%BE%97%E7%9F%A5%E6%88%BF%E5%AD%90%E8%A6%81%E6%8B%86%E8%BF%81"
+          "title": "金狮大赏获奖名单",
+          "metric": "1075718人在看",
+          "url": "https://www.so.com/s?q=%E9%87%91%E7%8B%AE%E5%A4%A7%E8%B5%8F%E8%8E%B7%E5%A5%96%E5%90%8D%E5%8D%95"
         },
         {
-          "rank": 23,
-          "title": "NBA杯八强出炉",
-          "metric": "1061147人在看",
-          "url": "https://www.so.com/s?q=NBA%E6%9D%AF%E5%85%AB%E5%BC%BA%E5%87%BA%E7%82%89"
+          "rank": 22,
+          "title": "乐乐茶1年关店超140家",
+          "metric": "1071388人在看",
+          "url": "https://www.so.com/s?q=%E4%B9%90%E4%B9%90%E8%8C%B61%E5%B9%B4%E5%85%B3%E5%BA%97%E8%B6%85140%E5%AE%B6"
         },
         {
           "rank": 24,
-          "title": "取消大小周遭员工抵制",
-          "metric": "1055181人在看",
-          "url": "https://www.so.com/s?q=%E5%8F%96%E6%B6%88%E5%A4%A7%E5%B0%8F%E5%91%A8%E9%81%AD%E5%91%98%E5%B7%A5%E6%8A%B5%E5%88%B6"
+          "title": "iPhoneDuo直播中爆屏",
+          "metric": "1059750人在看",
+          "url": "https://www.so.com/s?q=iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F"
         },
         {
           "rank": 25,
-          "title": "中国多领域捷报频传",
-          "metric": "1047654人在看",
-          "url": "https://www.so.com/s?q=%E4%B8%AD%E5%9B%BD%E5%A4%9A%E9%A2%86%E5%9F%9F%E6%8D%B7%E6%8A%A5%E9%A2%91%E4%BC%A0"
+          "title": "柳岩 假的",
+          "metric": "1050555人在看",
+          "url": "https://www.so.com/s?q=%E6%9F%B3%E5%B2%A9+%E5%81%87%E7%9A%84"
+        },
+        {
+          "rank": 26,
+          "title": "孙颖莎零封渡边劳拉",
+          "metric": "1045982人在看",
+          "url": "https://www.so.com/s?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E9%9B%B6%E5%B0%81%E6%B8%A1%E8%BE%B9%E5%8A%B3%E6%8B%89"
         },
         {
           "rank": 27,
-          "title": "跳槽不是“偷人”",
-          "metric": "1038356人在看",
-          "url": "https://www.so.com/s?q=%E8%B7%B3%E6%A7%BD%E4%B8%8D%E6%98%AF%E2%80%9C%E5%81%B7%E4%BA%BA%E2%80%9D"
+          "title": "6成岗位首轮面试竟是AI",
+          "metric": "1036099人在看",
+          "url": "https://www.so.com/s?q=6%E6%88%90%E5%B2%97%E4%BD%8D%E9%A6%96%E8%BD%AE%E9%9D%A2%E8%AF%95%E7%AB%9F%E6%98%AFAI"
         },
         {
           "rank": 28,
-          "title": "孙女200斤男友上门",
-          "metric": "1027167人在看",
-          "url": "https://www.so.com/s?q=%E5%AD%99%E5%A5%B3200%E6%96%A4%E7%94%B7%E5%8F%8B%E4%B8%8A%E9%97%A8"
+          "title": "这波小阳春能持续多久",
+          "metric": "1028596人在看",
+          "url": "https://www.so.com/s?q=%E8%BF%99%E6%B3%A2%E5%B0%8F%E9%98%B3%E6%98%A5%E8%83%BD%E6%8C%81%E7%BB%AD%E5%A4%9A%E4%B9%85"
         },
         {
           "rank": 29,
-          "title": "于东来深圳夜店跳舞",
-          "metric": "1023845人在看",
-          "url": "https://www.so.com/s?q=%E4%BA%8E%E4%B8%9C%E6%9D%A5%E6%B7%B1%E5%9C%B3%E5%A4%9C%E5%BA%97%E8%B7%B3%E8%88%9E"
+          "title": "Kimi唐飞虎宣布离职",
+          "metric": "1022209人在看",
+          "url": "https://www.so.com/s?q=Kimi%E5%94%90%E9%A3%9E%E8%99%8E%E5%AE%A3%E5%B8%83%E7%A6%BB%E8%81%8C"
         },
         {
-          "rank": 31,
-          "title": "别把豆包当医生",
-          "metric": "1007698人在看",
-          "url": "https://www.so.com/s?q=%E5%88%AB%E6%8A%8A%E8%B1%86%E5%8C%85%E5%BD%93%E5%8C%BB%E7%94%9F"
+          "rank": 30,
+          "title": "国乒收获混团开门红",
+          "metric": "1012542人在看",
+          "url": "https://www.so.com/s?q=%E5%9B%BD%E4%B9%92%E6%94%B6%E8%8E%B7%E6%B7%B7%E5%9B%A2%E5%BC%80%E9%97%A8%E7%BA%A2"
         },
         {
           "rank": 32,
-          "title": "三只松鼠致歉",
-          "metric": "1001968人在看",
-          "url": "https://www.so.com/s?q=%E4%B8%89%E5%8F%AA%E6%9D%BE%E9%BC%A0%E8%87%B4%E6%AD%89"
+          "title": "国考今日开考",
+          "metric": "1003634人在看",
+          "url": "https://www.so.com/s?q=%E5%9B%BD%E8%80%83%E4%BB%8A%E6%97%A5%E5%BC%80%E8%80%83"
         },
         {
           "rank": 33,
-          "title": "U17国足淘汰赛时间",
-          "metric": "994888人在看",
-          "url": "https://www.so.com/s?q=U17%E5%9B%BD%E8%B6%B3%E6%B7%98%E6%B1%B0%E8%B5%9B%E6%97%B6%E9%97%B4"
+          "title": "“国资版闲鱼”引热议",
+          "metric": "991923人在看",
+          "url": "https://www.so.com/s?q=%E2%80%9C%E5%9B%BD%E8%B5%84%E7%89%88%E9%97%B2%E9%B1%BC%E2%80%9D%E5%BC%95%E7%83%AD%E8%AE%AE"
         },
         {
           "rank": 34,
-          "title": "张颂文称可以去干导游",
-          "metric": "988390人在看",
-          "url": "https://www.so.com/s?q=%E5%BC%A0%E9%A2%82%E6%96%87%E7%A7%B0%E5%8F%AF%E4%BB%A5%E5%8E%BB%E5%B9%B2%E5%AF%BC%E6%B8%B8"
+          "title": "黄金进入超卖区域",
+          "metric": "989124人在看",
+          "url": "https://www.so.com/s?q=%E9%BB%84%E9%87%91%E8%BF%9B%E5%85%A5%E8%B6%85%E5%8D%96%E5%8C%BA%E5%9F%9F"
         },
         {
           "rank": 35,
-          "title": "被大疆竞业范围震撼到",
-          "metric": "982545人在看",
-          "url": "https://www.so.com/s?q=%E8%A2%AB%E5%A4%A7%E7%96%86%E7%AB%9E%E4%B8%9A%E8%8C%83%E5%9B%B4%E9%9C%87%E6%92%BC%E5%88%B0"
+          "title": "英国开始给牛肉上锁",
+          "metric": "981998人在看",
+          "url": "https://www.so.com/s?q=%E8%8B%B1%E5%9B%BD%E5%BC%80%E5%A7%8B%E7%BB%99%E7%89%9B%E8%82%89%E4%B8%8A%E9%94%81"
         },
         {
           "rank": 36,
-          "title": "两三百元羽绒服卖断货",
-          "metric": "975372人在看",
-          "url": "https://www.so.com/s?q=%E4%B8%A4%E4%B8%89%E7%99%BE%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E5%8D%96%E6%96%AD%E8%B4%A7"
+          "title": "新版高血压指南发布",
+          "metric": "970562人在看",
+          "url": "https://www.so.com/s?q=%E6%96%B0%E7%89%88%E9%AB%98%E8%A1%80%E5%8E%8B%E6%8C%87%E5%8D%97%E5%8F%91%E5%B8%83"
         },
         {
           "rank": 37,
-          "title": "赵昭仪曝被导演开黄腔",
-          "metric": "964764人在看",
-          "url": "https://www.so.com/s?q=%E8%B5%B5%E6%98%AD%E4%BB%AA%E6%9B%9D%E8%A2%AB%E5%AF%BC%E6%BC%94%E5%BC%80%E9%BB%84%E8%85%94"
+          "title": "加密货币市场集体跳水",
+          "metric": "963157人在看",
+          "url": "https://www.so.com/s?q=%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81%E5%B8%82%E5%9C%BA%E9%9B%86%E4%BD%93%E8%B7%B3%E6%B0%B4"
         },
         {
           "rank": 38,
-          "title": "三种毒株流行意味什么",
-          "metric": "957935人在看",
-          "url": "https://www.so.com/s?q=%E4%B8%89%E7%A7%8D%E6%AF%92%E6%A0%AA%E6%B5%81%E8%A1%8C%E6%84%8F%E5%91%B3%E4%BB%80%E4%B9%88"
+          "title": "民办小学 卖惨骗捐",
+          "metric": "956074人在看",
+          "url": "https://www.so.com/s?q=%E6%B0%91%E5%8A%9E%E5%B0%8F%E5%AD%A6+%E5%8D%96%E6%83%A8%E9%AA%97%E6%8D%90"
         },
         {
           "rank": 39,
-          "title": "电诈团伙转移到尼泊尔",
-          "metric": "952698人在看",
-          "url": "https://www.so.com/s?q=%E7%94%B5%E8%AF%88%E5%9B%A2%E4%BC%99%E8%BD%AC%E7%A7%BB%E5%88%B0%E5%B0%BC%E6%B3%8A%E5%B0%94"
+          "title": "神23神24在轨交接",
+          "metric": "952277人在看",
+          "url": "https://www.so.com/s?q=%E7%A5%9E23%E7%A5%9E24%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5"
         },
         {
           "rank": 40,
-          "title": "骑手超时罚款退场",
-          "metric": "942348人在看",
-          "url": "https://www.so.com/s?q=%E9%AA%91%E6%89%8B%E8%B6%85%E6%97%B6%E7%BD%9A%E6%AC%BE%E9%80%80%E5%9C%BA"
+          "title": "日本 老人门槛提至70岁",
+          "metric": "942435人在看",
+          "url": "https://www.so.com/s?q=%E6%97%A5%E6%9C%AC+%E8%80%81%E4%BA%BA%E9%97%A8%E6%A7%9B%E6%8F%90%E8%87%B370%E5%B2%81"
         },
         {
           "rank": 41,
-          "title": "有些食物是炎症加速器",
-          "metric": "935551人在看",
-          "url": "https://www.so.com/s?q=%E6%9C%89%E4%BA%9B%E9%A3%9F%E7%89%A9%E6%98%AF%E7%82%8E%E7%97%87%E5%8A%A0%E9%80%9F%E5%99%A8"
+          "title": "美联合忠诚银行被关闭",
+          "metric": "937606人在看",
+          "url": "https://www.so.com/s?q=%E7%BE%8E%E8%81%94%E5%90%88%E5%BF%A0%E8%AF%9A%E9%93%B6%E8%A1%8C%E8%A2%AB%E5%85%B3%E9%97%AD"
+        },
+        {
+          "rank": 42,
+          "title": "超40岁被拒入住酒店",
+          "metric": "933113人在看",
+          "url": "https://www.so.com/s?q=%E8%B6%8540%E5%B2%81%E8%A2%AB%E6%8B%92%E5%85%A5%E4%BD%8F%E9%85%92%E5%BA%97"
         },
         {
           "rank": 43,
-          "title": "杨蓉自曝患有遗传病",
-          "metric": "922854人在看",
-          "url": "https://www.so.com/s?q=%E6%9D%A8%E8%93%89%E8%87%AA%E6%9B%9D%E6%82%A3%E6%9C%89%E9%81%97%E4%BC%A0%E7%97%85"
+          "title": "董明珠直播训员工",
+          "metric": "921920人在看",
+          "url": "https://www.so.com/s?q=%E8%91%A3%E6%98%8E%E7%8F%A0%E7%9B%B4%E6%92%AD%E8%AE%AD%E5%91%98%E5%B7%A5"
         },
         {
           "rank": 44,
-          "title": "黄金重大变化",
-          "metric": "915807人在看",
-          "url": "https://www.so.com/s?q=%E9%BB%84%E9%87%91%E9%87%8D%E5%A4%A7%E5%8F%98%E5%8C%96"
+          "title": "魏建军回应“掉到第九”",
+          "metric": "914971人在看",
+          "url": "https://www.so.com/s?q=%E9%AD%8F%E5%BB%BA%E5%86%9B%E5%9B%9E%E5%BA%94%E2%80%9C%E6%8E%89%E5%88%B0%E7%AC%AC%E4%B9%9D%E2%80%9D"
         },
         {
           "rank": 45,
-          "title": "亚冠主裁涉嫌醉酒执裁",
-          "metric": "907253人在看",
-          "url": "https://www.so.com/s?q=%E4%BA%9A%E5%86%A0%E4%B8%BB%E8%A3%81%E6%B6%89%E5%AB%8C%E9%86%89%E9%85%92%E6%89%A7%E8%A3%81"
+          "title": "国常会首提“国家队”",
+          "metric": "911030人在看",
+          "url": "https://www.so.com/s?q=%E5%9B%BD%E5%B8%B8%E4%BC%9A%E9%A6%96%E6%8F%90%E2%80%9C%E5%9B%BD%E5%AE%B6%E9%98%9F%E2%80%9D"
         },
         {
           "rank": 46,
-          "title": "乙肝新药适用门槛高",
-          "metric": "900960人在看",
-          "url": "https://www.so.com/s?q=%E4%B9%99%E8%82%9D%E6%96%B0%E8%8D%AF%E9%80%82%E7%94%A8%E9%97%A8%E6%A7%9B%E9%AB%98"
+          "title": "初中读1年立刻开始高中",
+          "metric": "903507人在看",
+          "url": "https://www.so.com/s?q=%E5%88%9D%E4%B8%AD%E8%AF%BB1%E5%B9%B4%E7%AB%8B%E5%88%BB%E5%BC%80%E5%A7%8B%E9%AB%98%E4%B8%AD"
         },
         {
           "rank": 47,
-          "title": "荷兰硬刚美国",
-          "metric": "894182人在看",
-          "url": "https://www.so.com/s?q=%E8%8D%B7%E5%85%B0%E7%A1%AC%E5%88%9A%E7%BE%8E%E5%9B%BD"
+          "title": "这三类人不得延迟退休",
+          "metric": "894619人在看",
+          "url": "https://www.so.com/s?q=%E8%BF%99%E4%B8%89%E7%B1%BB%E4%BA%BA%E4%B8%8D%E5%BE%97%E5%BB%B6%E8%BF%9F%E9%80%80%E4%BC%91"
         },
         {
           "rank": 48,
-          "title": "羊年贵金属纪念币发行",
-          "metric": "889041人在看",
-          "url": "https://www.so.com/s?q=%E7%BE%8A%E5%B9%B4%E8%B4%B5%E9%87%91%E5%B1%9E%E7%BA%AA%E5%BF%B5%E5%B8%81%E5%8F%91%E8%A1%8C"
+          "title": "甲骨文仅认出约1500个",
+          "metric": "886119人在看",
+          "url": "https://www.so.com/s?q=%E7%94%B2%E9%AA%A8%E6%96%87%E4%BB%85%E8%AE%A4%E5%87%BA%E7%BA%A61500%E4%B8%AA"
         },
         {
           "rank": 49,
-          "title": "韩媒称中国足球大反转",
-          "metric": "883585人在看",
-          "url": "https://www.so.com/s?q=%E9%9F%A9%E5%AA%92%E7%A7%B0%E4%B8%AD%E5%9B%BD%E8%B6%B3%E7%90%83%E5%A4%A7%E5%8F%8D%E8%BD%AC"
+          "title": "南方发现未知人类支系",
+          "metric": "882827人在看",
+          "url": "https://www.so.com/s?q=%E5%8D%97%E6%96%B9%E5%8F%91%E7%8E%B0%E6%9C%AA%E7%9F%A5%E4%BA%BA%E7%B1%BB%E6%94%AF%E7%B3%BB"
+        },
+        {
+          "rank": 50,
+          "title": "义乌又爆单了",
+          "metric": "875073人在看",
+          "url": "https://www.so.com/s?q=%E4%B9%89%E4%B9%8C%E5%8F%88%E7%88%86%E5%8D%95%E4%BA%86"
+        },
+        {
+          "rank": 51,
+          "title": "大额存单10万元就能买",
+          "metric": "865077人在看",
+          "url": "https://www.so.com/s?q=%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%9510%E4%B8%87%E5%85%83%E5%B0%B1%E8%83%BD%E4%B9%B0"
         },
         {
           "rank": 52,
-          "title": "武大调查谈话238人次",
-          "metric": "858219人在看",
-          "url": "https://www.so.com/s?q=%E6%AD%A6%E5%A4%A7%E8%B0%83%E6%9F%A5%E8%B0%88%E8%AF%9D238%E4%BA%BA%E6%AC%A1"
+          "title": "直20家族的关键一跃",
+          "metric": "859974人在看",
+          "url": "https://www.so.com/s?q=%E7%9B%B420%E5%AE%B6%E6%97%8F%E7%9A%84%E5%85%B3%E9%94%AE%E4%B8%80%E8%B7%83"
         },
         {
           "rank": 53,
-          "title": "U17国足创造历史",
-          "metric": "854696人在看",
-          "url": "https://www.so.com/s?q=U17%E5%9B%BD%E8%B6%B3%E5%88%9B%E9%80%A0%E5%8E%86%E5%8F%B2"
+          "title": "教师出卖3.5万条信息",
+          "metric": "854091人在看",
+          "url": "https://www.so.com/s?q=%E6%95%99%E5%B8%88%E5%87%BA%E5%8D%963.5%E4%B8%87%E6%9D%A1%E4%BF%A1%E6%81%AF"
         },
         {
           "rank": 54,
-          "title": "医院机器人吓人",
-          "metric": "849105人在看",
-          "url": "https://www.so.com/s?q=%E5%8C%BB%E9%99%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%90%93%E4%BA%BA"
+          "title": "将僵尸车改成共享单车",
+          "metric": "848867人在看",
+          "url": "https://www.so.com/s?q=%E5%B0%86%E5%83%B5%E5%B0%B8%E8%BD%A6%E6%94%B9%E6%88%90%E5%85%B1%E4%BA%AB%E5%8D%95%E8%BD%A6"
         },
         {
           "rank": 55,
-          "title": "男足隔21年世界杯出线",
-          "metric": "839519人在看",
-          "url": "https://www.so.com/s?q=%E7%94%B7%E8%B6%B3%E9%9A%9421%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E5%87%BA%E7%BA%BF"
-        },
-        {
-          "rank": 56,
-          "title": "今起电视开机广告没了",
-          "metric": "830342人在看",
-          "url": "https://www.so.com/s?q=%E4%BB%8A%E8%B5%B7%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E5%B9%BF%E5%91%8A%E6%B2%A1%E4%BA%86"
+          "title": "被自家猫咬后截拇指",
+          "metric": "840455人在看",
+          "url": "https://www.so.com/s?q=%E8%A2%AB%E8%87%AA%E5%AE%B6%E7%8C%AB%E5%92%AC%E5%90%8E%E6%88%AA%E6%8B%87%E6%8C%87"
         },
         {
           "rank": 57,
-          "title": "三只松鼠员工用鼠取名",
-          "metric": "827888人在看",
-          "url": "https://www.so.com/s?q=%E4%B8%89%E5%8F%AA%E6%9D%BE%E9%BC%A0%E5%91%98%E5%B7%A5%E7%94%A8%E9%BC%A0%E5%8F%96%E5%90%8D"
+          "title": "这4种症状小心暖气病",
+          "metric": "828138人在看",
+          "url": "https://www.so.com/s?q=%E8%BF%994%E7%A7%8D%E7%97%87%E7%8A%B6%E5%B0%8F%E5%BF%83%E6%9A%96%E6%B0%94%E7%97%85"
+        },
+        {
+          "rank": 58,
+          "title": "新版教材多处错误 不实",
+          "metric": "819286人在看",
+          "url": "https://www.so.com/s?q=%E6%96%B0%E7%89%88%E6%95%99%E6%9D%90%E5%A4%9A%E5%A4%84%E9%94%99%E8%AF%AF+%E4%B8%8D%E5%AE%9E"
         }
       ]
     },
@@ -1753,303 +1741,303 @@
       "items": [
         {
           "rank": 1,
-          "title": "【宁夏奶源】夏进纯牛奶整箱243ml*15瓶装 原价¥46.8 券后¥29.8",
+          "title": "2026新款蓝牙耳机安卓学生通用 原价¥229.9 券后¥29.9",
           "metric": "热销2000件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fg4jwZDBC3t2O0dwxOehowdsatz-xny6BP3HyzqQBZKHJY"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FrD8Db3dcOtVe33MxYYc67YcqtZ-rXbmoxZHbobnnYzrSk9"
         },
         {
           "rank": 2,
-          "title": "欧诗漫面膜组补水保湿舒缓修护 原价¥89.9 券后¥35.9",
-          "metric": "热销1500件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F89rwDrXcnt9NpkKmMnIgbqibtj-XqGwrmpu0G6vXnQ4UW"
+          "title": "赣南脐橙精品大果送礼自购十斤 原价¥59.9 券后¥30.9",
+          "metric": "热销2000件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FyeN5dWMHRt2KOK0NvBuoj9ivtA-MPGaznpUAayK6ZZBtK"
         },
         {
           "rank": 3,
-          "title": "【真响磕】新疆美人甲南瓜子40包 原价¥17.9 券后¥10.9",
-          "metric": "热销1500件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FjVaPd90c0tJ7G5Z3dNhBb5uJte-v6PKX7dC8jyKjVYjud0"
+          "title": "华强北2026新款无线蓝牙耳机高音质 原价¥1059.9 券后¥59.9",
+          "metric": "热销2000件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FqMV9yxyT2t4OKxpKRkigZvTWt0-88DbxaKC5Gq03R4VuAb"
         },
         {
           "rank": 4,
-          "title": "白象火鸡面/猪骨汤面/葱油拌面/香菜面！5袋 原价¥9.9 券后¥9.9",
+          "title": "顺丰送到家！赣南脐橙精品大果十斤 原价¥59.9 券后¥30.9",
           "metric": "热销1500件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FzDK4R7ggCetaVggN9D4Tv8qTdt4-7no8vaXHOwVpP8nrt04"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FwQVb6gwigtDX5Xvq5PUoaAfbtd-bXG76geHv3v7jdnmUWb"
         },
         {
           "rank": 5,
-          "title": "豆本豆唯甄豆奶整箱250ml*24 原价¥22.91 券后¥22.91",
-          "metric": "热销1500件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fdj2dDw4aiZt3vjPzD2Wcj8vFetV-OqGjQoAuZbwOP7A3c8o"
+          "title": "14.9亓五珍黑芝麻丸500g*1袋 原价¥24.9 券后¥14.9",
+          "metric": "热销1000件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FKNJRr5MI3toVJwjw5ktmP7hJtW-y3qRXMKsADrgOo2pH7"
         },
         {
           "rank": 6,
-          "title": "3支！法国NUJET雪融香氛精华护手霜 原价¥19.9 券后¥7.9",
-          "metric": "热销1500件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FzYpDRoQSetaV4yJkqmiv8zFdt4-nJAVXpdHxVo0xAeBTzb"
+          "title": "16亓左右【真响磕】夏威夷果净含量500g 原价¥25.9 券后¥16.9",
+          "metric": "热销1000件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FPqRr8RRt3t6aRZpR3pUvnqhPt6-eQGMq6ACzv2Obd7YT93"
         },
         {
           "rank": 7,
-          "title": "COSTA官方正品5长条夹心多层威化饼干 原价¥92.8 券后¥24.8",
-          "metric": "热销1500件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F9aGoMOMfBtOD95zAgRh2pASQt6-5n4WgaoH6v3GqepPtR"
+          "title": "薇诺娜宝贝舒润霜50g秋冬 原价¥88 券后¥39",
+          "metric": "热销800件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FWrBK424sot2BXYzb4pUakyuQtW-XqGwrmpu0xyR2oaniw3"
         },
         {
           "rank": 8,
-          "title": "巧媳妇酱油香醋料酒调味家庭组合 原价¥24.92 券后¥16.92",
-          "metric": "热销1000件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FDrjknMYtDt5Qwpwx6mUQwbtjtn-NOGKQmNHnJZ7Jne5upj"
+          "title": "海俪恩美瞳月季半年抛任选2副。 原价¥25 券后¥25",
+          "metric": "热销800件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FXkGxVo3sGtXaez2bd2IVAWuBtR-woMjqrKCbaQyPNKNsdN"
         },
         {
           "rank": 9,
-          "title": "新鲜现摘正宗赣州赣南脐橙5斤整箱 原价¥21.9 券后¥9.9",
-          "metric": "热销1000件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FvQo8zBxiZt673Wg4QXfABJC0te-J5Gmbn7uQXA4MKBjha"
+          "title": "爆款！伊利金典纯牛奶250ml*24盒 原价¥47.1 券后¥47.1",
+          "metric": "热销800件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F4x0vGg3SgtNRMXGPZpUwgJuNtq-WqGXOmeuQQKpBdezSm3"
         },
         {
           "rank": 10,
-          "title": "清仓世界经典课外大阅读彩图注音版 原价¥9.9 券后¥4.9",
-          "metric": "热销1000件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fy6VQqAdHRt2KBkQp0osoemSvtA-NOGKQmNHzbm44vD6fyz"
+          "title": "2026潮牌加绒连帽卫衣男女宽松百搭 原价¥149.9 券后¥49.9",
+          "metric": "热销800件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FRrG5QqxuZtjJbk6V09tr95TMt6-XqGwrmpu3YMDnBYbfw9"
         },
         {
           "rank": 11,
-          "title": "皇宇极地露珠内衣洗衣液500g 原价¥19.9 券后¥6.9",
-          "metric": "热销1000件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FjO65zkOT0tJ7APPQJoUBbasJte-qk84YW9SXkoWkYobh7W"
+          "title": "维达悬挂式洗脸巾120抽×2提 原价¥22.9 券后¥22.9",
+          "metric": "热销800件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F9jkQZ2bfBtOD9aMmajU2bpcQt6-J5Gmbn7ua5emQ7BZuVD"
         },
         {
           "rank": 12,
-          "title": "秋冬滑雪骑车保暖手套 原价¥21.2 券后¥11.2",
+          "title": "宁夏塞北牧乡纯牛奶4.0蛋白200mlx10盒 原价¥45.9 券后¥19.9",
           "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FaR3KQ2GXUotMJ0KNqORhQADTjtP-MPGaznpUA4Zw2BAKcB"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FnBbWr4pHMt3jd8zYyoUkZ4S0tP-zD03ZyKIB4MYY5PXsz"
         },
         {
           "rank": 13,
-          "title": "6块/瓶！王致和芝麻酱225g*2瓶 原价¥19.9 券后¥12.9",
+          "title": "【16袋400g】米西乐小米锅巴400g 原价¥15.9 券后¥9.9",
           "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F65AmxNgc8tGRJKnb2DFw5Ysot8-MPGaznpUAAXPQekJHZb"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FOqBmaX50Uzt6nGQ93gPiNgNsMtJ-YJGeOZNHjMAnWo2XURZ"
         },
         {
           "rank": 14,
-          "title": "达美乐 超值双比萨5选2套餐 原价¥45.66 券后¥45.66",
+          "title": "14.9【美纷思】琥珀核桃仁250g*2袋共1斤 原价¥24.9 券后¥14.9",
           "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F2m8W9DyUotgVpJGM25TaqntDt4-GKGOWR8cqYaXKyyoTnn"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fmyqp6AGFktJ7QpqDdkfzj8Uot3-zD03ZyKIBPAg6Y6Kczp"
         },
         {
           "rank": 15,
-          "title": "28支！妙可蓝多钙多多lite奶酪棒 原价¥35.9 券后¥28.9",
-          "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FpP7eqgZCxt6pKgJ5bMUe3gfptW-gPGqkKxUpaD40nRjUGn"
+          "title": "湖北特产干货随州香菇250g 原价¥22.65 券后¥9.65",
+          "metric": "热销600件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FYJm2BnqXtptX4DJd6OVfWReu2t6-WqGXOmeuXrXNqADZIm2"
         },
         {
           "rank": 16,
-          "title": "【乌江】统一价！任选涪陵榨菜 原价¥16.05 券后¥9.05",
-          "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FPOON9drJc3t6aAn36nGHvmYHPt6-mPkBXe3Uj4mROZkOiYb"
+          "title": "赣南脐橙精品大果送礼自购十斤 原价¥59.9 券后¥30.9",
+          "metric": "热销600件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FJ5b8AJjJfRtqr4r4pPeuXonFvta-OqGjQoAu0ka4B4rBTN"
         },
         {
           "rank": 17,
-          "title": "3支！法国NUJET雪融香氛精华护手霜 原价¥19.9 券后¥7.9",
-          "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FVr3jZ3egc6tw5eoYrJdf2GeuvtV-0v9wj0BUBQoZWAnGCd"
+          "title": "留一爪.无骨鸡爪柠檬酸辣1000g（2斤） 原价¥32.69 券后¥25.69",
+          "metric": "热销600件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fxve88eOiktqaZY6krBUQNRhAt9-RgG3Qn8cXdV32gjdC6O"
         },
         {
           "rank": 18,
-          "title": "16个规格可选！转化超高花王乐而雅任选 原价¥92.8 券后¥39.8",
-          "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F6JDJAvnu8tGR8Q0ngMcwMWcot8-qk84YW9SnNkOY9gpt7"
+          "title": "代府大院【真空包装】带鹰标五常大米5斤 原价¥27.9 券后¥18.9",
+          "metric": "热销600件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FbMyoWM5HgtoRk0QxzRiy0PsQtR-Q0GkBmxs9rj2eoqeHKj"
         },
         {
           "rank": 19,
-          "title": "超高品质10斤！【五米常香】双层真空五常米 原价¥29 券后¥29",
+          "title": "20片【米卡博】玻尿酸花青素蒸汽眼罩 原价¥11.9 券后¥7.9",
           "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fk36j47JBcYtaYO5n0WyIG9qiPt5-VrGvymkIQ0rD5yWouJ"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fy6Vj37oIRt2KMNW5QnCoeXcvtA-XqGwrmpu3PrNVegJuwm"
         },
         {
           "rank": 20,
-          "title": "YeeHoO小绿裤大吸量MAX婴幼儿纸尿裤 原价¥49.9 券后¥34.9",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FZyXDKqPs6tPDYxdD2vfBxaSVtz-36ON23KC07bzM5yNsq"
+          "title": "漏！【孟子义新款】LeeCooper老爹鞋马丁靴 原价¥359 券后¥179",
+          "metric": "热销400件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FaonM3M9CotMJ06NdRWtQAbIjtP-v6PKX7dC87wjBPNNho"
         },
         {
           "rank": 21,
-          "title": "一品优果园现摘现发精品赣南早脐橙净重5斤 原价¥16.9 券后¥15.9",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FJ3zad6oiRtqr48JgdOtXDpUvta-gPGqkKxUop3RyBgUoY"
+          "title": "留一爪.无骨鸡爪柠檬酸辣1000g（2斤） 原价¥28.69 券后¥25.69",
+          "metric": "热销400件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FYWGKPq6fptX4Dqz4GPIWRWI2t7-v6PKX7dC8QvMrJOdUO"
         },
         {
           "rank": 22,
-          "title": "吉香居暴下饭香菇牛肉酱拌饭酱 原价¥19.8 券后¥13.8",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F9pbP4QghBtOD5zYrQps2pYhQt6-RgG3Qn8c2NKR9d2ah6A"
+          "title": "酷狗音乐豪华会员月卡1个月直充 原价¥13 券后¥13",
+          "metric": "热销400件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FQ0By6aOjtQtB0OyQ6voFXMnFatQ-6RmxkGoIy392qrAyTz"
         },
         {
           "rank": 23,
-          "title": "【味滋源】鱼豆腐/手撕素肉任选1袋256g 原价¥9.9 券后¥6.9",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Frk4w7A4uOtVeN9qxkmH6yoHqtZ-YJGeOZNHjeNQr065uW"
+          "title": "喜美诺插座面板多孔排插1.2米 原价¥29.9 券后¥11.9",
+          "metric": "热销400件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FXkYdP2psGtXa2JNnPKtVD7cBtg-xny6BP3H6RAY6rnBFJo"
         },
         {
           "rank": 24,
-          "title": "焙多士云朵糯米蛋糕整箱装早餐下午茶点心 原价¥9.9 券后¥9.9",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fjy3G0A2u0tJ7A4wXkPTBbocJte-36ON23KCX9ypPZnBcO"
-        },
-        {
-          "rank": 25,
-          "title": "阿宽多口味组合到手4桶 原价¥24.9 券后¥12.9",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F5q3d7WVCxtywGk80O3S7vgIMtV-VrGvymkIpOgJNNoQIR"
-        },
-        {
-          "rank": 26,
-          "title": "牛凡匠潮汕牛肉丸牛筋丸2斤 原价¥49.9 券后¥29.9",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FdnkV2yOcZt3vqxWzNMUj4vhet3-jGwQkK5Tdgz2P34ghwn"
-        },
-        {
-          "rank": 27,
-          "title": "达肤妍舒缓修护水乳120mlx2套装 原价¥150 券后¥59",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FdM0a2BeTZt3vjGD7P5Cj8vFetV-gPGqkKxUpjKy9YmqcG2"
-        },
-        {
-          "rank": 28,
-          "title": "润丝丹.一梳彩染发剂200ml 原价¥49 券后¥19",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fwo67qObwFgtDXwJRJdDHoaVfbtd-y3qRXMKsAenYQeo8uy7"
-        },
-        {
-          "rank": 29,
-          "title": "这两个泵式！超市竟然卖76元！！ 原价¥49.9 券后¥28.9",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FrX0AaBn7tOtVeOZG6y8f60nFqtZ-GKGOWR8cqZXWvmVqtno"
-        },
-        {
-          "rank": 30,
-          "title": "得力【1转4】无线魔方插座 原价¥15.9 券后¥11.9",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FA7ZpaQyCzt4XeKXdZmtmBNTvtO-k3edXK7sRV36PVdrsk2"
-        },
-        {
-          "rank": 31,
-          "title": "80g到货！到手27杯极限56~吾岛低温酸奶任选 原价¥276 券后¥69",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F94rOZ7aCBtOD9BWQndf2pPcQtW-POG60mWHKdB2vMjahb"
-        },
-        {
-          "rank": 32,
-          "title": "潘达熊猫小白眼膜抗皱紧致眼周舒缓 原价¥199.8 券后¥29.8",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FjA9ArjQF0tJ75dmyOWsBbgUJtv-VrGvymkIkDJeKonGFR"
-        },
-        {
-          "rank": 33,
-          "title": "【最薪日期】多口味任选火锅底料250g 原价¥16.9 券后¥6.9",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FVY8ZVqVT6tw5kG4PkAh2GwhvtV-OqGjQoAuZpOG2BJdt8Z"
-        },
-        {
-          "rank": 34,
-          "title": "联名款瑞幸.速溶美式生椰拿铁咖啡32杯 原价¥69 券后¥69",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FgPeoy7Ves3t2OyzV4npto3JUatz-36ON23KC0ayGe2YJtd"
-        },
-        {
-          "rank": 35,
-          "title": "【瑞健利康】益生菌3盒30条 原价¥25.9 券后¥9.9",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fv3rnNNjtZt672M9yr9HABaT0te-oKWOXNnceyeRxDp2tJY"
-        },
-        {
-          "rank": 36,
-          "title": "【回力】秋冬棉拖鞋防滑厚底踩屎感毛毛绒 原价¥13.8 券后¥13.8",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F7JMPdkPU4t53YJ65QBFnkeUMtV-pBx2XAdI273B68NOcq7"
-        },
-        {
-          "rank": 37,
-          "title": "【捡..漏】秒杀13.4安记咖喱3盒 原价¥13.4 券后¥13.4",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FnOgGRoRhMt3jWpwQ07HkZ6U0tP-oKWOXNncBRrm32Ggf45"
-        },
-        {
-          "rank": 38,
-          "title": "吉香居香菇酸菜牛肉酱200g*2瓶 原价¥19.8 券后¥13.8",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F0N29y8gC7t8bV3jzeBh0V5U2t4-v6PKX7dC8OpA70wXSJ"
-        },
-        {
-          "rank": 39,
-          "title": "珊瑚绒加厚柔软洗脸毛巾 原价¥24.9 券后¥4.9",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F4jOMbDPTgtNRPbOeoGFwaqfNtg-aRG5QXwIj8VoQdDVigM"
-        },
-        {
-          "rank": 40,
-          "title": "【品质超好】菌妍本草有机银耳40g 原价¥19.9 券后¥9.9",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FMZ2v6pNUKtXenaK3dzUVW3hQtA-YJGeOZNHBD6wx6JXfRW"
-        },
-        {
-          "rank": 41,
-          "title": "蕉月一次性内裤女灭菌高腰便携日抛孕妇旅游 原价¥13.99 券后¥9.99",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F7nyWDpxNS4t53KwwgRqunbMUMtV-y3qRXMKs622g4kPjh7"
-        },
-        {
-          "rank": 42,
-          "title": "绵羊油轻盈娇嫩润肤乳补水保湿滋润嫩肤清爽 原价¥39.9 券后¥16.9",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FakP29ovfotMJ2yX9YaFQwkhjty-4V2A3ZgI9aYbo8gqspp"
-        },
-        {
-          "rank": 43,
-          "title": "潮汕牛肉丸牛筋丸250g×4袋 原价¥59.99 券后¥29.99",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FdYk82X9TZt3vNYYyn5fjJ9het3-djGP3KNH0XNpQad4HPy"
-        },
-        {
-          "rank": 44,
           "title": "万人好评！森马.多巴胺情侣鞋马丁靴老爹鞋 原价¥389 券后¥79",
-          "metric": "热销100件(近2小时)",
+          "metric": "热销400件(近2小时)",
           "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F3aAg8opFAtYeQnYDJzT0WVC9to-rXbmoxZHMm00K9jnHJy"
         },
         {
-          "rank": 45,
-          "title": "超细牛奶绒冬季珊瑚绒法兰绒加厚床上四件套 原价¥119 券后¥89",
+          "rank": 25,
+          "title": "格力高百奇百力滋零食组合9件 原价¥172.8 券后¥34.8",
           "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FAqjrGbQFzt4XenqvzgTmwPUvtO-k3edXK7sRZ7GV34oU52"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fo54ZzPoTrtK9ezmgZOUDKnIntA-36ON23KCkdz6QbYdCR7"
+        },
+        {
+          "rank": 26,
+          "title": "50枚/整箱！【已验货】农家新鲜自产鹌鹑蛋 原价¥17.9 券后¥9.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fd8rxznOfZt3vqa5Kyxuj8AHet3-YJGeOZNHjKBkqxBZfW"
+        },
+        {
+          "rank": 27,
+          "title": "【15袋】有亩菜园泡椒宝塔笋脆即食小包装 原价¥15.99 券后¥5.99",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fb5rjVkAUgtoRk0wZvotyboTQt6-NOGKQmNHz7ByYKKNHy"
+        },
+        {
+          "rank": 28,
+          "title": "拍2件！伊贝诗抗皱水乳淡纹紧肤套装 原价¥539.8 券后¥39.8",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F4XYr0GXcgtNR9QAQ7giwgqtNtg-5n4WgaoH6m69aAezioO"
+        },
+        {
+          "rank": 29,
+          "title": "清仓世界经典课外大阅读彩图注音版 原价¥9.9 券后¥4.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fy6VQqAdHRt2KBkQp0osoemSvtA-NOGKQmNHzbm44vD6fyz"
+        },
+        {
+          "rank": 30,
+          "title": "植护内衣洗衣液500g！ 原价¥15.9 券后¥9.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FnJ2aWRm5tMt3jdJyOxzHky0U0tP-aRG5QXwIjOGmOGvxFgX"
+        },
+        {
+          "rank": 31,
+          "title": "11亓左右【卡小轻】新货桂圆干250g*2袋 原价¥17 券后¥11",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FgjOXvzVi3t2Oyr9axNuoQzSatr-88DbxaKC5Gwg2dp3tA2"
+        },
+        {
+          "rank": 32,
+          "title": "沂蒙公社无添加原味山楂棒棒糖 原价¥29.9 券后¥19.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FzPnreQNTetaVgQR20Bfv80cdt4-ZrGpqKAIA2OPo2ZdTRy"
+        },
+        {
+          "rank": 33,
+          "title": "【欧扎克】拍3件早餐燕麦片到手4袋 原价¥267.9 券后¥19.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FeeNA0GycDtdJpk08A0T84VCzt0-mPkBXe3U7b3BvMNZHZ"
+        },
+        {
+          "rank": 34,
+          "title": "【下拉享优惠】金典纯牛奶250ml*24盒9月 原价¥66.6 券后¥66.6",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FQZzYd0RFQtB0ODDOpKSXnoFatQ-D3G9b6AsPAp3gYXrCO"
+        },
+        {
+          "rank": 35,
+          "title": "超能！焕彩新生11斤洗衣液 原价¥68.9 券后¥39.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FoGW6kNYhrtK90w25RohDQrFntA-djGP3KNHp6Az4eZeUP5"
+        },
+        {
+          "rank": 36,
+          "title": "国货头部品牌！米蓓尔面膜粉水洁面等 原价¥59 券后¥59",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FVrOWw4xQh6tw5kdoDkAh2Gwhvty-YJGeOZNHjxwPgYgpcR"
+        },
+        {
+          "rank": 37,
+          "title": "好味食客】大颗粒五香古法打手瓜子450g*2袋 原价¥11.8 券后¥11.8",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FjGdbw5Qji0tJ7APzdPdtBeMSJte-POG60mWHO7jN964Ds2O"
+        },
+        {
+          "rank": 38,
+          "title": "奥利奥夹心饼干任选7件超值组合 原价¥39.9 券后¥29.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FmJwQRXpIktJ7x4QBe7UzjzHot3-v6PKX7dCB6qGZR3dUOR"
+        },
+        {
+          "rank": 39,
+          "title": "霸王【招牌】新款育发防脱洗发液500ml 原价¥59 券后¥29",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fv64weAjeHZt673q3OBxFAq0s0tD-26VpOQjCOA5zd3oOs2"
+        },
+        {
+          "rank": 40,
+          "title": "得力护眼学生用纸a4打印复印纸500张/包 原价¥21.9 券后¥15.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FPZKYwbyF3t6aRDZpDATvmzTPt6-36ON23KCX9yyRX5QIO"
+        },
+        {
+          "rank": 41,
+          "title": "【薇诺娜】透明质酸保湿洁面凝胶80g 原价¥39 券后¥34",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FW4ax0e3cot2BX6gPeMcaYOHQtW-GKGOWR8cqoj77V4Osn9"
+        },
+        {
+          "rank": 42,
+          "title": "闪魔苹果钢化膜+专用贴膜神器 原价¥15.9 券后¥7.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FMMKbyGYtKtXejQyj27iV8NIQtA-rXbmoxZHM7BZwv4QTR"
+        },
+        {
+          "rank": 43,
+          "title": "俞兆林秋冬锁温聚暖保暖背心 原价¥49.9 券后¥19.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fn2WbVGbuMt3jWd9pQJskQpS0tP-36ON23KCXaw8KRyguqM"
+        },
+        {
+          "rank": 44,
+          "title": "露露杏仁露低糖植物奶240ml×6罐 原价¥10.1 券后¥10.1",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FZmamGXGF6tPD3zBRjYuBrOfVt6-bXG76geHGbBvMy9nuWy"
+        },
+        {
+          "rank": 45,
+          "title": "下拉更便宜！小浣熊宝宝保湿舒缓润肤乳50g 原价¥18.31 券后¥9.31",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FqPzpWpNu2t4OrnQgvGTg0mSWt0-gPGqkKxUpW0mR8n3iG2"
         },
         {
           "rank": 46,
+          "title": "【大促价】冷酸灵抗敏感全家福套装 原价¥49.9 券后¥28.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fyzp8pRgCRt2KMMjOR8FodOTvtY-xny6BP3HMZv7Ggjt0"
+        },
+        {
+          "rank": 47,
+          "title": "16个规格可选！转化超高花王乐而雅任选 原价¥92.8 券后¥39.8",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F6JDJAvnu8tGR8Q0ngMcwMWcot8-qk84YW9SnNkOY9gpt7"
+        },
+        {
+          "rank": 48,
+          "title": "达肤妍舒缓修护水乳120mlx2套装 原价¥150 券后¥59",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FeyoA6dGSDtdJxp5z4gC84NSzt0-gPGqkKxUpjKy9YmqcG2"
+        },
+        {
+          "rank": 49,
           "title": "老街口桂圆干250g*2袋 原价¥14 券后¥14",
           "metric": "热销100件(近2小时)",
           "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F9b74XYPUBtOD5M4myoF2bbFQt6-OqGjQoAu0ke53eN0C88"
         },
         {
-          "rank": 47,
-          "title": "【送护手霜】贝德美蓝甘菊面霜 原价¥39 券后¥29",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FygG0gPxiRt2KOv67xbUodzivtY-KqGo5mwujB2zWMrJhP"
-        },
-        {
-          "rank": 48,
-          "title": "雀氏柔润金棉出口铂金超柔纸尿裤52片 原价¥69.9 券后¥61.9",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FJWwz9MoFRtqr4MzGGzHXo0cvta-6RmxkGoIyDZby5pzsBz"
-        },
-        {
-          "rank": 49,
-          "title": "金号纯棉毛巾洗脸巾家用全棉3条装 原价¥29.9 券后¥14.9",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FGg6Zb8Vc8tYkeRmkoKSYqyiQtp-djGP3KNHpvZV7yVjCW"
-        },
-        {
           "rank": 50,
-          "title": "雅漾官方旗舰店Cica修护霜40ml 原价¥68.6 券后¥33.6",
+          "title": "达美乐 超值双比萨5选2套餐 原价¥45.66 券后¥45.66",
           "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FKZ464Xvf3toVJN6w6WhmPGSJtW-djGP3KNHpoz2DKJDFP0"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FgPopQ5K8c3t2OyQ9v3MUoQ0iatz-GKGOWR8cqYaXKyyoTnn"
         }
       ]
     },
@@ -2063,303 +2051,303 @@
       "items": [
         {
           "rank": 1,
-          "title": "这两个泵式！超市竟然卖76元！！ 原价¥49.9 券后¥28.9",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FrX0AaBn7tOtVeOZG6y8f60nFqtZ-GKGOWR8cqZXWvmVqtno"
+          "title": "华强北顶配高速无叶负离子吹风机 原价¥1059.9 券后¥59.9",
+          "metric": "月销2500件",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FDKvK7wYCDt5QrrvNbVuQpWujtn-ZrGpqKAIRVmnPz7guOq"
         },
         {
           "rank": 2,
-          "title": "润丝丹.一梳彩染发剂200ml 原价¥49 券后¥19",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fwo67qObwFgtDXwJRJdDHoaVfbtd-y3qRXMKsAenYQeo8uy7"
+          "title": "爆款！伊利金典纯牛奶250ml*24盒 原价¥47.1 券后¥47.1",
+          "metric": "热销800件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F4x0vGg3SgtNRMXGPZpUwgJuNtq-WqGXOmeuQQKpBdezSm3"
         },
         {
           "rank": 3,
-          "title": "3支！法国NUJET雪融香氛精华护手霜 原价¥19.9 券后¥7.9",
+          "title": "80g到货！到手27杯极限56~吾岛低温酸奶任选 原价¥276 券后¥69",
           "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FVr3jZ3egc6tw5eoYrJdf2GeuvtV-0v9wj0BUBQoZWAnGCd"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F54dqa23CxtywGdgk5Df7d3HMtd-POG60mWHKdB2vMjahb"
         },
         {
           "rank": 4,
-          "title": "三只松鼠迁西燕山甘栗仁共40gX11袋 原价¥52.8 券后¥19.8",
-          "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FKpKGR2QS3toVjON3JaumPkUJtW-Q0GkBmxsb5qMAVeJTK4"
+          "title": "14.9亓五珍黑芝麻丸500g*1袋 原价¥24.9 券后¥14.9",
+          "metric": "热销1000件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FKNJRr5MI3toVJwjw5ktmP7hJtW-y3qRXMKsADrgOo2pH7"
         },
         {
           "rank": 5,
-          "title": "任选6件！她研社奶滑小方柔软透气卫生巾 原价¥119.88 券后¥39.88",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FNd3DJPWI5tG6QjB8YmixmrsRtm-NOGKQmNHnJ5OZkqncpg"
+          "title": "纯棉消毒级卫生巾天花板！淘淘氧棉卫生巾 原价¥60.3 券后¥44.3",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FOqp8bYR9Uzt6nWY76P9IN7KCMtW-J5Gmbn7uaYjvB2r3FVq"
         },
         {
           "rank": 6,
-          "title": "酷狗音乐豪华会员月卡1个月直充 原价¥13 券后¥13",
+          "title": "【百人验货】花边拼接半高领打底衫！ 原价¥79.9 券后¥29.9",
           "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FQ0By6aOjtQtB0OyQ6voFXMnFatQ-6RmxkGoIy392qrAyTz"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FD3xebRpesDt5QrBKeNXUQpMHjtn-oKWOXNnceQ27BXRNUn"
         },
         {
           "rank": 7,
-          "title": "新鲜现摘正宗赣州赣南脐橙5斤整箱 原价¥21.9 券后¥9.9",
+          "title": "16亓左右【真响磕】夏威夷果净含量500g 原价¥25.9 券后¥16.9",
           "metric": "热销1000件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FvQo8zBxiZt673Wg4QXfABJC0te-J5Gmbn7uQXA4MKBjha"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FPqRr8RRt3t6aRZpR3pUvnqhPt6-eQGMq6ACzv2Obd7YT93"
         },
         {
           "rank": 8,
-          "title": "【真响磕】新疆美人甲南瓜子40包 原价¥17.9 券后¥10.9",
-          "metric": "热销1500件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FjVaPd90c0tJ7G5Z3dNhBb5uJte-v6PKX7dC8jyKjVYjud0"
+          "title": "11亓左右【卡小轻】新货桂圆干250g*2袋 原价¥17 券后¥11",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FgjOXvzVi3t2Oyr9axNuoQzSatr-88DbxaKC5Gwg2dp3tA2"
         },
         {
           "rank": 9,
-          "title": "杨先生组合5！手工非遗芡实糕130g*5 原价¥60.9 券后¥29.9",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F9NvvVNOTBtODNPveZoH20AuQtW-ANgJ0akHK6eQmgW8hYx"
+          "title": "赣南脐橙精品大果送礼自购十斤 原价¥59.9 券后¥30.9",
+          "metric": "热销600件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FJ5b8AJjJfRtqr4r4pPeuXonFvta-OqGjQoAu0ka4B4rBTN"
         },
         {
           "rank": 10,
-          "title": "AESILEY香氛洗发水去屑三件套 原价¥399.9 券后¥59.9",
-          "metric": "月销2500件",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F7JVZooRt4t53Gm74xpIn3quMtV-RgG3Qn8cXAwykvrbTO"
+          "title": "留一爪.无骨鸡爪柠檬酸辣1000g（2斤） 原价¥28.69 券后¥25.69",
+          "metric": "热销400件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FYWGKPq6fptX4Dqz4GPIWRWI2t7-v6PKX7dC8QvMrJOdUO"
         },
         {
           "rank": 11,
-          "title": "联名款瑞幸.速溶美式生椰拿铁咖啡32杯 原价¥69 券后¥69",
+          "title": "14.9【美纷思】琥珀核桃仁250g*2袋共1斤 原价¥24.9 券后¥14.9",
           "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FgPeoy7Ves3t2OyzV4npto3JUatz-36ON23KC0ayGe2YJtd"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fmyqp6AGFktJ7QpqDdkfzj8Uot3-zD03ZyKIBPAg6Y6Kczp"
         },
         {
           "rank": 12,
-          "title": "任选5件！高洁丝卫生巾全周期随心配 原价¥38.8 券后¥38.8",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F3WkdDg4uAtYeGxaZrot0KeS9tJ-RgG3Qn8cVZgZ5rvBF6O"
+          "title": "【任选8件】三全早餐面点小笼包馄饨组合 原价¥132.9 券后¥39.9",
+          "metric": "热销400件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FGO5YKXbt8tYk4xrqV6sYq7IQtJ-rXbmoxZHbjyQDPQqHJy"
         },
         {
           "rank": 13,
-          "title": "500MI！洋甘菊大罐护手霜 原价¥29.9 券后¥9.9",
+          "title": "艾惟诺19元任选3件小样组合 原价¥142.59 券后¥14.59",
           "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FbxdXzNgCgtoRk7QR93Uy0DFQt6-bXG76geHvGZvJVxYUZB"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FVrMYoyyqi6tw5k3WOndh2GDuvtV-nJAVXpdHjbDgArnVTzb"
         },
         {
           "rank": 14,
-          "title": "韩束蓝蛮腰爆款合集任选2 原价¥160 券后¥53",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FAgrqrPPszt4XKnvWMKsmBBtvtO-WqGXOmeuXZjGymbjFdN"
+          "title": "2026新款华强北Type-C快充数据线 原价¥16.9 券后¥6.9",
+          "metric": "月销2000件",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FWbpqXxesot2BXXRR4QhaYgfQta-88DbxaKC5V5B2AQ0Tq2"
         },
         {
           "rank": 15,
-          "title": "三只小猪医护级安睡裤10片 原价¥60.99 券后¥6.99",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FZjeoAvxI6tPDQao6JjiBxwsVt6-7no8vaXHwq5nxGDkTV"
+          "title": "新增值钱货！天冷少不了吃火锅！ 原价¥198 券后¥99",
+          "metric": "热销1000件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F2Vn5JqwUotgV5BdRJKSa3aUDt4-88DbxaKC0XQgN6APCq9"
         },
         {
           "rank": 16,
-          "title": "达肤妍舒缓修护水乳120mlx2套装 原价¥150 券后¥59",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FdM0a2BeTZt3vjGD7P5Cj8vFetV-gPGqkKxUpjKy9YmqcG2"
+          "title": "赣南脐橙精品大果送礼自购十斤 原价¥59.9 券后¥30.9",
+          "metric": "热销2000件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FyeN5dWMHRt2KOK0NvBuoj9ivtA-MPGaznpUAayK6ZZBtK"
         },
         {
           "rank": 17,
-          "title": "超高品质10斤！【五米常香】双层真空五常米 原价¥29 券后¥29",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fk36j47JBcYtaYO5n0WyIG9qiPt5-VrGvymkIQ0rD5yWouJ"
-        },
-        {
-          "rank": 18,
-          "title": "潮汕牛肉丸牛筋丸250g×4袋 原价¥59.99 券后¥29.99",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FdYk82X9TZt3vNYYyn5fjJ9het3-djGP3KNH0XNpQad4HPy"
-        },
-        {
-          "rank": 19,
-          "title": "潘达熊猫小白眼膜抗皱紧致眼周舒缓 原价¥199.8 券后¥29.8",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FjA9ArjQF0tJ75dmyOWsBbgUJtv-VrGvymkIkDJeKonGFR"
-        },
-        {
-          "rank": 20,
-          "title": "【任选4支】云南白药牙膏漱口水牙刷 原价¥78.08 券后¥32.08",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FMPr7zWQpHKtXe5Y2marSVWAfQtA-6RmxkGoIyww7Gk7biKK"
-        },
-        {
-          "rank": 21,
-          "title": "珀芙研舒缓修护次抛精华液屏安精华 原价¥19.9 券后¥19.9",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fyr2QRxbFRt2KOvkYnjFodMtvtY-GKGOWR8cqODv9vJ7c9"
-        },
-        {
-          "rank": 22,
-          "title": "巧媳妇金标生抽陈醋料酒老抽家庭调味组合 原价¥24.92 券后¥16.92",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FgD7enXnt3t2O0Q0aekcoQ4tatr-Q0GkBmxsbQQzq3VxcKn"
-        },
-        {
-          "rank": 23,
-          "title": "江铜集团【喜美诺】总控三位纯铜插排1.2米 原价¥29.9 券后¥11.9",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FVDZdzqDt6tw5Z0qwDmh2X9CvtV-BAvQrapUrd0yjgR2to"
-        },
-        {
-          "rank": 24,
-          "title": "【买一送一】无人区玫瑰乌木沉香香水100ml 原价¥89.9 券后¥39.9",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FB4Z5xY4h6t857wJn43FpRyHrte-y3qRXMKs6BOWw3a3cy7"
-        },
-        {
-          "rank": 25,
-          "title": "【瑞健利康】益生菌3盒30条 原价¥25.9 券后¥9.9",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fv3rnNNjtZt672M9yr9HABaT0te-oKWOXNnceyeRxDp2tJY"
-        },
-        {
-          "rank": 26,
-          "title": "白象火鸡面/猪骨汤面/葱油拌面/香菜面！5袋 原价¥9.9 券后¥9.9",
-          "metric": "热销1500件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FzDK4R7ggCetaVggN9D4Tv8qTdt4-7no8vaXHOwVpP8nrt04"
-        },
-        {
-          "rank": 27,
-          "title": "欧诗漫面膜组补水保湿舒缓修护 原价¥89.9 券后¥35.9",
-          "metric": "热销1500件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F89rwDrXcnt9NpkKmMnIgbqibtj-XqGwrmpu0G6vXnQ4UW"
-        },
-        {
-          "rank": 28,
-          "title": "直播到手2亓！漫花抽纸1大包400张 原价¥2.01 券后¥2.01",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F2v2vqkkTotgV8JPO70UaxRIDtD-7no8vaXHYmex7GV5CV7"
-        },
-        {
-          "rank": 29,
-          "title": "大水！这可是金典，比线下便宜不少！ 原价¥47.4 券后¥47.4",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FQ0OyBBBMhQtB0WrY6p3sXMqhat2-gPGqkKxUprvnVjM7TGp"
-        },
-        {
-          "rank": 30,
-          "title": "高端砖石瓶！沙宣商城爆款砖瓶任选3 原价¥149.4 券后¥99.4",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FNZa6Aegu5tG60ZDdeQtxgmCRtm-MPGaznpUADeyrApxTRB"
-        },
-        {
-          "rank": 31,
-          "title": "10袋！圣农炸鸡鸡块洋葱圈组合 原价¥69 券后¥69",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F4n7Ya3AcgtNRPbMOKriwkoCNtq-nJAVXpdHQWKoJaWBhO"
-        },
-        {
-          "rank": 32,
-          "title": "味滋源番茄肉酱/黑胡椒牛肉意面131g*4包 原价¥21 券后¥9",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FrD8DgWehOtVeN6Xpx6i608hqtZ-26VpOQjC65Q4qq2YH3O"
-        },
-        {
-          "rank": 33,
-          "title": "阿宽多口味组合到手4桶 原价¥24.9 券后¥12.9",
-          "metric": "热销600件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F5q3d7WVCxtywGk80O3S7vgIMtV-VrGvymkIpOgJNNoQIR"
-        },
-        {
-          "rank": 34,
           "title": "国货头部品牌！米蓓尔面膜粉水洁面等 原价¥59 券后¥59",
           "metric": "热销800件(近2小时)",
           "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FVrOWw4xQh6tw5kdoDkAh2Gwhvty-YJGeOZNHjxwPgYgpcR"
         },
         {
+          "rank": 18,
+          "title": "新款!智能S11顶配手表 原价¥2119 券后¥119",
+          "metric": "月销2500件",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FNOyNxKOrT5tG60NDY2eCxJxTRtB-gPGqkKxUAyvjZBYJHGM"
+        },
+        {
+          "rank": 19,
+          "title": "顺丰送到家！赣南脐橙精品大果十斤 原价¥59.9 券后¥30.9",
+          "metric": "热销1500件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FwQVb6gwigtDX5Xvq5PUoaAfbtd-bXG76geHv3v7jdnmUWb"
+        },
+        {
+          "rank": 20,
+          "title": "任选5件！高洁丝卫生巾全周期随心配 原价¥38.8 券后¥38.8",
+          "metric": "热销800件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F3WkdDg4uAtYeGxaZrot0KeS9tJ-RgG3Qn8cVZgZ5rvBF6O"
+        },
+        {
+          "rank": 21,
+          "title": "华强北2026新款无线蓝牙耳机高音质 原价¥1059.9 券后¥59.9",
+          "metric": "热销2000件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FqMV9yxyT2t4OKxpKRkigZvTWt0-88DbxaKC5Gq03R4VuAb"
+        },
+        {
+          "rank": 22,
+          "title": "2026潮牌加绒连帽卫衣男女宽松百搭 原价¥149.9 券后¥49.9",
+          "metric": "热销800件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FRrG5QqxuZtjJbk6V09tr95TMt6-XqGwrmpu3YMDnBYbfw9"
+        },
+        {
+          "rank": 23,
+          "title": "2026新款蓝牙耳机安卓学生通用 原价¥229.9 券后¥29.9",
+          "metric": "热销2000件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FrD8Db3dcOtVe33MxYYc67YcqtZ-rXbmoxZHbobnnYzrSk9"
+        },
+        {
+          "rank": 24,
+          "title": "直播到手2亓！漫花抽纸1大包400张 原价¥2.01 券后¥2.01",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F2v2vqkkTotgV8JPO70UaxRIDtD-7no8vaXHYmex7GV5CV7"
+        },
+        {
+          "rank": 25,
+          "title": "华强北琉璃无线蓝牙音箱卡哈2026新款 原价¥1029.9 券后¥29.9",
+          "metric": "月销2500件",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FVv9z77AH6tw5kkP8JAH203ivtV-6RmxkGoI6k5OepRRIKK"
+        },
+        {
+          "rank": 26,
+          "title": "联名款瑞幸.速溶美式生椰拿铁咖啡32杯 原价¥69 券后¥69",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FbXdj6yweHgtoRkVrbVXhyRAHQtR-36ON23KC0ayGe2YJtd"
+        },
+        {
+          "rank": 27,
+          "title": "亚菲儿栀子花茶女士香水100ml 原价¥149 券后¥49",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FZwVNPxgF6tPD359aQxTBxdhVtz-djGP3KNH0w5GyzgjcWe"
+        },
+        {
+          "rank": 28,
+          "title": "宁夏塞北牧乡纯牛奶4.0蛋白200mlx10盒 原价¥45.9 券后¥19.9",
+          "metric": "热销800件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FnBbWr4pHMt3jd8zYyoUkZ4S0tP-zD03ZyKIB4MYY5PXsz"
+        },
+        {
+          "rank": 29,
+          "title": "国货之光！好丽友薯片任选！ 原价¥84.9 券后¥26.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FWqoKkpNOIot2BX4oP8MTaYVcQta-9za58Xoh58PBnG7VfXk"
+        },
+        {
+          "rank": 30,
+          "title": "格力高百醇百奇多口味组合9件 原价¥172 券后¥34",
+          "metric": "热销800件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F2gznMe0fotgVzX4vRRHax9hDt4-y3qRXMKs6x7ZXWADTyb"
+        },
+        {
+          "rank": 31,
+          "title": "Caria Knar高档天丝纯色女士内裤 原价¥29.9 券后¥29.9",
+          "metric": "热销400件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F2kek0wocotgV5zVnAASaxkhDtD-xny6BP3H6jkvdaBGFJY"
+        },
+        {
+          "rank": 32,
+          "title": "【任选6件】淘淘氧棉消毒级卫生巾 原价¥54 券后¥40",
+          "metric": "热销400件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fa6r74bqUotMJ2Z2nXNUQwotjtP-88DbxaKC0vD9Bx60CO"
+        },
+        {
+          "rank": 33,
+          "title": "【任选7件】鲨鱼菲特鸡肉零食代餐合集 原价¥55.9 券后¥15.9",
+          "metric": "热销400件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FBOKB59ju6t857BGjJPHpROsrte-oKWOXNncB9ZxRWqpT4"
+        },
+        {
+          "rank": 34,
+          "title": "大水史.低！超市均价都在10快的！ 原价¥99.9 券后¥19.9",
+          "metric": "热销800件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F9zBmWmYeuBtODG2VWWjS2bJsQtW-ANgJ0akHD7780XJPtDM"
+        },
+        {
           "rank": 35,
-          "title": "大水！好丽友零食大礼包！ 原价¥84.9 券后¥26.9",
-          "metric": "热销2500件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FZyNPVQ6c6tPD3gKpQXUBxOUVtz-9za58Xoh58PBnG7VfXk"
+          "title": "胖东来严选放心囤！皇宇去油王250ml 原价¥22.9 券后¥9.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FkY6MddncYtaYOzZNQdSG9YhPtJ-5n4WgaoH60qvjyXZFo"
         },
         {
           "rank": 36,
-          "title": "达美乐 超值双比萨5选2套餐 原价¥45.66 券后¥45.66",
-          "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F2m8W9DyUotgVpJGM25TaqntDt4-GKGOWR8cqYaXKyyoTnn"
+          "title": "她研社高端系列均衡力拍5包 原价¥39.9 券后¥39.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F06eQpM6c7t8bYp7rbZt02PS2t4-pBx2XAdIRbeJ0vmAijA"
         },
         {
           "rank": 37,
-          "title": "80g到货！到手27杯极限56~吾岛低温酸奶任选 原价¥276 券后¥69",
-          "metric": "热销2000件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F94rOZ7aCBtOD9BWQndf2pPcQtW-POG60mWHKdB2vMjahb"
+          "title": "得力护眼学生用纸a4打印复印纸500张/包 原价¥21.9 券后¥15.9",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FPZKYwbyF3t6aRDZpDATvmzTPt6-36ON23KCX9yyRX5QIO"
         },
         {
           "rank": 38,
-          "title": "绵羊油轻盈娇嫩润肤乳补水保湿滋润嫩肤清爽 原价¥39.9 券后¥16.9",
-          "metric": "热销400件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FakP29ovfotMJ2yX9YaFQwkhjty-4V2A3ZgI9aYbo8gqspp"
+          "title": "良品铺子29元任选12件零食组合 原价¥29 券后¥29",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FpPZRQe3fxt6pXb4aYqfeAofptW-D3G9b6As6RWxNdPdh6q"
         },
         {
           "rank": 39,
-          "title": "秋冬滑雪骑车保暖手套 原价¥21.2 券后¥11.2",
-          "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FaR3KQ2GXUotMJ0KNqORhQADTjtP-MPGaznpUA4Zw2BAKcB"
+          "title": "【连续包季】腾讯视频VIP会员季卡 原价¥45 券后¥45",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FBApJmBX0U6t857VyM3PFpBJIrte-BAvQrapUr6wRZ2rDC2"
         },
         {
           "rank": 40,
-          "title": "新增值钱货！天冷少不了吃火锅！ 原价¥198 券后¥99",
-          "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F2Vn5JqwUotgV5BdRJKSa3aUDt4-88DbxaKC0XQgN6APCq9"
+          "title": "【任选5件】高洁丝海岛棉阳光烘烘夜安裤 原价¥55 券后¥39",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FRMgdNR5fZtjJbBmMVBcrRxHMt5-aRG5QXwIYPkYK6b5INQ"
         },
         {
           "rank": 41,
-          "title": "拍5件爷爷的农场婴零食任选 原价¥149.5 券后¥93.5",
+          "title": "【富昌】黄芪片1袋100g 原价¥9.9 券后¥6.9",
           "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F9aGoZReFBtOD5mXwqXc2bdIQt6-7no8vaXHwAqK7OdgUVQ"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FMrDo4oBuKtXejV9BPNfV84CQtA-4V2A3ZgI9YQXjQQJup2"
         },
         {
           "rank": 42,
-          "title": "新百伦领跑2026厚底增高老爹鞋男 原价¥101 券后¥47",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F37j3GqXhAtYejxmobwc0W6C9tJ-NOGKQmNHzbqxAMVzUp2"
+          "title": "【天降1】漫花抽纸/手帕纸/挂抽/乳霜纸任选 原价¥5.04 券后¥5.04",
+          "metric": "月销10000件",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FKRPAzJdt3toVrWnAaQHmVgSJtW-NOGKQmNHzbNPoZx8upK"
         },
         {
           "rank": 43,
-          "title": "aesiley三合一温和深层黑茶卸妆油 原价¥129.9 券后¥39.9",
-          "metric": "月销2000件",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fr49KP4VUOtVe35J5QyT67mUqtZ-9za58Xoh5XoNP7PDSXQ"
+          "title": "冬至提前囤起来！思念全品类水饺任选10 原价¥139 券后¥59",
+          "metric": "热销100件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FgjdvAMaC3t2ODQ2jjyCoQZSatr-oKWOXNncBa2XoAMptJn"
         },
         {
           "rank": 44,
-          "title": "任选5件！圣农炸鸡到手zui多10袋 原价¥129.9 券后¥79.9",
+          "title": "世界经典文学名著中小学生必读课外书 原价¥14.9 券后¥4.9",
           "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fkge4NAOHYtaYOjDevAsG9gTPt5-J5Gmbn7ua9gybGWYfv2"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FVrOdyBkni6tw5Pe24O5S20oTvtV-k3edXK7sRGBp2JKJfk2"
         },
         {
           "rank": 45,
-          "title": "16个规格可选！转化超高花王乐而雅任选 原价¥92.8 券后¥39.8",
+          "title": "薇诺娜宝贝舒润霜50g秋冬 原价¥88 券后¥39",
           "metric": "热销800件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F6JDJAvnu8tGR8Q0ngMcwMWcot8-qk84YW9SnNkOY9gpt7"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FWrBK424sot2BXYzb4pUakyuQtW-XqGwrmpu0xyR2oaniw3"
         },
         {
           "rank": 46,
-          "title": "VIPABC！微醺持色双头唇釉 原价¥139.9 券后¥29.9",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F362aY5mZUAtYeGw2k6KH0dPI9tJ-XqGwrmpu374zVKVAFm"
+          "title": "2026新款旗舰手机支架升级版 原价¥14.9 券后¥4.9",
+          "metric": "月销2000件",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F0vR69bvYu7t8bYYYYdvf0VAu2t6-pBx2XAdI2w66kvjGUqn"
         },
         {
           "rank": 47,
-          "title": "超划算3袋！彬盛达火锅宽粉川粉240gX3 原价¥9.9 券后¥8.9",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FJ3v4VGGcRtqrAoy5OytXo3tvta-v6PKX7dC8RnqPjRDH4"
+          "title": "喜美诺插座面板多孔排插1.2米 原价¥29.9 券后¥11.9",
+          "metric": "热销400件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FXkYdP2psGtXa2JNnPKtVD7cBtg-xny6BP3H6RAY6rnBFJo"
         },
         {
           "rank": 48,
-          "title": "3支！法国NUJET雪融香氛精华护手霜 原价¥19.9 券后¥7.9",
-          "metric": "热销1500件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FzYpDRoQSetaV4yJkqmiv8zFdt4-nJAVXpdHxVo0xAeBTzb"
+          "title": "高洁丝全周期日夜卫生巾 原价¥38.81 券后¥38.81",
+          "metric": "月销9.0万件",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fy3exoPrvSRt2KBYPZQMTodbivtA-D3G9b6AsPKnx237zhP"
         },
         {
           "rank": 49,
-          "title": "奥利奥夹心饼干任选7件超值组合 原价¥39.9 券后¥29.9",
-          "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FmJwQRXpIktJ7x4QBe7UzjzHot3-v6PKX7dCB6qGZR3dUOR"
+          "title": "超多零食可自选！29元任选12件良品铺子 原价¥201 券后¥29",
+          "metric": "热销1000件(近2小时)",
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FOdkdA8Muzt6nWWyxXWiNgOFMtJ-nJAVXpdHxvVX6mV5uzg"
         },
         {
           "rank": 50,
-          "title": "腾讯视频SVIP月卡｜连续包月1个月 原价¥35 券后¥35",
+          "title": "【大促价】冷酸灵抗敏感全家福套装 原价¥49.9 券后¥28.9",
           "metric": "热销100件(近2小时)",
-          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2F79W0myoC4t53Bj387bFnkOFMtV-GKGOWR8cqbw7B7y3FnX"
+          "url": "https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2Fyzp8pRgCRt2KMMjOR8FodOTvtY-xny6BP3HMZv7Ggjt0"
         }
       ]
     },
@@ -2993,303 +2981,303 @@
       "items": [
         {
           "rank": 1,
-          "title": "【全新升级】不锈钢去黄剂专研不锈钢表面烧黄氧化变色轻松去黄Z 到手价¥9.90",
+          "title": "秋冬新款复古三角兜盖加绒牛仔裤大码高腰宽松显瘦百搭弯刀裤女 到手价¥118.00",
           "metric": "月销1k+",
           "url": "https://tophub.today/n/ARe1j4qo7n"
         },
         {
           "rank": 2,
-          "title": "秋冬新款复古三角兜盖加绒牛仔裤大码高腰宽松显瘦百搭弯刀裤女 到手价¥118.00",
+          "title": "[破价机制}土鸡精 提鲜炒菜煲汤调馅一勺搞定 CL 到手价¥4.99",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27177150374502"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26924792172549"
         },
         {
           "rank": 3,
-          "title": "【消毒级蚕丝裤】羽音艾草抑菌净味透气轻薄女生生理期大码安睡裤 到手价¥29.90",
+          "title": "雅鹿男士保暖内衣背心磨绒无痕打底衫圆领大码秋冬季内穿加绒马甲 到手价¥19.90",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26158227893319"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26830051508555"
         },
         {
           "rank": 4,
-          "title": "ZEMKON德国珍贡电热水瓶热水壶体式节能烧水壶家用耐用款饮水机 到手价¥99.00",
+          "title": "【杠铁侠】汽车多功能泡沫清洁剂内饰皮面清洁座椅清洁去污免水洗 到手价¥9.90",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25523948679590"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24719250685175"
         },
         {
           "rank": 5,
-          "title": "暖气罩立式暖气罩竖款暖气罩新款通用暖气罩盖巾 到手价¥8.80",
+          "title": "【博雅宠粉】KISSMWAH烟酰胺净澈洁肤皂 到手价¥4.99",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F23023289054240"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24962471213950"
         },
         {
           "rank": 6,
-          "title": "26年新米内蒙古敖汉小米5斤新鲜农家现磨现发小米油优质杂粮粥 到手价¥26.31",
+          "title": "佳思恩壁挂厨房湿巾一次性加厚加大去油去污清洁TY 到手价¥19.90",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26893564664758"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24284505115318"
         },
         {
           "rank": 7,
-          "title": "【发三瓶】俄式酸乳黄瓜每瓶330克固形物≥55%春节必备js 到手价¥16.90",
+          "title": "2026新货正宗贵州干辣椒香味浓郁不辣微辣中辣特辣产地直发 到手价¥24.80",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25939164326382"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24591830442994"
         },
         {
           "rank": 8,
-          "title": "MS【9.9到手30个】东北粘豆包老式粘豆包芸豆 到手价¥9.90",
+          "title": "【静雯家】一件过冬500克加绒加厚锁温保暖半高领冬季厚款打底衫 到手价¥28.80",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27082230285244"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27075397100421"
         },
         {
           "rank": 9,
-          "title": "Jeep吉普棉服加绒加厚防风防水保暖夹克多口袋秋冬大码工装男外套 到手价¥129.00",
+          "title": "2026冬季新款休闲百搭圆领羽绒棉服马甲女时尚宽松韩版保暖外套 到手价¥89.90",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25546447072596"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27128041699556"
         },
         {
           "rank": 10,
-          "title": "轻松佳焙丨榛果核桃法式拿破仑原味巧克力味醇香双坚果千层酥 到手价¥29.90",
+          "title": "【答菲】擦鞋湿巾小白鞋清洗剂免洗清洁洗鞋专用球鞋皮鞋去污t 到手价¥9.90",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26803028492536"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24181639671836"
         },
         {
           "rank": 11,
-          "title": "特价驼纤绒被子冬被加厚保暖冬天棉被学生宿舍单双人春秋被子被芯 到手价¥35.00",
+          "title": "皮尔卡丹【防静电·真绵羊毛】轻奢男士精纺纯色针织衫大码打底 到手价¥198.00",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26127387947402"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27051619439665"
         },
         {
           "rank": 12,
-          "title": "果冻玻璃感~按压式固体口红清透水光镜面素颜显白纯欲有色润唇膏 到手价¥5.80",
+          "title": "金属360度旋转桌面手机支架懒人折叠平板通用加重架学习追剧直播 到手价¥9.90",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24107675623536"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27208014133460"
         },
         {
           "rank": 13,
-          "title": "真萃山羊奶鱼子多肽睡眠面膜-ZB3 到手价¥39.90",
+          "title": "贵州苦荞面，拌面，凉面煮面劲道营养早餐，做法简单好吃 到手价¥19.90",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26527781243709"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26180838296591"
         },
         {
           "rank": 14,
-          "title": "抢！【9.9元12包】马桶自动清洁厕棒厕所除臭去异味除垢蓝泡泡 到手价¥9.90",
+          "title": "秋季新款V领洋气减龄长袖针织衫女大码宽松显瘦百搭时尚打底上衣 到手价¥55.90",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27098327088359"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27065675957828"
         },
         {
           "rank": 15,
-          "title": "【到手2瓶】不锈钢去黄剂表面烧黄氧化变色去垢家用清洁剂YB 到手价¥6.99",
+          "title": "四川春见耙耙柑新鲜水果橘子送礼孕妇水果柑橘新鲜桔子粑粑柑甜 到手价¥19.90",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27129158860766"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25935843601046"
         },
         {
           "rank": 16,
-          "title": "沐凡希女士打底裤防走光假两件裙裤瑜伽抽绳多口袋运动跑步紧身 到手价¥29.90",
-          "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26095880498742"
-        },
-        {
-          "rank": 17,
-          "title": "左轮砸响炮砸炮枪砸响枪子炮枪火柴枪怀旧玩具火石不可发射 到手价¥14.20",
-          "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27123759897168"
-        },
-        {
-          "rank": 18,
-          "title": "（买5捆送5捆）500只小号白色袋早餐袋方便袋桌面垃圾袋20*30w 到手价¥5.99",
-          "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24191004982381"
-        },
-        {
-          "rank": 19,
           "title": "抢！【12.8！到手3支】厂家直发再生硅牙膏清洁护理口腔水润 到手价¥7.80",
           "metric": "月销1k+",
           "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27136285584565"
         },
         {
-          "rank": 20,
-          "title": "【老牌国货3罐】怀旧雪花膏保湿肌肤温和配方保湿护手霜身体乳 到手价¥9.99",
+          "rank": 17,
+          "title": "【10支】家用植绒裤架防滑无痕裤子架多功能收纳裤架 到手价¥9.99",
           "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25455830888324"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25337218147462"
+        },
+        {
+          "rank": 18,
+          "title": "【拍一发五】Whsa多肽虫草抗皱赋活眼霜 LQTT 到手价¥9.90",
+          "metric": "月销1k+",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24266239558427"
+        },
+        {
+          "rank": 19,
+          "title": "唐家三少原切风干鸡胸肉干香辣五香解馋磨牙耐嚼干香xk 到手价¥29.90",
+          "metric": "月销1k+",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24207311274356"
+        },
+        {
+          "rank": 20,
+          "title": "银色镰刀鼻影刷修容刷软毛便携斜头鼻翼晕染刷初学者斜角鼻影 到手价¥5.86",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24176106000181"
         },
         {
           "rank": 21,
-          "title": "加长加厚羊毛绑带护膝保暖防寒男女士秋冬季老人护腿骑车膝盖 到手价¥68.00",
-          "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25052228860133"
+          "title": "罗莎伯爵-精选-5903-进口速干油墨CS笔头中性笔（款式不选） 到手价¥19.90",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25958941837007"
         },
         {
           "rank": 22,
-          "title": "开学必备学生宿舍单人牛奶绒双面床盖沙发垫加绒防滑保暖可机洗 到手价¥29.99",
-          "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26792489330368"
+          "title": "UBUB植萃净澈洁颜油温和清爽不刺激水感卸妆油深层清洁眼唇脸gx 到手价¥12.90",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25191136316677"
         },
         {
           "rank": 23,
-          "title": "奶牛手柄碗高颜值碗个人专用创意卡通碗网红可爱碗餐具组合 到手价¥9.99",
-          "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27137842729091"
+          "title": "2026年新米五常优质大米现磨现发10斤装 到手价¥59.90",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F20153324433546"
         },
         {
           "rank": 24,
-          "title": "【德国精工】6层刀片手动剃须刀刮胡子通用7层套装新手除毛刮脸刀 到手价¥9.90",
-          "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25700794439227"
+          "title": "【美修全绿】AOJN大金币粉饼柔焦定妆粉防水控油蜜粉散粉遮瑕细腻 到手价¥19.99",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24155094089601"
         },
         {
           "rank": 25,
-          "title": "围裙上班打工女长袖纯棉围裙上档次年轻漂亮厨房工作服干活防脏衣 到手价¥10.99",
-          "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24324848776354"
+          "title": "秋冬款手工纸糊棉衣现代男妇手工衣裙全套纸衣纸清明节寒衣节 到手价¥7.99",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25221949533974"
         },
         {
           "rank": 26,
-          "title": "穿戴式蒸汽热敷暖足宝自发热暖脚套草本足底暖足贴一次性暖贴BD 到手价¥15.90",
-          "metric": "月销1k+",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27144479329053"
+          "title": "原创甜物集贴纸书ins风高颜值可爱少女学生党手账装饰diy素材拼贴 到手价¥6.90",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26881650176343"
         },
         {
           "rank": 27,
-          "title": "沫檬杀虫喷射剂家用蟑螂药一窝端呋虫胺杀虫强力灭杀小飞虫神器5 到手价¥39.80",
+          "title": "Z【破价机制】两瓶佐味纪松露头道鲜代替生抽味极鲜支持试吃一瓶 到手价¥9.90",
           "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26206391411544"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24570508876952"
         },
         {
           "rank": 28,
-          "title": "渗透型瓷砖空鼓胶强力粘合注射地砖墙砖起翘瓷砖胶美缝填缝 到手价¥9.90",
+          "title": "【工厂直发】朝阳县六家子 凌河宝山手工粉条（无胶）【JC】 到手价¥21.90",
           "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27057480588107"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25062280582861"
         },
         {
           "rank": 29,
-          "title": "新款羽绒服防脏袖套防污短款套袖韩版秋冬季蕾丝耐脏工作袖头护袖 到手价¥4.99",
+          "title": "HS【17.9抢2斤】清水即食水产开袋即食鹿茸菇清水 到手价¥17.90",
           "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25339245847384"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27235654139979"
         },
         {
           "rank": 30,
-          "title": "12.8【大容量500ML】乌斯曼草侧柏叶洗发皂液保湿改善干枯发质 到手价¥12.80",
-          "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27185189781662"
-        },
-        {
-          "rank": 31,
-          "title": "【2个9.9】ROOBOO黑芯气垫粉扑干湿两用超软服帖细腻不卡粉粉扑 到手价¥9.90",
-          "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F21913073341608"
-        },
-        {
-          "rank": 32,
-          "title": "稷山麻花香脆可口美味纯手工现炸糕点小吃零食【jy】 到手价¥13.90",
-          "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25647070366384"
-        },
-        {
-          "rank": 33,
-          "title": "日历2027年一天一页手撕挂墙挂历加大加厚彩色老黄历挂历大号 到手价¥8.88",
-          "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F23106369933981"
-        },
-        {
-          "rank": 34,
-          "title": "【普通食品】明星推荐】Vyxen青香蕉饮果蔬膳食纤维益生元益生菌 到手价¥39.90",
-          "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26809858834498"
-        },
-        {
-          "rank": 35,
-          "title": "GS【9.9抢20包】藜麦方便面非油炸面饼多样做法劲道方便面炒面 到手价¥9.90",
-          "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24149600632030"
-        },
-        {
-          "rank": 36,
-          "title": "【59.9到手5斤】原味牛头肉带皮牛头肉黄牛八分熟牛头肉 到手价¥59.90",
-          "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27237738794916"
-        },
-        {
-          "rank": 37,
-          "title": "LY【到手5支】山羊奶玻尿酸氨基酸白凡士林嫩滑香氛护手霜Y 到手价¥5.99",
-          "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F23850704417548"
-        },
-        {
-          "rank": 38,
-          "title": "欧凯斯免撕抽绳垃圾袋卡皮巴拉手提式塑料袋卡通可爱宿舍家用水豚 到手价¥5.99",
-          "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26358624089544"
-        },
-        {
-          "rank": 39,
           "title": "4斤新疆棉花被纯棉花长绒棉被子冬被加厚保暖全棉被芯垫被床褥子 到手价¥96.00",
           "metric": "销量999件",
           "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27163272290723"
         },
         {
-          "rank": 40,
-          "title": "四川爱媛38果冻橙橘子酸甜多汁现摘现发 到手价¥18.90",
+          "rank": 31,
+          "title": "[粉丝福利]沪美黄金滢润眼膜贴保湿紧致眼部60贴/盒 到手价¥9.99",
           "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27174972133262"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F20003984095380"
         },
         {
-          "rank": 41,
-          "title": "【专属福利】【拍50送50】朵悠免撕抽绳大卷垃圾袋jy 到手价¥9.99",
+          "rank": 32,
+          "title": "御品一园正宗广西沃柑新鲜现摘当季水果皮薄多汁香甜可口当季整箱 到手价¥9.90",
           "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F22384270273756"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27223071972493"
         },
         {
-          "rank": 42,
-          "title": "【秋日焕新】13天五香活珠子香辣钢化蛋10/20/30/40枚 到手价¥14.90",
+          "rank": 33,
+          "title": "桂枝防风贴草本肩颈热敷生姜贴富贵包贴艾灸暖颈贴 到手价¥29.90",
           "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25488783143330"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26711718546848"
         },
         {
-          "rank": 43,
-          "title": "【2支19.9】锁色丝绒唇釉显白不易掉灰粉豆沙唇泥日常新手推荐 到手价¥19.90",
+          "rank": 34,
+          "title": "五稻田东北大米珍珠圆粒10斤工厂现磨现发非真空 到手价¥27.80",
           "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25148751112178"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F22900070985140"
         },
         {
-          "rank": 44,
+          "rank": 35,
+          "title": "复古掌中宝福袋挂绳毛绒注水热水袋便携小号随身暖手迷你暖水袋 到手价¥12.80",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27125552777879"
+        },
+        {
+          "rank": 36,
+          "title": "【工厂直发】复古风理发器多功能家用剃须刀美发神器 到手价¥9.90",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25945460889265"
+        },
+        {
+          "rank": 37,
+          "title": "奇靓冷水快洗爆炸盐炫彩净白专为快洗而设计 到手价¥19.99",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24656677052913"
+        },
+        {
+          "rank": 38,
           "title": "【爆款福利】儿童棉卫衣春秋季新款男童女童中大童圆领外穿长袖26 到手价¥9.90",
           "metric": "销量999件",
           "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26878059179204"
         },
         {
-          "rank": 45,
-          "title": "新生儿保暖加绒套装男女宝宝秋冬分体内衣婴幼儿加厚无骨长袖睡衣 到手价¥37.80",
+          "rank": 39,
+          "title": "芭蕾美学 软乎乎莫代尔纯欲风性感吊带睡裙女夏季修身显瘦可外穿 到手价¥69.90",
           "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F21180680810895"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26962402981425"
         },
         {
-          "rank": 46,
-          "title": "【口腔护理专家】黑松露金银花灵芝牙膏 到手价¥59.90",
+          "rank": 40,
+          "title": "真萃四季水嫩紧致保湿羊奶霜-ZB6 到手价¥158.00",
           "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27140007034438"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25151420638709"
         },
         {
-          "rank": 47,
-          "title": "毛哆萌全价猫粮鲜肉配方高营养高蛋白易消化成猫幼猫通用 到手价¥23.80",
-          "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27167162621012"
-        },
-        {
-          "rank": 48,
+          "rank": 41,
           "title": "抢！11.8元2瓶 真菌王，草本萃取温和护理 到手价¥11.80",
           "metric": "销量999件",
           "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27220053051411"
         },
         {
-          "rank": 49,
+          "rank": 42,
+          "title": "【新疆包邮】6瓶油污净泡沫清洁重油污喷雾厨房油烟污渍去重油 到手价¥9.99",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26966256054175"
+        },
+        {
+          "rank": 43,
           "title": "优洁雅管道疏通剂强力溶解厨房管道油污粉马桶堵塞地漏除臭去飞虫 到手价¥19.90",
           "metric": "销量999件",
           "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24925173759622"
         },
         {
-          "rank": 50,
-          "title": "全身镜家用宿舍壁挂落地镜卧室少女简约穿衣镜服装店试衣全身镜子 到手价¥29.90",
+          "rank": 44,
+          "title": "【蕉树】格雷系日晒新疆棉提花中高腰棉花32A抗菌平角女士内裤K80 到手价¥39.90",
           "metric": "销量999件",
-          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F23860760241317"
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25870591705658"
+        },
+        {
+          "rank": 45,
+          "title": "2025新款定期存折存单收纳本多功能银行卡票据存单夹收纳册大容量 到手价¥8.80",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F25117611734642"
+        },
+        {
+          "rank": 46,
+          "title": "【工厂直营】糖城糖低聚果糖95液【普通食品】 到手价¥36.90",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F23258228855546"
+        },
+        {
+          "rank": 47,
+          "title": "【主播推荐】内蒙古丰镇特产 软面饼 早餐饼 胡麻油 120克/枚 月 到手价¥29.90",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F24390514804460"
+        },
+        {
+          "rank": 48,
+          "title": "2026古魅系列宝贝绒床盖水洗三件套 到手价¥159.99",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F27099230175204"
+        },
+        {
+          "rank": 49,
+          "title": "【瓶盖专属】朝阳市六家子粉条5斤装宽粉细粉可选手工粉条 到手价¥22.90",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F26951597019506"
+        },
+        {
+          "rank": 50,
+          "title": "19.9元到手80根-三只松鼠深海鳕鱼肠营养儿童零食-LYT 到手价¥19.90",
+          "metric": "销量999件",
+          "url": "https://tophub.today/link?domain=kuaishou.com&url=https%3A%2F%2Fremai.today%2Flink%2F5%2F20846999153772"
         }
       ]
     },
