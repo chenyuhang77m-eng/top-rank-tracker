@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T10:32:23+08:00",
-  "totalDays": 180,
+  "updatedAt": "2026-12-12T24:10:48+08:00",
+  "totalDays": 181,
   "dates": [
     "2026-05-12",
     "2026-05-13",
@@ -181,7 +181,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "files": [
     {
@@ -1083,6 +1084,11 @@
       "date": "2026-12-11",
       "path": "data/2026-12-11.json",
       "rawUrl": "https://raw.githubusercontent.com/chenyuhang77m-eng/top-rank-tracker/main/data/2026-12-11.json"
+    },
+    {
+      "date": "2026-12-12",
+      "path": "data/2026-12-12.json",
+      "rawUrl": "https://raw.githubusercontent.com/chenyuhang77m-eng/top-rank-tracker/main/data/2026-12-12.json"
     }
   ]
 }
