@@ -1,21 +1,36 @@
 {
-  "date": "2026-12-18",
-  "capturedAt": "2026-12-18T14:21:10+08:00",
+  "date": "2026-12-19",
+  "capturedAt": "2026-12-19T13:59:20+08:00",
   "sourceData": "data/latest.json",
   "model": "ep-20260519102839-pwzss",
-  "generatedAt": "2026-12-18T06:26:41.446Z",
+  "generatedAt": "2026-12-19T06:04:33.097Z",
   "wordCloudSource": "llm",
   "wordClouds": {
     "topic": [
       {
-        "word": "猫眼美甲",
+        "word": "尊界",
         "weight": 98,
         "type": "topic",
         "sources": [
           {
             "sourceName": "抖音",
             "listName": "热点榜",
-            "title": "冬日淡色猫眼美甲太温柔"
+            "title": "“尊界V800事件”调查结果发布"
+          },
+          {
+            "sourceName": "百度",
+            "listName": "实时热点",
+            "title": "“尊界V800事件”调查结果发布"
+          },
+          {
+            "sourceName": "百度",
+            "listName": "实时热点",
+            "title": "江淮：召回25321辆尊界汽车"
+          },
+          {
+            "sourceName": "百度",
+            "listName": "实时热点",
+            "title": "尊界汽车发布召回补偿方案"
           }
         ]
       },
@@ -27,605 +42,506 @@
           {
             "sourceName": "抖音",
             "listName": "热点榜",
-            "title": "明天考研"
-          }
-        ]
-      },
-      {
-        "word": "复联",
-        "weight": 93,
-        "type": "topic",
-        "sources": [
-          {
-            "sourceName": "抖音",
-            "listName": "热点榜",
-            "title": "挑战把自己p入复联5不被发现"
+            "title": "2027考研开考"
           },
           {
             "sourceName": "抖音",
             "listName": "热点榜",
-            "title": "复联5蚁人给女儿打电话看哭了"
+            "title": "一人留一句考研祝福"
           },
           {
             "sourceName": "夸克",
             "listName": "热搜榜",
-            "title": "《复联5》超100万人退票"
+            "title": "考研名师汤家凤怒斥少儿读物丑化岳飞"
           }
         ]
       },
       {
-        "word": "羊年春晚",
+        "word": "刘德华",
         "weight": 92,
         "type": "topic",
         "sources": [
           {
-            "sourceName": "抖音",
-            "listName": "热点榜",
-            "title": "羊年春晚吉祥物官宣"
+            "sourceName": "百度",
+            "listName": "实时热点",
+            "title": "刘德华结婚日期公开"
           },
           {
-            "sourceName": "360搜索",
-            "listName": "实时热点榜单",
-            "title": "羊年春晚吉祥物官宣"
+            "sourceName": "百度",
+            "listName": "实时热点",
+            "title": "刘德华首次公开油画版结婚照"
+          },
+          {
+            "sourceName": "百度",
+            "listName": "实时热点",
+            "title": "65岁刘德华再现滑跪名场面"
+          },
+          {
+            "sourceName": "微博",
+            "listName": "热搜榜",
+            "title": "刘德华公开结婚日期"
+          }
+        ]
+      },
+      {
+        "word": "江淮汽车",
+        "weight": 90,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "百度",
+            "listName": "实时热点",
+            "title": "江淮汽车交了200亿“学费”"
+          },
+          {
+            "sourceName": "百度",
+            "listName": "实时热点",
+            "title": "江淮汽车道歉"
+          },
+          {
+            "sourceName": "夸克",
+            "listName": "热搜榜",
+            "title": "1块刹车踏板江淮汽车交了200亿学费"
+          },
+          {
+            "sourceName": "夸克",
+            "listName": "热搜榜",
+            "title": "江淮汽车道歉"
+          }
+        ]
+      },
+      {
+        "word": "肖秀荣",
+        "weight": 88,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "微博",
+            "listName": "热搜榜",
+            "title": "肖秀荣"
+          }
+        ]
+      },
+      {
+        "word": "试管婴儿",
+        "weight": 85,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "夸克",
+            "listName": "热搜榜",
+            "title": "男子订婚后因是试管婴儿被退婚"
+          },
+          {
+            "sourceName": "微博",
+            "listName": "热搜榜",
+            "title": "世界第一例试管婴儿怎么样了"
           }
         ]
       },
       {
         "word": "跨年穿搭",
-        "weight": 90,
+        "weight": 82,
         "type": "topic",
         "sources": [
           {
             "sourceName": "抖音",
             "listName": "热点榜",
-            "title": "展示我的跨年穿搭"
+            "title": "小个子的跨年穿搭"
           }
         ]
       },
       {
-        "word": "泼咖啡",
-        "weight": 89,
-        "type": "topic",
-        "sources": [
-          {
-            "sourceName": "百度",
-            "listName": "实时热点",
-            "title": "高校女生向服务员泼咖啡 店长回应"
-          },
-          {
-            "sourceName": "百度",
-            "listName": "实时热点",
-            "title": "西南交大通报学生向店员泼咖啡"
-          },
-          {
-            "sourceName": "夸克",
-            "listName": "热搜榜",
-            "title": "西南交大通报女生向店员泼咖啡"
-          },
-          {
-            "sourceName": "夸克",
-            "listName": "热搜榜",
-            "title": "西南交大一女生向服务员泼咖啡"
-          }
-        ]
-      },
-      {
-        "word": "账户限制",
-        "weight": 88,
+        "word": "羽毛球",
+        "weight": 80,
         "type": "topic",
         "sources": [
           {
             "sourceName": "抖音",
             "listName": "热点榜",
-            "title": "苹果收紧Apple账户限制"
-          },
-          {
-            "sourceName": "360搜索",
-            "listName": "实时热点榜单",
-            "title": "苹果收紧Apple账户限制"
+            "title": "王小羽vs羽毛球机器人"
           }
         ]
       },
       {
-        "word": "春晚吉祥物",
-        "weight": 87,
-        "type": "topic",
-        "sources": [
-          {
-            "sourceName": "抖音",
-            "listName": "热点榜",
-            "title": "羊年春晚吉祥物官宣"
-          },
-          {
-            "sourceName": "360搜索",
-            "listName": "实时热点榜单",
-            "title": "羊年春晚吉祥物官宣"
-          }
-        ]
-      },
-      {
-        "word": "染发烫发",
-        "weight": 86,
+        "word": "乐高玩家",
+        "weight": 78,
         "type": "topic",
         "sources": [
           {
             "sourceName": "微博",
             "listName": "热搜榜",
-            "title": "女子4次怀孕4次胎停竟因染发烫发"
+            "title": "原来你也是乐高玩家"
           }
         ]
       },
       {
-        "word": "胎停",
-        "weight": 85,
+        "word": "蔚来",
+        "weight": 75,
         "type": "topic",
         "sources": [
           {
             "sourceName": "微博",
             "listName": "热搜榜",
-            "title": "女子4次怀孕4次胎停竟因染发烫发"
+            "title": "蔚来全新ET5T一个字夯"
+          }
+        ]
+      },
+      {
+        "word": "少儿读物",
+        "weight": 68,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "夸克",
+            "listName": "热搜榜",
+            "title": "考研名师汤家凤怒斥少儿读物丑化岳飞"
           }
         ]
       },
       {
         "word": "短剧",
-        "weight": 84,
-        "type": "topic",
-        "sources": [
-          {
-            "sourceName": "百度",
-            "listName": "实时热点",
-            "title": "父亲沉迷AI短剧 把女儿想象成心机女"
-          }
-        ]
-      },
-      {
-        "word": "充电宝",
-        "weight": 83,
-        "type": "topic",
-        "sources": [
-          {
-            "sourceName": "百度",
-            "listName": "实时热点",
-            "title": "两三百块的充电宝 暴击打工人的钱包"
-          }
-        ]
-      },
-      {
-        "word": "轴屏手机",
-        "weight": 82,
-        "type": "topic",
-        "sources": [
-          {
-            "sourceName": "百度",
-            "listName": "实时热点",
-            "title": "全球首款卷轴屏手机要来了"
-          }
-        ]
-      },
-      {
-        "word": "祛斑霜汞",
-        "weight": 80,
-        "type": "topic",
-        "sources": [
-          {
-            "sourceName": "夸克",
-            "listName": "热搜榜",
-            "title": "“祖传秘方”祛斑霜汞超标竟达4000倍"
-          }
-        ]
-      },
-      {
-        "word": "哈兜兜",
-        "weight": 78,
-        "type": "topic",
-        "sources": [
-          {
-            "sourceName": "百度",
-            "listName": "实时热点",
-            "title": "哈兜兜已投产 娃哈哈数十人冒雨讨薪"
-          },
-          {
-            "sourceName": "夸克",
-            "listName": "热搜榜",
-            "title": "哈兜兜已投产 娃哈哈数十人冒雨讨薪"
-          }
-        ]
-      },
-      {
-        "word": "非必要不出行",
-        "weight": 75,
-        "type": "topic",
-        "sources": [
-          {
-            "sourceName": "百度",
-            "listName": "实时热点",
-            "title": "交通运输部：重点地区非必要不出行"
-          }
-        ]
-      },
-      {
-        "word": "打雪仗",
-        "weight": 74,
-        "type": "topic",
-        "sources": [
-          {
-            "sourceName": "百度",
-            "listName": "实时热点",
-            "title": "徐州整条街打雪仗 网友：兵家必争之地"
-          },
-          {
-            "sourceName": "360搜索",
-            "listName": "实时热点榜单",
-            "title": "徐州整条街打雪仗"
-          }
-        ]
-      },
-      {
-        "word": "地铁故障",
-        "weight": 71,
-        "type": "topic",
-        "sources": [
-          {
-            "sourceName": "360搜索",
-            "listName": "实时热点榜单",
-            "title": "南京一地铁故障有烟雾"
-          }
-        ]
-      },
-      {
-        "word": "海南自贸港",
         "weight": 67,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "夸克",
+            "listName": "热搜榜",
+            "title": "AI短剧制作平台创始人炮轰字节"
+          }
+        ]
+      },
+      {
+        "word": "共享充电宝",
+        "weight": 65,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "夸克",
+            "listName": "热搜榜",
+            "title": "你借的共享充电宝或连3C认证都没有"
+          }
+        ]
+      },
+      {
+        "word": "泡泡玛特",
+        "weight": 62,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "360搜索",
+            "listName": "实时热点榜单",
+            "title": "泡泡玛特 星星人"
+          }
+        ]
+      },
+      {
+        "word": "耐克股价",
+        "weight": 60,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "360搜索",
+            "listName": "实时热点榜单",
+            "title": "耐克股价接近腰斩"
+          }
+        ]
+      },
+      {
+        "word": "竞业协议",
+        "weight": 55,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "360搜索",
+            "listName": "实时热点榜单",
+            "title": "保安保洁前台 竞业协议"
+          }
+        ]
+      },
+      {
+        "word": "研倒挂",
+        "weight": 53,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "夸克",
+            "listName": "热搜榜",
+            "title": "大多数985高校已本研倒挂"
+          },
+          {
+            "sourceName": "360搜索",
+            "listName": "实时热点榜单",
+            "title": "大多数985已本研倒挂"
+          }
+        ]
+      },
+      {
+        "word": "王小羽",
+        "weight": 50,
         "type": "topic",
         "sources": [
           {
             "sourceName": "抖音",
             "listName": "热点榜",
-            "title": "海南自贸港发布“成绩单”"
-          }
-        ]
-      },
-      {
-        "word": "暮光之城",
-        "weight": 62,
-        "type": "topic",
-        "sources": [
-          {
-            "sourceName": "微博",
-            "listName": "热搜榜",
-            "title": "暮光之城"
-          }
-        ]
-      },
-      {
-        "word": "武大靖",
-        "weight": 61,
-        "type": "topic",
-        "sources": [
-          {
-            "sourceName": "百度",
-            "listName": "实时热点",
-            "title": "武大靖回应“光速变老”"
-          },
-          {
-            "sourceName": "360搜索",
-            "listName": "实时热点榜单",
-            "title": "武大靖回应“光速变老”"
+            "title": "王小羽vs羽毛球机器人"
           }
         ]
       }
     ],
     "product": [
       {
-        "word": "燕麦",
+        "word": "电解质水",
         "weight": 98,
         "type": "product",
         "sources": [
           {
             "sourceName": "淘宝 ‧ 天猫",
             "listName": "热销总榜",
-            "title": "桂格食养焦香红豆轻乳燕麦片小条装"
-          }
-        ]
-      },
-      {
-        "word": "板鞋",
-        "weight": 97,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "热销总榜",
-            "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
-          },
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "热销总榜",
-            "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
+            "title": "外星人0糖0卡电解质水300mL×6瓶青柠荔枝"
           },
           {
             "sourceName": "淘宝 ‧ 天猫",
             "listName": "每日爆款清单",
-            "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
+            "title": "外星人0糖0卡电解质水300mL×6瓶青柠荔枝"
           }
         ]
       },
       {
-        "word": "雪地靴",
-        "weight": 96,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "热销总榜",
-            "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
-          },
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "热销总榜",
-            "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
-          },
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "每日爆款清单",
-            "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
-          }
-        ]
-      },
-      {
-        "word": "德训鞋",
+        "word": "羽绒服",
         "weight": 95,
         "type": "product",
         "sources": [
           {
             "sourceName": "淘宝 ‧ 天猫",
             "listName": "热销总榜",
-            "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
-          },
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "热销总榜",
-            "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
+            "title": "好卖！贝尔时尚羽绒服合集Y"
           },
           {
             "sourceName": "淘宝 ‧ 天猫",
             "listName": "每日爆款清单",
-            "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
-          }
-        ]
-      },
-      {
-        "word": "乳霜纸",
-        "weight": 93,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "热销总榜",
-            "title": "宝宝时代乳霜纸30抽*5包/提"
+            "title": "好卖！贝尔时尚羽绒服合集Y"
           },
           {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "热销总榜",
-            "title": "福佑云柔巾保湿乳霜纸"
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "THE LAUNDRESS羊绒羊毛衫洗衣液毛衣中性洗涤剂500G缩水还原围巾大衣羽绒服蓬松"
           }
         ]
       },
       {
-        "word": "番茄鸡蛋面",
-        "weight": 92,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "热销总榜",
-            "title": "比超市便宜一半！康师傅番茄鸡蛋面6桶"
-          }
-        ]
-      },
-      {
-        "word": "烤脖",
-        "weight": 91,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "热销总榜",
-            "title": "9.9亓【亲零嘴】风干烤脖12根"
-          },
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "每日爆款清单",
-            "title": "9.9亓【亲零嘴】风干烤脖12根"
-          }
-        ]
-      },
-      {
-        "word": "绳垃圾",
+        "word": "暖贴",
         "weight": 90,
         "type": "product",
         "sources": [
           {
             "sourceName": "淘宝 ‧ 天猫",
             "listName": "热销总榜",
-            "title": "暴走熊！免撕抽绳垃圾袋50只"
+            "title": "温姑娘暖贴宝宝自发热宫暖热敷贴"
+          },
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "温姑娘暖贴宝宝自发热宫暖热敷贴"
           }
         ]
       },
       {
-        "word": "直筒裤",
-        "weight": 89,
+        "word": "爆炸盐",
+        "weight": 88,
         "type": "product",
         "sources": [
           {
             "sourceName": "淘宝 ‧ 天猫",
             "listName": "热销总榜",
-            "title": "【娜扎同款】MissWiss直筒裤宽松休闲裤子"
-          },
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "热销总榜",
-            "title": "空气层加厚！MissWiss松紧腰保暖直筒裤女"
+            "title": "皇宇爆炸盐洗衣去污增白婴幼儿彩衣专用"
           },
           {
             "sourceName": "淘宝 ‧ 天猫",
             "listName": "每日爆款清单",
-            "title": "【娜扎同款】MissWiss直筒裤宽松休闲裤子"
+            "title": "皇宇爆炸盐洗衣去污增白婴幼儿彩衣专用"
           }
         ]
       },
       {
-        "word": "针织衫",
+        "word": "内衣洗衣液",
         "weight": 87,
         "type": "product",
         "sources": [
           {
             "sourceName": "淘宝 ‧ 天猫",
             "listName": "热销总榜",
-            "title": "【鸭鸭】男女同款保暖针织衫"
-          }
-        ]
-      },
-      {
-        "word": "冲锋衣",
-        "weight": 86,
-        "type": "product",
-        "sources": [
+            "title": "植护内衣洗衣液500g！"
+          },
           {
             "sourceName": "淘宝 ‧ 天猫",
-            "listName": "热销总榜",
-            "title": "一件顶三件！库克鲨鱼！三合一冲锋衣"
+            "listName": "每日爆款清单",
+            "title": "植护内衣洗衣液500g！"
           }
         ]
       },
       {
-        "word": "棉拖",
+        "word": "香氛护手霜",
         "weight": 85,
         "type": "product",
         "sources": [
           {
             "sourceName": "淘宝 ‧ 天猫",
             "listName": "热销总榜",
-            "title": "【齐色齐码】初轩情侣款eva棉拖"
+            "title": "巨！高级香型~摇滚动物园香氛护手霜30ml"
+          },
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "巨！高级香型~摇滚动物园香氛护手霜30ml"
           }
         ]
       },
       {
-        "word": "短款羽绒服",
+        "word": "洗发水",
         "weight": 83,
         "type": "product",
         "sources": [
           {
             "sourceName": "淘宝 ‧ 天猫",
             "listName": "热销总榜",
-            "title": "千仞岗26新款复古短款羽绒服情侣款"
+            "title": "【任选3】滋源爆款洗发水/护发素/发膜"
           }
         ]
       },
       {
-        "word": "泥膜",
+        "word": "卫生巾",
         "weight": 82,
         "type": "product",
         "sources": [
           {
             "sourceName": "淘宝 ‧ 天猫",
             "listName": "热销总榜",
-            "title": "拍三件【NOFN】亚马逊泥膜140g"
-          }
-        ]
-      },
-      {
-        "word": "汤圆",
-        "weight": 81,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "热销总榜",
-            "title": "【冬至必囤】思念多口味汤圆8件"
-          }
-        ]
-      },
-      {
-        "word": "护手霜",
-        "weight": 80,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "每日爆款清单",
-            "title": "3支！法国NUJET雪融香氛精华护手霜"
+            "title": "任意5包她研社全系列卫生巾"
           },
           {
-            "sourceName": "京东",
-            "listName": "实时热销榜",
-            "title": "帕尔玛之水格调之光护手霜清柚调30ml圣诞礼物男女友"
-          },
-          {
-            "sourceName": "京东",
-            "listName": "实时热销榜",
-            "title": "祖玛珑护手霜 英国梨与小苍兰30ml 生日礼物圣诞节礼物送女友伴手礼礼盒"
-          }
-        ]
-      },
-      {
-        "word": "云吞水饺",
-        "weight": 79,
-        "type": "product",
-        "sources": [
-          {
             "sourceName": "淘宝 ‧ 天猫",
             "listName": "每日爆款清单",
-            "title": "袁记大肉馅云吞水饺5盒+赠5包调味包"
+            "title": "任选6件！她研社奶滑小方柔软透气卫生巾"
           }
         ]
       },
       {
-        "word": "纸尿裤",
-        "weight": 78,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "每日爆款清单",
-            "title": "好奇小森林心钻装纸尿裤拉拉裤NB-3XL"
-          }
-        ]
-      },
-      {
-        "word": "洗衣液",
+        "word": "赣南脐橙",
         "weight": 77,
         "type": "product",
         "sources": [
           {
             "sourceName": "淘宝 ‧ 天猫",
-            "listName": "每日爆款清单",
-            "title": "立白婴元素婴儿洗衣液2L×4瓶"
-          }
-        ]
-      },
-      {
-        "word": "酸奶",
-        "weight": 76,
-        "type": "product",
-        "sources": [
+            "listName": "热销总榜",
+            "title": "80~90MM特大果！【地标授权】赣南脐橙5斤"
+          },
           {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "每日爆款清单",
-            "title": "下单送3杯！吾岛无糖/低糖酸奶100g共23杯"
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "京觅精选江西赣南脐橙净重9斤单果150g+新鲜橙子源头直发包邮"
           }
         ]
       },
       {
-        "word": "纯牛奶",
+        "word": "可擦中性笔",
         "weight": 75,
         "type": "product",
         "sources": [
           {
             "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "3支装！得力可擦中性笔"
+          }
+        ]
+      },
+      {
+        "word": "沃柑",
+        "weight": 70,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "新鲜现摘！广西新鲜沃柑武鸣橘子"
+          }
+        ]
+      },
+      {
+        "word": "夏威夷果",
+        "weight": 68,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "【真响磕】.夏威夷果净含量500g罐装"
+          }
+        ]
+      },
+      {
+        "word": "羊毛衫",
+        "weight": 67,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
             "listName": "每日爆款清单",
-            "title": "伊利金典纯牛奶250ml*24盒整箱高蛋白"
+            "title": "【鄂尔多斯】一线成衣羊毛衫"
           },
+          {
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "THE LAUNDRESS羊绒羊毛衫洗衣液毛衣中性洗涤剂500G缩水还原围巾大衣羽绒服蓬松"
+          }
+        ]
+      },
+      {
+        "word": "板栗仁",
+        "weight": 65,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "比比赞原味板栗仁40g*2袋"
+          },
+          {
+            "sourceName": "今日热卖",
+            "listName": "全网线报聚合",
+            "title": "喵满分有机板栗仁50g*20袋，领2.5礼金①详情页进入直播间加购1件②淘金币页面-我的足迹加"
+          }
+        ]
+      },
+      {
+        "word": "小白鞋清洁剂",
+        "weight": 62,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "【福佑】小白鞋清洁剂100ml"
+          }
+        ]
+      },
+      {
+        "word": "精华棉",
+        "weight": 60,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "美迪惠尔湿敷精华棉片面膜"
+          }
+        ]
+      },
+      {
+        "word": "纯牛奶",
+        "weight": 57,
+        "type": "product",
+        "sources": [
           {
             "sourceName": "今日热卖",
             "listName": "全网线报聚合",
@@ -634,104 +550,128 @@
         ]
       },
       {
-        "word": "面膜",
-        "weight": 74,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "每日爆款清单",
-            "title": "PMPM旗舰店白松露贴片面膜"
-          }
-        ]
-      },
-      {
-        "word": "土豆粉",
-        "weight": 73,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "淘宝 ‧ 天猫",
-            "listName": "每日爆款清单",
-            "title": "加赠2袋！宛禾砂锅土豆粉252g*5袋"
-          }
-        ]
-      },
-      {
-        "word": "唇釉",
-        "weight": 72,
+        "word": "鹌鹑蛋",
+        "weight": 55,
         "type": "product",
         "sources": [
           {
             "sourceName": "今日热卖",
             "listName": "全网线报聚合",
-            "title": "罗小曼 唇釉任意3支，凑25左右"
+            "title": "百草味老汤慢卤鹌鹑蛋450g，领0.63礼金 2券，详情页进入淘金币页面加购1件商品下方如有2"
           }
         ]
       },
       {
-        "word": "辣条",
-        "weight": 71,
+        "word": "菜籽油",
+        "weight": 53,
         "type": "product",
         "sources": [
           {
-            "sourceName": "今日热卖",
-            "listName": "全网线报聚合",
-            "title": "猫超首页搜【卫龙】部分账号有2元品牌金卫龙辣条零食组合小吃豆干782g，领1.53礼金 3券，"
+            "sourceName": "快手电商",
+            "listName": "月销热榜",
+            "title": "纯正浓香小榨菜籽油非转基因9.2斤笨菜籽压榨菜籽油5L精选自榨 到手价¥69.90"
           }
         ]
       },
       {
-        "word": "奶粉",
-        "weight": 70,
+        "word": "垃圾",
+        "weight": 52,
         "type": "product",
         "sources": [
           {
-            "sourceName": "今日热卖",
-            "listName": "全网线报聚合",
-            "title": "三元奶粉10亓， 自辨 三段10亓"
+            "sourceName": "快手电商",
+            "listName": "月销热榜",
+            "title": "加厚抽绳垃圾袋家用手提式黑色大号厨房自动收口清洁塑料袋实惠装 到手价¥1.99"
           }
         ]
       },
       {
-        "word": "电动牙刷",
-        "weight": 69,
+        "word": "火锅底料",
+        "weight": 50,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "快手电商",
+            "listName": "月销热榜",
+            "title": "H【火万加推荐】百变多用途 火锅底料 每盒50g发20盒 到手价¥29.90"
+          }
+        ]
+      },
+      {
+        "word": "染发膏",
+        "weight": 48,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "快手电商",
+            "listName": "月销热榜",
+            "title": "【拍一发两盒】PURE免漂榛果灰棕色显白植萃调理亚麻灰棕染发膏剂 到手价¥39.90"
+          }
+        ]
+      },
+      {
+        "word": "冲锋衣",
+        "weight": 47,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "快手电商",
+            "listName": "月销热榜",
+            "title": "GLM春秋季多巴胺撞色加棉保暖棉服休闲百搭冲锋衣男女情侣款外套 到手价¥79.00"
+          }
+        ]
+      },
+      {
+        "word": "吸奶器",
+        "weight": 46,
         "type": "product",
         "sources": [
           {
             "sourceName": "京东",
             "listName": "实时热销榜",
-            "title": "飞利浦（PHILIPS）圣诞节礼物 声波电动牙刷高端钻石9系 10倍洁净去除99.9%牙渍 生日送女友 HX9911/68粉色"
+            "title": "新贝吸奶器 电动吸奶器无痛全自动 拔奶器 大吸力便携吸乳器8776"
           }
         ]
       },
       {
-        "word": "精萃水",
-        "weight": 68,
+        "word": "保温壶",
+        "weight": 45,
         "type": "product",
         "sources": [
           {
             "sourceName": "京东",
             "listName": "实时热销榜",
-            "title": "海蓝之谜（LA MER）精萃水150ml精粹水精华液护肤品套装化妆品礼盒生日圣诞礼物女"
+            "title": "富光保温壶2.2L大容量304保温瓶家用暖壶按压式热水壶开水瓶京东限定"
           }
         ]
       },
       {
-        "word": "湿厕纸",
-        "weight": 67,
+        "word": "硬盘",
+        "weight": 43,
         "type": "product",
         "sources": [
           {
             "sourceName": "京东",
             "listName": "实时热销榜",
-            "title": "德佑湿厕纸家庭装80抽*6包 湿厕用纸厕纸洁厕湿纸巾 可搭配卷纸使用"
+            "title": "希捷（SEAGATE）NAS硬盘 4TB 256MB 机械硬盘 CMR垂直 静音低耗 数据恢复服务 3.5英寸 希捷酷狼 ST4000VN006"
+          }
+        ]
+      },
+      {
+        "word": "保暖内衣",
+        "weight": 42,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "海澜之家【小火-3分火】保暖内衣男26新款双面绒230g贴片秋衣秋裤套装"
           }
         ]
       },
       {
         "word": "鳕鱼肠",
-        "weight": 66,
+        "weight": 40,
         "type": "product",
         "sources": [
           {
@@ -742,32 +682,49 @@
         ]
       },
       {
-        "word": "电火锅",
-        "weight": 65,
+        "word": "水彩笔",
+        "weight": 38,
         "type": "product",
         "sources": [
           {
             "sourceName": "京东",
             "listName": "实时热销榜",
-            "title": "小熊（Bear）鸳鸯电火锅专用锅 电煮锅家用分体鸳鸯锅多功能锅 3分钟速沸 DHG-D60J1 6.5L"
+            "title": "晨光（M&G）文具24色食品级儿童水彩笔防缩进锥型笔头绘画幼儿安全彩绘涂鸦生日礼物ACP901Z6"
+          },
+          {
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "晨光（M&G）文具24色易可洗水彩笔易握三角杆皮肤彩笔画笔幼儿园无毒同款生日礼物ACP901HR"
           }
         ]
       },
       {
-        "word": "激光打印机",
-        "weight": 64,
+        "word": "养生壶",
+        "weight": 37,
         "type": "product",
         "sources": [
           {
             "sourceName": "京东",
             "listName": "实时热销榜",
-            "title": "奔图（PANTUM）M6766DW自动双面黑白激光打印机家庭用办公专用复印扫描 打印机学生家用能连手机微信远程打印"
+            "title": "小熊（Bear）养生壶 家用烧水壶恒温水壶 智能保温烧水一体电热水壶花茶壶 316L不锈钢母婴用 1.5L YSH-J15H8"
+          }
+        ]
+      },
+      {
+        "word": "小夜灯",
+        "weight": 35,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "雷士（NVC）小夜灯卧室睡眠床头灯氛围台灯婴儿喂奶起夜拍拍灯触控款5400mAh"
           }
         ]
       },
       {
         "word": "防晒霜",
-        "weight": 63,
+        "weight": 33,
         "type": "product",
         "sources": [
           {
@@ -778,87 +735,14 @@
         ]
       },
       {
-        "word": "智能手表",
-        "weight": 62,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "快手电商",
-            "listName": "月销热榜",
-            "title": "【双12福利】华强北新款S12promax蜂窝曲面屏5G插卡户外智能手表1 到手价¥299.00"
-          }
-        ]
-      },
-      {
-        "word": "睡衣",
-        "weight": 61,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "快手电商",
-            "listName": "月销热榜",
-            "title": "浪莎带胸垫睡衣女春秋季韩版亲肤休闲风圆领学生长袖长裤居家套装 到手价¥49.80"
-          }
-        ]
-      },
-      {
-        "word": "牛仔裤",
-        "weight": 60,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "快手电商",
-            "listName": "月销热榜",
-            "title": "莆田男装轻奢裤子时尚原牛帅气高档宽松火柴人刺绣微喇牛仔裤男款 到手价¥55.79"
-          }
-        ]
-      },
-      {
-        "word": "寻宝记",
-        "weight": 58,
+        "word": "奶酪饼",
+        "weight": 32,
         "type": "product",
         "sources": [
           {
             "sourceName": "京东",
-            "listName": "图书 ‧ 热销榜",
-            "title": "现货 赠吧唧 泉州寻宝记 大中华寻宝记 城市系列 随机掉落限量吧唧 大中华"
-          },
-          {
-            "sourceName": "京东",
-            "listName": "图书 ‧ 热销榜",
-            "title": "大中华寻宝记系列（1-32册）赠盲盒拼图油画棒宁夏卡贴 大中华寻宝记32册 儿童中国地理科普知识百科漫画书6-14岁儿童科普人文地理科普漫画小学生课外阅读 寻宝记小升初儿童礼物京东自营正版"
-          },
-          {
-            "sourceName": "京东",
-            "listName": "图书 ‧ 热销榜",
-            "title": "大中华寻宝记系列32·宁夏寻宝记 儿童中国地理科普知识百科漫画书6-14岁儿童科普人文地理科普漫画小学生课外阅读一升二暑假衔接小升初儿童礼物京东自营正版"
-          },
-          {
-            "sourceName": "京东",
-            "listName": "图书 ‧ 热销榜",
-            "title": "大中华寻宝记系列31·吉林寻宝记 儿童中国地理科普知识百科漫画书6-14岁儿童科普人文地理科普漫画小学生课外阅读一升二暑假衔接小升初儿童礼物京东自营正版"
-          }
-        ]
-      },
-      {
-        "word": "立体书",
-        "weight": 57,
-        "type": "product",
-        "sources": [
-          {
-            "sourceName": "京东",
-            "listName": "图书 ‧ 热销榜",
-            "title": "青葫芦大美中国3D立体书 地理科普百科全书儿童绘本3-9岁幼儿园启蒙图书推荐-XT 北京【大美中国3D立体书】"
-          },
-          {
-            "sourceName": "京东",
-            "listName": "图书 ‧ 热销榜",
-            "title": "青葫芦大美中国3D立体书 地理科普百科全书儿童绘本3-9岁幼儿园启蒙图书推荐-XT 上海【大美中国3D立体书】"
-          },
-          {
-            "sourceName": "京东",
-            "listName": "图书 ‧ 热销榜",
-            "title": "【满87减18元】揭秘海洋绘本儿童6岁+乐乐趣翻翻书揭秘系列海底动物生物世界3d立体书小学生课外阅读童书 少儿科普机关百科全书省钱卡"
+            "listName": "实时热销榜",
+            "title": "小黄象原制奶酪饼100g*5包芝士饼儿童早餐下午茶点半成品速食爆浆拉丝"
           }
         ]
       }
@@ -866,117 +750,89 @@
     "topicCategory": {
       "C3": [
         {
-          "word": "账户限制",
-          "weight": 88,
+          "word": "小米切尔受伤",
+          "weight": 85,
           "type": "topic",
           "sources": [
             {
               "sourceName": "抖音",
               "listName": "热点榜",
-              "title": "苹果收紧Apple账户限制"
-            },
+              "title": "雷霆对阵黄蜂小米切尔受伤"
+            }
+          ]
+        },
+        {
+          "word": "苹果手机",
+          "weight": 82,
+          "type": "topic",
+          "sources": [
             {
-              "sourceName": "360搜索",
-              "listName": "实时热点榜单",
-              "title": "苹果收紧Apple账户限制"
+              "sourceName": "夸克",
+              "listName": "热搜榜",
+              "title": "10岁女孩偷拿12700元买苹果手机"
             }
           ]
         },
         {
           "word": "短剧",
-          "weight": 84,
+          "weight": 80,
           "type": "topic",
           "sources": [
             {
-              "sourceName": "百度",
-              "listName": "实时热点",
-              "title": "父亲沉迷AI短剧 把女儿想象成心机女"
+              "sourceName": "夸克",
+              "listName": "热搜榜",
+              "title": "AI短剧制作平台创始人炮轰字节"
             }
           ]
         },
         {
-          "word": "充电宝",
-          "weight": 83,
+          "word": "共享充电宝",
+          "weight": 78,
           "type": "topic",
           "sources": [
             {
-              "sourceName": "百度",
-              "listName": "实时热点",
-              "title": "两三百块的充电宝 暴击打工人的钱包"
+              "sourceName": "夸克",
+              "listName": "热搜榜",
+              "title": "你借的共享充电宝或连3C认证都没有"
             }
           ]
         },
         {
-          "word": "轴屏手机",
-          "weight": 82,
+          "word": "认证",
+          "weight": 75,
           "type": "topic",
           "sources": [
             {
-              "sourceName": "百度",
-              "listName": "实时热点",
-              "title": "全球首款卷轴屏手机要来了"
+              "sourceName": "夸克",
+              "listName": "热搜榜",
+              "title": "你借的共享充电宝或连3C认证都没有"
             }
           ]
         }
       ],
       "HOME": [],
       "APPL": [],
-      "BABY": [],
-      "FOOD": [
+      "BABY": [
         {
-          "word": "泼咖啡",
-          "weight": 89,
+          "word": "试管婴儿",
+          "weight": 90,
           "type": "topic",
           "sources": [
-            {
-              "sourceName": "百度",
-              "listName": "实时热点",
-              "title": "高校女生向服务员泼咖啡 店长回应"
-            },
-            {
-              "sourceName": "百度",
-              "listName": "实时热点",
-              "title": "西南交大通报学生向店员泼咖啡"
-            },
             {
               "sourceName": "夸克",
               "listName": "热搜榜",
-              "title": "西南交大通报女生向店员泼咖啡"
+              "title": "男子订婚后因是试管婴儿被退婚"
             },
-            {
-              "sourceName": "夸克",
-              "listName": "热搜榜",
-              "title": "西南交大一女生向服务员泼咖啡"
-            }
-          ]
-        }
-      ],
-      "BEAU": [
-        {
-          "word": "猫眼美甲",
-          "weight": 98,
-          "type": "topic",
-          "sources": [
-            {
-              "sourceName": "抖音",
-              "listName": "热点榜",
-              "title": "冬日淡色猫眼美甲太温柔"
-            }
-          ]
-        },
-        {
-          "word": "染发烫发",
-          "weight": 86,
-          "type": "topic",
-          "sources": [
             {
               "sourceName": "微博",
               "listName": "热搜榜",
-              "title": "女子4次怀孕4次胎停竟因染发烫发"
+              "title": "世界第一例试管婴儿怎么样了"
             }
           ]
         }
       ],
+      "FOOD": [],
+      "BEAU": [],
       "CLOT": [
         {
           "word": "跨年穿搭",
@@ -986,21 +842,33 @@
             {
               "sourceName": "抖音",
               "listName": "热点榜",
-              "title": "展示我的跨年穿搭"
+              "title": "小个子的跨年穿搭"
             }
           ]
         }
       ],
       "EDU": [
         {
-          "word": "非必要不出行",
-          "weight": 75,
+          "word": "考研",
+          "weight": 95,
           "type": "topic",
           "sources": [
             {
-              "sourceName": "百度",
-              "listName": "实时热点",
-              "title": "交通运输部：重点地区非必要不出行"
+              "sourceName": "夸克",
+              "listName": "热搜榜",
+              "title": "考研名师汤家凤怒斥少儿读物丑化岳飞"
+            }
+          ]
+        },
+        {
+          "word": "少儿读物",
+          "weight": 85,
+          "type": "topic",
+          "sources": [
+            {
+              "sourceName": "夸克",
+              "listName": "热搜榜",
+              "title": "考研名师汤家凤怒斥少儿读物丑化岳飞"
             }
           ]
         }
@@ -1009,191 +877,145 @@
     "productCategory": {
       "C3": [
         {
-          "word": "激光打印机",
-          "weight": 64,
+          "word": "硬盘",
+          "weight": 90,
           "type": "product",
           "sources": [
             {
               "sourceName": "京东",
               "listName": "实时热销榜",
-              "title": "奔图（PANTUM）M6766DW自动双面黑白激光打印机家庭用办公专用复印扫描 打印机学生家用能连手机微信远程打印"
+              "title": "希捷（SEAGATE）NAS硬盘 4TB 256MB 机械硬盘 CMR垂直 静音低耗 数据恢复服务 3.5英寸 希捷酷狼 ST4000VN006"
             }
           ]
         },
         {
-          "word": "智能手表",
-          "weight": 62,
+          "word": "机械硬盘",
+          "weight": 87,
           "type": "product",
           "sources": [
             {
-              "sourceName": "快手电商",
-              "listName": "月销热榜",
-              "title": "【双12福利】华强北新款S12promax蜂窝曲面屏5G插卡户外智能手表1 到手价¥299.00"
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "希捷（SEAGATE）NAS硬盘 4TB 256MB 机械硬盘 CMR垂直 静音低耗 数据恢复服务 3.5英寸 希捷酷狼 ST4000VN006"
             }
           ]
         }
       ],
       "HOME": [
         {
-          "word": "绳垃圾",
-          "weight": 90,
+          "word": "内衣洗衣液",
+          "weight": 95,
           "type": "product",
           "sources": [
             {
               "sourceName": "淘宝 ‧ 天猫",
               "listName": "热销总榜",
-              "title": "暴走熊！免撕抽绳垃圾袋50只"
-            }
-          ]
-        },
-        {
-          "word": "卫生巾",
-          "weight": 80,
-          "type": "product",
-          "sources": [
+              "title": "植护内衣洗衣液500g！"
+            },
             {
               "sourceName": "淘宝 ‧ 天猫",
               "listName": "每日爆款清单",
-              "title": "花王乐而雅零触感超薄日夜用卫生巾任选6件"
+              "title": "植护内衣洗衣液500g！"
             }
           ]
         },
         {
-          "word": "洗衣液",
-          "weight": 77,
-          "type": "product",
-          "sources": [
-            {
-              "sourceName": "淘宝 ‧ 天猫",
-              "listName": "每日爆款清单",
-              "title": "立白婴元素婴儿洗衣液2L×4瓶"
-            }
-          ]
-        },
-        {
-          "word": "湿厕纸",
-          "weight": 67,
-          "type": "product",
-          "sources": [
-            {
-              "sourceName": "京东",
-              "listName": "实时热销榜",
-              "title": "德佑湿厕纸家庭装80抽*6包 湿厕用纸厕纸洁厕湿纸巾 可搭配卷纸使用"
-            }
-          ]
-        },
-        {
-          "word": "集成灶",
-          "weight": 60,
-          "type": "product",
-          "sources": [
-            {
-              "sourceName": "京东",
-              "listName": "实时热销榜",
-              "title": "火星人ET28BX静音易清洁集成灶114L容量消毒柜家用餐具婴儿奶瓶烘干消毒一体燃气灶22风量油烟机天然气左"
-            }
-          ]
-        }
-      ],
-      "APPL": [
-        {
-          "word": "电动牙刷",
-          "weight": 69,
-          "type": "product",
-          "sources": [
-            {
-              "sourceName": "京东",
-              "listName": "实时热销榜",
-              "title": "飞利浦（PHILIPS）圣诞节礼物 声波电动牙刷高端钻石9系 10倍洁净去除99.9%牙渍 生日送女友 HX9911/68粉色"
-            }
-          ]
-        }
-      ],
-      "BABY": [
-        {
-          "word": "乳霜纸",
-          "weight": 93,
-          "type": "product",
-          "sources": [
-            {
-              "sourceName": "淘宝 ‧ 天猫",
-              "listName": "热销总榜",
-              "title": "宝宝时代乳霜纸30抽*5包/提"
-            }
-          ]
-        },
-        {
-          "word": "纸尿裤",
-          "weight": 78,
-          "type": "product",
-          "sources": [
-            {
-              "sourceName": "淘宝 ‧ 天猫",
-              "listName": "每日爆款清单",
-              "title": "好奇小森林心钻装纸尿裤拉拉裤NB-3XL"
-            }
-          ]
-        },
-        {
-          "word": "奶粉",
-          "weight": 70,
-          "type": "product",
-          "sources": [
-            {
-              "sourceName": "今日热卖",
-              "listName": "全网线报聚合",
-              "title": "三元奶粉10亓， 自辨 三段10亓"
-            }
-          ]
-        }
-      ],
-      "FOOD": [
-        {
-          "word": "番茄鸡蛋面",
+          "word": "洗衣机槽清洁剂",
           "weight": 92,
           "type": "product",
           "sources": [
             {
               "sourceName": "淘宝 ‧ 天猫",
               "listName": "热销总榜",
-              "title": "比超市便宜一半！康师傅番茄鸡蛋面6桶"
+              "title": "「蓝漂」洗衣机槽清洁剂*1瓶260g"
             }
           ]
         },
         {
-          "word": "云吞水饺",
-          "weight": 79,
+          "word": "爆炸盐",
+          "weight": 90,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "热销总榜",
+              "title": "皇宇爆炸盐洗衣去污增白婴幼儿彩衣专用"
+            },
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "每日爆款清单",
+              "title": "皇宇爆炸盐洗衣去污增白婴幼儿彩衣专用"
+            }
+          ]
+        },
+        {
+          "word": "卫生巾",
+          "weight": 87,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "热销总榜",
+              "title": "任意5包她研社全系列卫生巾"
+            },
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "每日爆款清单",
+              "title": "任选6件！她研社奶滑小方柔软透气卫生巾"
+            }
+          ]
+        },
+        {
+          "word": "小白鞋清洁剂",
+          "weight": 82,
           "type": "product",
           "sources": [
             {
               "sourceName": "淘宝 ‧ 天猫",
               "listName": "每日爆款清单",
-              "title": "袁记大肉馅云吞水饺5盒+赠5包调味包"
+              "title": "【福佑】小白鞋清洁剂100ml"
             }
           ]
         },
         {
-          "word": "酸奶",
-          "weight": 76,
+          "word": "垃圾",
+          "weight": 77,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "加厚抽绳垃圾袋家用手提式黑色大号厨房自动收口清洁塑料袋实惠装 到手价¥1.99"
+            }
+          ]
+        }
+      ],
+      "APPL": [],
+      "BABY": [
+        {
+          "word": "暖贴",
+          "weight": 95,
           "type": "product",
           "sources": [
             {
               "sourceName": "淘宝 ‧ 天猫",
-              "listName": "每日爆款清单",
-              "title": "下单送3杯！吾岛无糖/低糖酸奶100g共23杯"
+              "listName": "热销总榜",
+              "title": "温姑娘暖贴宝宝自发热宫暖热敷贴"
+            },
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "热销总榜",
+              "title": "温姑娘暖贴宝宝自发热宫暖热敷贴"
             }
           ]
-        },
+        }
+      ],
+      "FOOD": [
         {
           "word": "纯牛奶",
-          "weight": 75,
+          "weight": 77,
           "type": "product",
           "sources": [
-            {
-              "sourceName": "淘宝 ‧ 天猫",
-              "listName": "每日爆款清单",
-              "title": "伊利金典纯牛奶250ml*24盒整箱高蛋白"
-            },
             {
               "sourceName": "今日热卖",
               "listName": "全网线报聚合",
@@ -1202,26 +1024,50 @@
           ]
         },
         {
-          "word": "辣条",
-          "weight": 71,
-          "type": "product",
-          "sources": [
-            {
-              "sourceName": "今日热卖",
-              "listName": "全网线报聚合",
-              "title": "猫超首页搜【卫龙】部分账号有2元品牌金卫龙辣条零食组合小吃豆干782g，领1.53礼金 3券，"
-            }
-          ]
-        },
-        {
           "word": "鹌鹑蛋",
-          "weight": 68,
+          "weight": 75,
           "type": "product",
           "sources": [
             {
               "sourceName": "今日热卖",
               "listName": "全网线报聚合",
               "title": "百草味老汤慢卤鹌鹑蛋450g，领0.63礼金 2券，详情页进入淘金币页面加购1件商品下方如有2"
+            }
+          ]
+        },
+        {
+          "word": "火锅底料",
+          "weight": 70,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "H【火万加推荐】百变多用途 火锅底料 每盒50g发20盒 到手价¥29.90"
+            }
+          ]
+        },
+        {
+          "word": "哈密薯",
+          "weight": 68,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "河南哈密薯小果/中果/大果新鲜香甜肉质种植 到手价¥16.60"
+            }
+          ]
+        },
+        {
+          "word": "老卤汁",
+          "weight": 67,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "潮汕集锦老卤汁卤水料包鲜味卤鹅肉酱牛肉卤料 到手价¥19.80"
             }
           ]
         },
@@ -1238,58 +1084,58 @@
           ]
         },
         {
-          "word": "老卤汁",
-          "weight": 64,
+          "word": "奶酪饼",
+          "weight": 63,
           "type": "product",
           "sources": [
             {
-              "sourceName": "快手电商",
-              "listName": "月销热榜",
-              "title": "潮汕集锦老卤汁卤水料包鲜味卤鹅肉酱牛肉卤料 到手价¥19.80"
-            }
-          ]
-        },
-        {
-          "word": "五花肉",
-          "weight": 61,
-          "type": "product",
-          "sources": [
-            {
-              "sourceName": "快手电商",
-              "listName": "月销热榜",
-              "title": "【拍三斤送两斤】精品带皮五花肉沂蒙农家土猪肉优选红烧肉/烤肉 到手价¥79.90"
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "小黄象原制奶酪饼100g*5包芝士饼儿童早餐下午茶点半成品速食爆浆拉丝"
             }
           ]
         }
       ],
       "BEAU": [
         {
-          "word": "护手霜",
-          "weight": 80,
+          "word": "洗发水",
+          "weight": 90,
           "type": "product",
           "sources": [
             {
               "sourceName": "淘宝 ‧ 天猫",
-              "listName": "每日爆款清单",
-              "title": "3支！法国NUJET雪融香氛精华护手霜"
+              "listName": "热销总榜",
+              "title": "【任选3】滋源爆款洗发水/护发素/发膜"
             }
           ]
         },
         {
-          "word": "面膜",
-          "weight": 74,
+          "word": "精华棉",
+          "weight": 87,
           "type": "product",
           "sources": [
             {
               "sourceName": "淘宝 ‧ 天猫",
               "listName": "每日爆款清单",
-              "title": "PMPM旗舰店白松露贴片面膜"
+              "title": "美迪惠尔湿敷精华棉片面膜"
+            }
+          ]
+        },
+        {
+          "word": "染发膏",
+          "weight": 85,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "【拍一发两盒】PURE免漂榛果灰棕色显白植萃调理亚麻灰棕染发膏剂 到手价¥39.90"
             }
           ]
         },
         {
           "word": "唇釉",
-          "weight": 72,
+          "weight": 80,
           "type": "product",
           "sources": [
             {
@@ -1300,153 +1146,75 @@
           ]
         },
         {
-          "word": "精萃水",
-          "weight": 68,
+          "word": "护发素",
+          "weight": 77,
           "type": "product",
           "sources": [
             {
-              "sourceName": "京东",
-              "listName": "实时热销榜",
-              "title": "海蓝之谜（LA MER）精萃水150ml精粹水精华液护肤品套装化妆品礼盒生日圣诞礼物女"
-            }
-          ]
-        },
-        {
-          "word": "发光水",
-          "weight": 66,
-          "type": "product",
-          "sources": [
-            {
-              "sourceName": "京东",
-              "listName": "实时热销榜",
-              "title": "HBN【不参与抽奖】经典发光水2瓶熊果苷提亮补水爽肤水圣诞礼物"
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "热销总榜",
+              "title": "【任选3】滋源爆款洗发水/护发素/发膜"
             }
           ]
         }
       ],
       "CLOT": [
         {
-          "word": "板鞋",
-          "weight": 97,
+          "word": "羽绒服",
+          "weight": 92,
           "type": "product",
           "sources": [
             {
               "sourceName": "淘宝 ‧ 天猫",
               "listName": "热销总榜",
-              "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
-            },
-            {
-              "sourceName": "淘宝 ‧ 天猫",
-              "listName": "热销总榜",
-              "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
+              "title": "好卖！贝尔时尚羽绒服合集Y"
             },
             {
               "sourceName": "淘宝 ‧ 天猫",
               "listName": "每日爆款清单",
-              "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
+              "title": "好卖！贝尔时尚羽绒服合集Y"
             }
           ]
         },
         {
-          "word": "雪地靴",
-          "weight": 96,
-          "type": "product",
-          "sources": [
-            {
-              "sourceName": "淘宝 ‧ 天猫",
-              "listName": "热销总榜",
-              "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
-            },
-            {
-              "sourceName": "淘宝 ‧ 天猫",
-              "listName": "热销总榜",
-              "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
-            },
-            {
-              "sourceName": "淘宝 ‧ 天猫",
-              "listName": "每日爆款清单",
-              "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
-            }
-          ]
-        },
-        {
-          "word": "德训鞋",
-          "weight": 95,
-          "type": "product",
-          "sources": [
-            {
-              "sourceName": "淘宝 ‧ 天猫",
-              "listName": "热销总榜",
-              "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
-            },
-            {
-              "sourceName": "淘宝 ‧ 天猫",
-              "listName": "热销总榜",
-              "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
-            },
-            {
-              "sourceName": "淘宝 ‧ 天猫",
-              "listName": "每日爆款清单",
-              "title": "【多款任选】环球清仓板鞋雪地靴德训鞋"
-            }
-          ]
-        },
-        {
-          "word": "针织衫",
+          "word": "保暖内衣",
           "weight": 87,
           "type": "product",
           "sources": [
             {
-              "sourceName": "淘宝 ‧ 天猫",
-              "listName": "热销总榜",
-              "title": "【鸭鸭】男女同款保暖针织衫"
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "海澜之家【小火-3分火】保暖内衣男26新款双面绒230g贴片秋衣秋裤套装"
             }
           ]
         },
         {
-          "word": "短款羽绒服",
-          "weight": 83,
+          "word": "运动鞋",
+          "weight": 85,
           "type": "product",
           "sources": [
             {
-              "sourceName": "淘宝 ‧ 天猫",
-              "listName": "热销总榜",
-              "title": "千仞岗26新款复古短款羽绒服情侣款"
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "乔丹运动鞋男鞋秋冬季厚底增高休闲鞋复古老爹鞋轻便跑步鞋男"
             }
           ]
         },
         {
-          "word": "睡衣",
-          "weight": 61,
-          "type": "product",
-          "sources": [
-            {
-              "sourceName": "快手电商",
-              "listName": "月销热榜",
-              "title": "浪莎带胸垫睡衣女春秋季韩版亲肤休闲风圆领学生长袖长裤居家套装 到手价¥49.80"
-            }
-          ]
-        },
-        {
-          "word": "袜子",
-          "weight": 60,
+          "word": "冲锋衣",
+          "weight": 80,
           "type": "product",
           "sources": [
             {
               "sourceName": "快手电商",
               "listName": "月销热榜",
-              "title": "高腰松口秋冬季新款女士中筒袜加绒加厚男女款保暖袜长筒袜子2026 到手价¥5.99"
-            },
-            {
-              "sourceName": "快手电商",
-              "listName": "月销热榜",
-              "title": "加厚不锈钢袜子夹多夹子晾衣架多功能阳台防风内衣裤架晒袜子神器 到手价¥5.20"
+              "title": "GLM春秋季多巴胺撞色加棉保暖棉服休闲百搭冲锋衣男女情侣款外套 到手价¥79.00"
             }
           ]
         },
         {
           "word": "牛仔裤",
-          "weight": 60,
+          "weight": 77,
           "type": "product",
           "sources": [
             {
@@ -1455,12 +1223,41 @@
               "title": "莆田男装轻奢裤子时尚原牛帅气高档宽松火柴人刺绣微喇牛仔裤男款 到手价¥55.79"
             }
           ]
+        },
+        {
+          "word": "棉服",
+          "weight": 75,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "【破价福利】男女同款加绒加厚棉衣棉袄冬季男款男士棉服棉外套 到手价¥29.90"
+            },
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "GLM春秋季多巴胺撞色加棉保暖棉服休闲百搭冲锋衣男女情侣款外套 到手价¥79.00"
+            }
+          ]
+        },
+        {
+          "word": "休闲鞋",
+          "weight": 68,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "乔丹运动鞋男鞋秋冬季厚底增高休闲鞋复古老爹鞋轻便跑步鞋男"
+            }
+          ]
         }
       ],
       "EDU": [
         {
-          "word": "寻宝记",
-          "weight": 58,
+          "word": "大中华寻宝记",
+          "weight": 90,
           "type": "product",
           "sources": [
             {
@@ -1487,7 +1284,7 @@
         },
         {
           "word": "立体书",
-          "weight": 57,
+          "weight": 87,
           "type": "product",
           "sources": [
             {
@@ -1503,13 +1300,13 @@
             {
               "sourceName": "京东",
               "listName": "图书 ‧ 热销榜",
-              "title": "【满87减18元】揭秘海洋绘本儿童6岁+乐乐趣翻翻书揭秘系列海底动物生物世界3d立体书小学生课外阅读童书 少儿科普机关百科全书省钱卡"
+              "title": "青葫芦大美中国3D立体书 地理科普百科全书儿童绘本3-9岁幼儿园启蒙图书推荐-XT 新疆【大美中国3D立体书】"
             }
           ]
         },
         {
           "word": "科学漫画",
-          "weight": 56,
+          "weight": 85,
           "type": "product",
           "sources": [
             {
@@ -1526,7 +1323,7 @@
         },
         {
           "word": "科普百科",
-          "weight": 55,
+          "weight": 82,
           "type": "product",
           "sources": [
             {
@@ -1553,7 +1350,7 @@
         },
         {
           "word": "儿童绘本",
-          "weight": 54,
+          "weight": 80,
           "type": "product",
           "sources": [
             {
@@ -1574,13 +1371,13 @@
             {
               "sourceName": "京东",
               "listName": "图书 ‧ 热销榜",
-              "title": "科普认知绘本 幼儿启蒙 春夏秋冬 二十四节气 四季的变化 全套4册 童书 儿童绘本3-6岁 暑期阅读"
+              "title": "青葫芦大美中国3D立体书 地理科普百科全书儿童绘本3-9岁幼儿园启蒙图书推荐-XT 新疆【大美中国3D立体书】"
             }
           ]
         },
         {
           "word": "地理科普",
-          "weight": 53,
+          "weight": 70,
           "type": "product",
           "sources": [
             {
@@ -1607,7 +1404,7 @@
         },
         {
           "word": "历史启蒙",
-          "weight": 51,
+          "weight": 68,
           "type": "product",
           "sources": [
             {
@@ -1618,14 +1415,14 @@
           ]
         },
         {
-          "word": "二十四节气",
-          "weight": 50,
+          "word": "童书",
+          "weight": 67,
           "type": "product",
           "sources": [
             {
               "sourceName": "京东",
               "listName": "图书 ‧ 热销榜",
-              "title": "科普认知绘本 幼儿启蒙 春夏秋冬 二十四节气 四季的变化 全套4册 童书 儿童绘本3-6岁 暑期阅读"
+              "title": "【新书上市】米吴科学漫画第11辑 41-44册 奇妙万象篇 现货 米吴11 米吴第十一辑 米吴科学漫画11 自营科普漫画书 小学生超爱看的科学漫画书4册套装6-12岁儿童科普童书课外阅读"
             }
           ]
         }
