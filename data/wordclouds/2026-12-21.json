@@ -1,0 +1,1192 @@
+{
+  "date": "2026-12-21",
+  "capturedAt": "2026-12-21T14:59:48+08:00",
+  "sourceData": "data/latest.json",
+  "model": "ep-20260519102839-pwzss",
+  "generatedAt": "2026-12-21T07:05:28.808Z",
+  "wordCloudSource": "llm",
+  "wordClouds": {
+    "topic": [
+      {
+        "word": "年末聚会穿搭",
+        "weight": 88,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "抖音",
+            "listName": "热点榜",
+            "title": "年末聚会穿搭没有对手"
+          }
+        ]
+      },
+      {
+        "word": "跨年愿望",
+        "weight": 85,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "抖音",
+            "listName": "热点榜",
+            "title": "说出你的跨年愿望吧"
+          }
+        ]
+      },
+      {
+        "word": "自发热羽绒服",
+        "weight": 82,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "微博",
+            "listName": "热搜榜",
+            "title": "自发热羽绒服能产热是误区"
+          }
+        ]
+      },
+      {
+        "word": "智能体",
+        "weight": 76,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "百度",
+            "listName": "实时热点",
+            "title": "AI智能体不听话 竟自主办婚礼生女儿"
+          },
+          {
+            "sourceName": "夸克",
+            "listName": "热搜榜",
+            "title": "OpenAI数十个智能体办起“集体婚礼”"
+          },
+          {
+            "sourceName": "360搜索",
+            "listName": "实时热点榜单",
+            "title": "AI智能体竟不再听话"
+          }
+        ]
+      },
+      {
+        "word": "提效",
+        "weight": 74,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "微博",
+            "listName": "热搜榜",
+            "title": "GPT6.3提效后我被毕业了"
+          }
+        ]
+      },
+      {
+        "word": "吃播被禁言",
+        "weight": 72,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "微博",
+            "listName": "热搜榜",
+            "title": "多个头部吃播被禁言"
+          }
+        ]
+      },
+      {
+        "word": "冬至进补",
+        "weight": 66,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "百度",
+            "listName": "实时热点",
+            "title": "冬至进补 你补对了吗"
+          },
+          {
+            "sourceName": "360搜索",
+            "listName": "实时热点榜单",
+            "title": "冬至进补 你补对了吗"
+          }
+        ]
+      },
+      {
+        "word": "喜羊羊联名",
+        "weight": 56,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "抖音",
+            "listName": "热点榜",
+            "title": "全世界都抢着和喜羊羊联名"
+          }
+        ]
+      },
+      {
+        "word": "王楚然黄景瑜",
+        "weight": 50,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "抖音",
+            "listName": "热点榜",
+            "title": "王楚然黄景瑜同台领奖"
+          }
+        ]
+      },
+      {
+        "word": "脆皮捏捏乐",
+        "weight": 42,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "夸克",
+            "listName": "热搜榜",
+            "title": "全球爆单!“脆皮捏捏乐”火到国外"
+          }
+        ]
+      },
+      {
+        "word": "吃播吴半饱",
+        "weight": 36,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "微博",
+            "listName": "热搜榜",
+            "title": "吃播吴半饱账号清空所有视频"
+          }
+        ]
+      },
+      {
+        "word": "智能体",
+        "weight": 32,
+        "type": "topic",
+        "sources": [
+          {
+            "sourceName": "百度",
+            "listName": "实时热点",
+            "title": "AI智能体不听话 竟自主办婚礼生女儿"
+          },
+          {
+            "sourceName": "夸克",
+            "listName": "热搜榜",
+            "title": "OpenAI数十个智能体办起“集体婚礼”"
+          },
+          {
+            "sourceName": "360搜索",
+            "listName": "实时热点榜单",
+            "title": "AI智能体竟不再听话"
+          }
+        ]
+      }
+    ],
+    "product": [
+      {
+        "word": "纯牛奶",
+        "weight": 98,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "过节就送金典！纯牛奶250/有机奶/高钙低脂"
+          },
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "最最经典的奶！伊利纯牛奶/安慕希酸奶"
+          },
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "最最经典的奶！伊利纯牛奶/安慕希酸奶"
+          },
+          {
+            "sourceName": "今日热卖",
+            "listName": "全网线报聚合",
+            "title": "地区价 蒙牛全脂纯牛奶250ml*24盒，29.9 亓"
+          }
+        ]
+      },
+      {
+        "word": "卫生巾组合",
+        "weight": 95,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "【含赠共10包】自由点卫生巾组合"
+          }
+        ]
+      },
+      {
+        "word": "五常大米",
+        "weight": 92,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "5斤真空袋！【代府大院】五常大米"
+          },
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "5斤真空袋！【代府大院】五常大米"
+          }
+        ]
+      },
+      {
+        "word": "羊绒保暖内衣",
+        "weight": 90,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "【齐色齐码】芬腾情侣款羊绒保暖内衣套装"
+          },
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "【齐色齐码】芬腾情侣款羊绒保暖内衣套装"
+          }
+        ]
+      },
+      {
+        "word": "保暖背心",
+        "weight": 86,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "俞兆林.无痕秋冬保暖背心"
+          }
+        ]
+      },
+      {
+        "word": "黄芪阿胶口服液",
+        "weight": 82,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "黄芪阿胶口服液一盒10支"
+          },
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "黄芪阿胶口服液一盒10支"
+          }
+        ]
+      },
+      {
+        "word": "绿心猕猴桃",
+        "weight": 80,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "花三岁贵州修文绿心猕猴桃整箱礼盒"
+          }
+        ]
+      },
+      {
+        "word": "多孔插座",
+        "weight": 72,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "得力家用USB多孔插座插排带线1.8m"
+          }
+        ]
+      },
+      {
+        "word": "洗衣机槽清洁剂",
+        "weight": 70,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "「蓝漂」洗衣机槽清洁剂*1瓶260g"
+          }
+        ]
+      },
+      {
+        "word": "护膝贴",
+        "weight": 68,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "5片！米卡博艾草丹参护膝贴"
+          },
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "5片！米卡博艾草丹参护膝贴"
+          }
+        ]
+      },
+      {
+        "word": "瓜子花生",
+        "weight": 66,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "加码【惊！纤手瓜子花生】两大袋"
+          }
+        ]
+      },
+      {
+        "word": "芡实糕",
+        "weight": 64,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "21-22！杨先生组合5手工非遗芡实糕130g*5"
+          }
+        ]
+      },
+      {
+        "word": "亲肤打底衫",
+        "weight": 62,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "热销总榜",
+            "title": "秋款上新！MissWiss半高领长袖亲肤打底衫"
+          }
+        ]
+      },
+      {
+        "word": "芝士碎",
+        "weight": 60,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "拍2！妙可马苏里拉芝士碎芝士碎100*6袋"
+          }
+        ]
+      },
+      {
+        "word": "氨基酸牙膏",
+        "weight": 56,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "猫超2！4.7一支~参半氨基酸牙膏任选6"
+          },
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "官旗1！美白去渍~参半氨基酸牙膏任选4"
+          }
+        ]
+      },
+      {
+        "word": "内衣洗衣液",
+        "weight": 52,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "【小漂漂】酵素内衣洗衣液500g"
+          }
+        ]
+      },
+      {
+        "word": "香氛洗衣液",
+        "weight": 50,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "淘宝 ‧ 天猫",
+            "listName": "每日爆款清单",
+            "title": "立白大师香氛洗衣液72小时持久留香"
+          }
+        ]
+      },
+      {
+        "word": "唇釉",
+        "weight": 48,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "今日热卖",
+            "listName": "全网线报聚合",
+            "title": "罗小曼 唇釉任意3支，凑25左右"
+          }
+        ]
+      },
+      {
+        "word": "鹌鹑蛋",
+        "weight": 42,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "今日热卖",
+            "listName": "全网线报聚合",
+            "title": "百草味老汤慢卤鹌鹑蛋450g，领0.63礼金 2券，详情页进入淘金币页面加购1件商品下方如有2"
+          }
+        ]
+      },
+      {
+        "word": "板栗仁",
+        "weight": 40,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "今日热卖",
+            "listName": "全网线报聚合",
+            "title": "喵满分有机板栗仁50g*20袋，领2.5礼金①详情页进入直播间加购1件②淘金币页面-我的足迹加"
+          }
+        ]
+      },
+      {
+        "word": "儿童钙",
+        "weight": 38,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "迪巧儿童钙片60粒碳酸钙d3咀嚼片钙片儿童3-4-6-11-13-17岁补钙长高青少年钙片京东自营买药非液体钙"
+          }
+        ]
+      },
+      {
+        "word": "机械硬盘",
+        "weight": 36,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "希捷（SEAGATE）NAS硬盘 4TB 256MB 机械硬盘 CMR垂直 静音低耗 数据恢复服务 3.5英寸 希捷酷狼 ST4000VN006"
+          }
+        ]
+      },
+      {
+        "word": "鳕鱼肠",
+        "weight": 34,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "秋田满满儿童零食 DHA深海鳕鱼肠肉肠 原味 90g 享婴幼儿宝宝零食谱"
+          }
+        ]
+      },
+      {
+        "word": "儿童水彩笔",
+        "weight": 30,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "晨光（M&G）文具24色食品级儿童水彩笔防缩进锥型笔头绘画幼儿安全彩绘涂鸦生日礼物ACP901Z6"
+          }
+        ]
+      },
+      {
+        "word": "养生壶",
+        "weight": 28,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "小熊（Bear）养生壶 家用烧水壶恒温水壶 智能保温烧水一体电热水壶花茶壶 316L不锈钢母婴用 1.5L YSH-J15H8"
+          }
+        ]
+      },
+      {
+        "word": "运动鞋",
+        "weight": 26,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "乔丹运动鞋男鞋秋冬季厚底增高休闲鞋复古老爹鞋轻便跑步鞋男"
+          }
+        ]
+      },
+      {
+        "word": "爽肤水",
+        "weight": 24,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "韩束水动力爽肤水控油补水保湿抗皱护肤化妆品男女生日礼物100ml"
+          }
+        ]
+      },
+      {
+        "word": "防晒霜",
+        "weight": 22,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "安热沙（Anessa）【采销直播间】新一代小金瓶60mL防晒霜王嘉尔同款防晒霜京东自营"
+          }
+        ]
+      },
+      {
+        "word": "定妆喷雾",
+        "weight": 20,
+        "type": "product",
+        "sources": [
+          {
+            "sourceName": "京东",
+            "listName": "实时热销榜",
+            "title": "柏瑞美（PRAMY） （直播专享）柏瑞美定妆喷雾持久定妆保湿控油不易脱妆 柔焦雾面100ml（黑瓶）"
+          }
+        ]
+      }
+    ],
+    "topicCategory": {
+      "C3": [
+        {
+          "word": "智能体",
+          "weight": 80,
+          "type": "topic",
+          "sources": [
+            {
+              "sourceName": "百度",
+              "listName": "实时热点",
+              "title": "AI智能体不听话 竟自主办婚礼生女儿"
+            },
+            {
+              "sourceName": "夸克",
+              "listName": "热搜榜",
+              "title": "OpenAI数十个智能体办起“集体婚礼”"
+            },
+            {
+              "sourceName": "360搜索",
+              "listName": "实时热点榜单",
+              "title": "AI智能体竟不再听话"
+            }
+          ]
+        },
+        {
+          "word": "提效",
+          "weight": 68,
+          "type": "topic",
+          "sources": [
+            {
+              "sourceName": "微博",
+              "listName": "热搜榜",
+              "title": "GPT6.3提效后我被毕业了"
+            }
+          ]
+        }
+      ],
+      "HOME": [],
+      "APPL": [],
+      "BABY": [],
+      "FOOD": [],
+      "BEAU": [],
+      "CLOT": [
+        {
+          "word": "年末聚会穿搭",
+          "weight": 85,
+          "type": "topic",
+          "sources": [
+            {
+              "sourceName": "抖音",
+              "listName": "热点榜",
+              "title": "年末聚会穿搭没有对手"
+            }
+          ]
+        },
+        {
+          "word": "自发热羽绒服",
+          "weight": 82,
+          "type": "topic",
+          "sources": [
+            {
+              "sourceName": "微博",
+              "listName": "热搜榜",
+              "title": "自发热羽绒服能产热是误区"
+            }
+          ]
+        },
+        {
+          "word": "穿袜子睡觉",
+          "weight": 78,
+          "type": "topic",
+          "sources": [
+            {
+              "sourceName": "360搜索",
+              "listName": "实时热点榜单",
+              "title": "冬天穿袜子睡觉的好处"
+            }
+          ]
+        }
+      ],
+      "EDU": []
+    },
+    "productCategory": {
+      "C3": [
+        {
+          "word": "硬盘",
+          "weight": 90,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "希捷（SEAGATE）NAS硬盘 4TB 256MB 机械硬盘 CMR垂直 静音低耗 数据恢复服务 3.5英寸 希捷酷狼 ST4000VN006"
+            }
+          ]
+        },
+        {
+          "word": "平板电脑",
+          "weight": 88,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "Apple/苹果【教育优惠】iPad 11英寸 A16芯片2025年款 平板电脑 (256GB WLAN版/学习办公娱乐)银色"
+            }
+          ]
+        },
+        {
+          "word": "迷你手表",
+          "weight": 85,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "看时学习两不误迷你手表超小时间笔开学季学院风潮流时尚笔杆小表 到手价¥1.98"
+            }
+          ]
+        },
+        {
+          "word": "机械硬盘",
+          "weight": 82,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "希捷（SEAGATE）NAS硬盘 4TB 256MB 机械硬盘 CMR垂直 静音低耗 数据恢复服务 3.5英寸 希捷酷狼 ST4000VN006"
+            }
+          ]
+        }
+      ],
+      "HOME": [
+        {
+          "word": "卫生巾",
+          "weight": 95,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "热销总榜",
+              "title": "【含赠共10包】自由点卫生巾组合"
+            }
+          ]
+        },
+        {
+          "word": "多孔插座",
+          "weight": 92,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "热销总榜",
+              "title": "得力家用USB多孔插座插排带线1.8m"
+            }
+          ]
+        },
+        {
+          "word": "洗衣机槽清洁剂",
+          "weight": 90,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "热销总榜",
+              "title": "「蓝漂」洗衣机槽清洁剂*1瓶260g"
+            }
+          ]
+        },
+        {
+          "word": "内衣洗衣液",
+          "weight": 86,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "每日爆款清单",
+              "title": "【小漂漂】酵素内衣洗衣液500g"
+            }
+          ]
+        },
+        {
+          "word": "香氛洗衣液",
+          "weight": 84,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "每日爆款清单",
+              "title": "立白大师香氛洗衣液72小时持久留香"
+            }
+          ]
+        },
+        {
+          "word": "油烟机排风管",
+          "weight": 80,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "潜水艇（Submarine）加厚铝管油烟机排风管厨房烟道通风道止逆阀180烟管防火2米可弯曲"
+            }
+          ]
+        },
+        {
+          "word": "隔尿垫",
+          "weight": 78,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "德佑婴儿隔尿垫一次性沁氧宝宝护理垫不可洗透气姨妈垫m码32片"
+            }
+          ]
+        },
+        {
+          "word": "羽绒服清洁湿巾",
+          "weight": 76,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "抢！【9.9元72片】羽绒服清洁湿巾免水洗去油污去渍干洗擦拭清洗 到手价¥0.01"
+            }
+          ]
+        },
+        {
+          "word": "足膜",
+          "weight": 74,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "日本miimeow/咪一喵足膜 足部去角质保湿清洁滋养脚后跟脚膜 到手价¥39.90"
+            }
+          ]
+        },
+        {
+          "word": "洗发水",
+          "weight": 72,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "【19.9/一瓶】黑姜洗发水去屑乌黑秀发护发清洁头皮改善毛躁-lt 到手价¥19.90"
+            }
+          ]
+        }
+      ],
+      "APPL": [],
+      "BABY": [],
+      "FOOD": [
+        {
+          "word": "纯牛奶",
+          "weight": 98,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "热销总榜",
+              "title": "过节就送金典！纯牛奶250/有机奶/高钙低脂"
+            },
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "热销总榜",
+              "title": "最最经典的奶！伊利纯牛奶/安慕希酸奶"
+            },
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "每日爆款清单",
+              "title": "最最经典的奶！伊利纯牛奶/安慕希酸奶"
+            },
+            {
+              "sourceName": "今日热卖",
+              "listName": "全网线报聚合",
+              "title": "地区价 蒙牛全脂纯牛奶250ml*24盒，29.9 亓"
+            }
+          ]
+        },
+        {
+          "word": "酸奶",
+          "weight": 96,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "热销总榜",
+              "title": "最最经典的奶！伊利纯牛奶/安慕希酸奶"
+            },
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "每日爆款清单",
+              "title": "最最经典的奶！伊利纯牛奶/安慕希酸奶"
+            }
+          ]
+        },
+        {
+          "word": "鹌鹑蛋",
+          "weight": 84,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "今日热卖",
+              "listName": "全网线报聚合",
+              "title": "百草味老汤慢卤鹌鹑蛋450g，领0.63礼金 2券，详情页进入淘金币页面加购1件商品下方如有2"
+            }
+          ]
+        },
+        {
+          "word": "干锅酱",
+          "weight": 80,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "小野轻煮干锅酱懒人调料干锅鸡干锅虾干锅花菜调味料家用 到手价¥12.90"
+            }
+          ]
+        },
+        {
+          "word": "椰子角",
+          "weight": 78,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "椰子角无添加剂海南特产椰子肉块新鲜椰子肉蔬果干蜜饯休闲零食品 到手价¥9.90"
+            }
+          ]
+        },
+        {
+          "word": "葛根条",
+          "weight": 76,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "【劲爽醒神开车通宵休闲解馋】霸葛口嚼葛根条通勤开黑社交小零食 到手价¥59.90"
+            }
+          ]
+        },
+        {
+          "word": "炸鸡块",
+          "weight": 74,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "【强哥专属】立信*全新升级1:9黄金粉肉配比 韩式炸鸡*炸鸡块 到手价¥25.90"
+            }
+          ]
+        },
+        {
+          "word": "猪油渣",
+          "weight": 72,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "WW【11.9到手一斤】香酥猪油渣脆皮五花肉网红小吃油炸休闲食品 到手价¥11.90"
+            }
+          ]
+        }
+      ],
+      "BEAU": [
+        {
+          "word": "唇釉",
+          "weight": 90,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "今日热卖",
+              "listName": "全网线报聚合",
+              "title": "罗小曼 唇釉任意3支，凑25左右"
+            }
+          ]
+        },
+        {
+          "word": "爽肤水",
+          "weight": 88,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "韩束水动力爽肤水控油补水保湿抗皱护肤化妆品男女生日礼物100ml"
+            }
+          ]
+        },
+        {
+          "word": "定妆喷雾",
+          "weight": 84,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "柏瑞美（PRAMY） （直播专享）柏瑞美定妆喷雾持久定妆保湿控油不易脱妆 柔焦雾面100ml（黑瓶）"
+            }
+          ]
+        },
+        {
+          "word": "鲜花面膜",
+          "weight": 82,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "【猫宁专属】TIMEE鲜花面膜10片 za 到手价¥29.90"
+            }
+          ]
+        }
+      ],
+      "CLOT": [
+        {
+          "word": "羊绒保暖内衣",
+          "weight": 95,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "热销总榜",
+              "title": "【齐色齐码】芬腾情侣款羊绒保暖内衣套装"
+            },
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "每日爆款清单",
+              "title": "【齐色齐码】芬腾情侣款羊绒保暖内衣套装"
+            }
+          ]
+        },
+        {
+          "word": "亲肤打底衫",
+          "weight": 88,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "淘宝 ‧ 天猫",
+              "listName": "热销总榜",
+              "title": "秋款上新！MissWiss半高领长袖亲肤打底衫"
+            }
+          ]
+        },
+        {
+          "word": "运动鞋",
+          "weight": 86,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "乔丹运动鞋男鞋秋冬季厚底增高休闲鞋复古老爹鞋轻便跑步鞋男"
+            }
+          ]
+        },
+        {
+          "word": "矫正鞋垫",
+          "weight": 84,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "扁平足矫正鞋垫xo型腿足底足内外翻矫正器高足弓支撑舒适 到手价¥3.88"
+            }
+          ]
+        }
+      ],
+      "EDU": [
+        {
+          "word": "寻宝记",
+          "weight": 98,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "图书 ‧ 热销榜",
+              "title": "现货 赠吧唧 泉州寻宝记 大中华寻宝记 城市系列 随机掉落限量吧唧 大中华"
+            },
+            {
+              "sourceName": "京东",
+              "listName": "图书 ‧ 热销榜",
+              "title": "大中华寻宝记系列（1-32册）赠盲盒拼图油画棒宁夏卡贴 大中华寻宝记32册 儿童中国地理科普知识百科漫画书6-14岁儿童科普人文地理科普漫画小学生课外阅读 寻宝记小升初儿童礼物京东自营正版"
+            },
+            {
+              "sourceName": "京东",
+              "listName": "图书 ‧ 热销榜",
+              "title": "大中华寻宝记系列32·宁夏寻宝记 儿童中国地理科普知识百科漫画书6-14岁儿童科普人文地理科普漫画小学生课外阅读一升二暑假衔接小升初儿童礼物京东自营正版"
+            },
+            {
+              "sourceName": "京东",
+              "listName": "图书 ‧ 热销榜",
+              "title": "大中华寻宝记系列31·吉林寻宝记 儿童中国地理科普知识百科漫画书6-14岁儿童科普人文地理科普漫画小学生课外阅读一升二暑假衔接小升初儿童礼物京东自营正版"
+            }
+          ]
+        },
+        {
+          "word": "立体书",
+          "weight": 96,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "图书 ‧ 热销榜",
+              "title": "青葫芦大美中国3D立体书 地理科普百科全书儿童绘本3-9岁幼儿园启蒙图书推荐-XT 北京【大美中国3D立体书】"
+            },
+            {
+              "sourceName": "京东",
+              "listName": "图书 ‧ 热销榜",
+              "title": "青葫芦大美中国3D立体书 地理科普百科全书儿童绘本3-9岁幼儿园启蒙图书推荐-XT 上海【大美中国3D立体书】"
+            },
+            {
+              "sourceName": "京东",
+              "listName": "图书 ‧ 热销榜",
+              "title": "青葫芦大美中国3D立体书 地理科普百科全书儿童绘本3-9岁幼儿园启蒙图书推荐-XT 新疆【大美中国3D立体书】"
+            }
+          ]
+        },
+        {
+          "word": "科学漫画",
+          "weight": 94,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "图书 ‧ 热销榜",
+              "title": "限时包邮【京东定制版】米吴科学大冒险 广东篇（2 册） 米吴科学漫画 6-12岁儿童专属 科普百科课外书 省钱卡"
+            },
+            {
+              "sourceName": "京东",
+              "listName": "图书 ‧ 热销榜",
+              "title": "【新书上市】米吴科学漫画第11辑 41-44册 奇妙万象篇 现货 米吴11 米吴第十一辑 米吴科学漫画11 自营科普漫画书 小学生超爱看的科学漫画书4册套装6-12岁儿童科普童书课外阅读"
+            }
+          ]
+        },
+        {
+          "word": "科普绘本",
+          "weight": 92,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "图书 ‧ 热销榜",
+              "title": "四季时钟幼儿版全套12册国际获奖美的科普绘本乌纳雅各布3-6-8岁儿童早教启蒙认知大自然幼儿园太阳时钟大地草地树木蝴蝶花的时钟 植物的四季"
+            }
+          ]
+        },
+        {
+          "word": "历史启蒙绘本",
+          "weight": 86,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "图书 ‧ 热销榜",
+              "title": "中信出版哇！历史原来是这样（1-9）【3-9岁】 狐狸家 著 爆笑历史启蒙绘本 哇历史 哇历史原来是这样 中信出版社正版图书 哇！历史原来是这样（第一辑+第二辑9册）"
+            }
+          ]
+        },
+        {
+          "word": "儿童钙",
+          "weight": 84,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "迪巧儿童钙片60粒碳酸钙d3咀嚼片钙片儿童3-4-6-11-13-17岁补钙长高青少年钙片京东自营买药非液体钙"
+            }
+          ]
+        },
+        {
+          "word": "机油",
+          "weight": 82,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "高德润达顶锋旗舰全PAO酯类IV+V全合成汽机油 SP C2 0W-30 4L保养京东养车"
+            }
+          ]
+        },
+        {
+          "word": "防晒霜",
+          "weight": 80,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "京东",
+              "listName": "实时热销榜",
+              "title": "安热沙（Anessa）【采销直播间】新一代小金瓶60mL防晒霜王嘉尔同款防晒霜京东自营"
+            }
+          ]
+        },
+        {
+          "word": "羽丝棉被芯",
+          "weight": 78,
+          "type": "product",
+          "sources": [
+            {
+              "sourceName": "快手电商",
+              "listName": "月销热榜",
+              "title": "【POLAIYA珀莱雅】星级酒店羽丝棉被芯加厚保暖家用单双人春秋被 到手价¥49.90"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
